@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carmel · Coffee shop à Toulouse (aperçu)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf4ea;--paper:#fffaf3;--brown:#3b2418;--brown2:#7a5643;--cin:#c4723a;--cin-d:#9c5222;--berry:#d9576f;--mango:#f2b33d;--line:#ecdcc8}
+*{box-sizing:border-box;margin:0}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--brown);line-height:1.6}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+.note{background:var(--brown);color:#f3e2cf;font-size:.8rem;text-align:center;padding:7px 14px}
+header{position:sticky;top:0;z-index:10;background:rgba(251,244,234,.93);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:"Young Serif",serif;font-size:1.7rem;text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--cin)}
+.nav ul{display:flex;gap:28px;list-style:none;padding:0;font-weight:500}
+.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--cin)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--brown);color:var(--cream);border:0;padding:13px 24px;border-radius:999px;font:700 .95rem "DM Sans",sans-serif;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--cin-d);transform:translateY(-2px)}
+.btn.out{background:transparent;color:var(--brown);box-shadow:inset 0 0 0 2px var(--brown)}
+.btn.sm{padding:9px 18px;font-size:.88rem}
+.hero{padding:56px 0 80px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:500}
+.tag i{width:8px;height:8px;border-radius:50%;background:#4caf6a}
+.hero h1{font-size:clamp(3rem,7.4vw,6.2rem);margin:18px 0 20px;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--cin)}
+.hero p{font-size:1.15rem;color:var(--brown2);max-width:470px}
+.ctas{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.art{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.blob{position:absolute;inset:6%;border-radius:46% 54% 58% 42%/48% 44% 56% 52%;background:linear-gradient(145deg,#f0c99f,var(--cin))}
+.roll{position:absolute;left:50%;top:50%;width:62%;transform:translate(-50%,-50%) rotate(-8deg);filter:drop-shadow(0 24px 30px rgba(59,36,24,.3))}
+.badge{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 14px 34px rgba(59,36,24,.14);font-size:.88rem}
+.badge b{display:block;font-family:"Young Serif",serif;font-size:1.1rem;font-weight:400}
+.b1{left:-2%;bottom:16%}.b2{right:0;top:10%}
+.sticker{position:absolute;right:8%;bottom:4%;width:120px;height:120px;border-radius:50%;background:var(--mango);display:grid;place-items:center;text-align:center;font-family:"Young Serif",serif;font-size:1rem;line-height:1.1;transform:rotate(12deg);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.marquee{background:var(--brown);color:var(--cream);overflow:hidden;white-space:nowrap;padding:16px 0;font-family:"Young Serif",serif;font-size:1.5rem}
+.marquee div{display:inline-block;animation:m 28s linear infinite}
+.marquee span{margin:0 26px}.marquee span:nth-child(even){color:var(--mango)}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding:84px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px;flex-wrap:wrap}
+.head h2{font-size:clamp(2.2rem,4.4vw,3.4rem);letter-spacing:-.02em}
+.kick{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cin)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:0;background:#fff;padding:10px 18px;border-radius:999px;font:500 .95rem "DM Sans",sans-serif;cursor:pointer;box-shadow:inset 0 0 0 1px var(--line)}
+.tab.on{background:var(--brown);color:var(--cream);box-shadow:none}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.item{background:var(--paper);border-radius:22px;overflow:hidden;border:1px solid var(--line);transition:.2s}
+.item:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(59,36,24,.1)}
+.pic{aspect-ratio:4/3;display:grid;place-items:center}.pic svg{width:44%;filter:drop-shadow(0 12px 16px rgba(59,36,24,.18))}
+.ib{padding:18px 20px 20px}
+.ib .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.ib .p{white-space:nowrap}
+.ib h3{font-size:1.3rem}.ib .p{font-weight:700;color:var(--cin-d)}
+.ib p{color:var(--brown2);font-size:.92rem;margin-top:6px}
+.small{color:var(--brown2);font-size:.85rem;margin-top:18px}
+.story{background:var(--paper)}
+.story .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.photos div{border-radius:20px;aspect-ratio:3/4;display:grid;place-items:end start;padding:14px;color:#fff;font-size:.82rem;font-weight:500}
+.photos div:nth-child(2){margin-top:40px}
+.story h2{font-size:clamp(2rem,4vw,3rem);margin:12px 0 18px}
+.story p{color:var(--brown2);margin-bottom:14px;font-size:1.05rem}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:26px}
+.ig div{aspect-ratio:1;border-radius:14px;display:grid;place-items:center}.ig svg{width:56%}
+.order{background:var(--cin);color:#fff;border-radius:32px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.order h2{font-size:clamp(2rem,4vw,3rem)}
+.order p{opacity:.9;margin-top:12px}
+.cart{background:#fff;color:var(--brown);border-radius:20px;padding:22px}
+.cart .l{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line)}
+.q{display:flex;align-items:center;gap:10px}
+.q button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--cream);cursor:pointer;font-size:1rem}
+.cart .t{display:flex;justify-content:space-between;font-weight:700;font-size:1.1rem;margin:14px 0}
+.cart .btn{width:100%;justify-content:center}
+.ok{display:none;background:#eaf6ee;color:#2e6b44;border-radius:12px;padding:12px;margin-top:12px;font-size:.9rem}
+.visit .w{display:grid;grid-template-columns:1fr 1.2fr;gap:30px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:30px}
+.card h3{font-size:1.6rem;margin-bottom:14px}
+.hours{list-style:none;padding:0}.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.map{border-radius:24px;min-height:320px;background:
+  linear-gradient(90deg,transparent 48%,#fff 48% 52%,transparent 52%),linear-gradient(0deg,transparent 47%,#fff 47% 53%,transparent 53%),
+  linear-gradient(35deg,transparent 60%,#fff 60% 63%,transparent 63%),#e9dcc9;position:relative;display:grid;place-items:center;text-decoration:none}
+.pin{background:var(--brown);color:var(--cream);padding:12px 18px;border-radius:14px;font-weight:700;position:relative;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.pin::after{content:"";position:absolute;left:50%;bottom:-8px;border:8px solid transparent;border-top-color:var(--brown);border-bottom:0;transform:translateX(-50%)}
+footer{background:var(--brown);color:#e9d6c2;padding:46px 0 30px}
+footer .w{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo{color:var(--cream)}
+footer small{display:block;opacity:.7;margin-top:6px}
+@media (max-width:900px){.nav ul{display:none}.hero .w,.story .w,.order,.visit .w{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.ig{grid-template-columns:repeat(3,1fr)}.order{padding:30px}}
+@media (max-width:560px){.menu{grid-template-columns:1fr}.hero{padding-top:36px}.sticker{width:96px;height:96px;font-size:.85rem}.b2{display:none}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<div class="note">Aperçu de site réalisé pour Carmel · photos, prix et horaires d'exemple, à remplacer par les vôtres</div>
+<header><div class="w nav">
+  <a class="logo" href="#">Carmel<span>.</span></a>
+  <ul><li><a href="#carte">La carte</a></li><li><a href="#histoire">L'esprit</a></li><li><a href="#commande">Click &amp; collect</a></li><li><a href="#infos">Infos</a></li></ul>
+  <a class="btn sm" href="#commande">Commander</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag"><i></i>Ouvert aujourd'hui · Place de la Trinité</span>
+    <h1>Café, <em>cinnamon rolls</em> &amp; smoothies.</h1>
+    <p>Le coffee shop du centre de Toulouse. Des rolls tout juste sortis du four, des smoothies pressés minute, et un bon café pour accompagner.</p>
+    <div class="ctas"><a class="btn" href="#carte">Voir la carte</a><a class="btn out" href="#commande">Commander à emporter</a></div>
+  </div>
+  <div class="art">
+    <div class="blob"></div>
+    <svg class="roll" viewBox="0 0 200 200"><defs><radialGradient id="g" cx="50%" cy="45%"><stop offset="0" stop-color="#f6d3a4"/><stop offset="1" stop-color="#c77b3f"/></radialGradient></defs>
+      <circle cx="100" cy="100" r="88" fill="url(#g)"/><path d="M100 100m-6 0a6 6 0 1 1 12 0a18 18 0 1 1-36 0a30 30 0 1 1 60 0a42 42 0 1 1-84 0a54 54 0 1 1 108 0a66 66 0 1 1-132 0" fill="none" stroke="#8a4a1f" stroke-width="7" stroke-linecap="round"/>
+      <path d="M40 70c20-10 30 8 50-2s30 6 50-4 22 10 30 6" fill="none" stroke="#fffaf3" stroke-width="9" stroke-linecap="round" opacity=".9"/><path d="M48 120c18-6 28 10 48 0s34 8 56-2" fill="none" stroke="#fffaf3" stroke-width="7" stroke-linecap="round" opacity=".8"/></svg>
+    <div class="badge b1"><b>Sorties du four</b>tous les matins</div>
+    <div class="badge b2"><b>Smoothies</b>pressés minute</div>
+    <div class="sticker">Fait<br>maison</div>
+  </div>
+</div></section>
+
+<div class="marquee"><div><span>Cinnamon rolls</span><span>Smoothies</span><span>Flat white</span><span>Iced latte</span><span>Place de la Trinité</span><span>Toulouse</span><span>Cinnamon rolls</span><span>Smoothies</span><span>Flat white</span><span>Iced latte</span><span>Place de la Trinité</span><span>Toulouse</span></div></div>
+
+<section id="carte"><div class="w">
+  <div class="head"><div><span class="kick">La carte</span><h2>Ce qui vous attend</h2></div>
+    <div class="tabs"><button class="tab on" data-c="rolls">Rolls &amp; douceurs</button><button class="tab" data-c="smoothies">Smoothies</button><button class="tab" data-c="cafe">Cafés</button></div></div>
+  <div class="menu" id="menu"></div>
+  <p class="small">Prix et recettes d'exemple, mis à jour en 2 minutes depuis votre téléphone sur le vrai site.</p>
+</div></section>
+
+<section id="histoire" class="story"><div class="w">
+  <div class="photos"><div style="background:linear-gradient(160deg,#d9a877,#7a4a2c)">Votre photo · comptoir</div><div style="background:linear-gradient(160deg,#f4b6c2,#d9576f)">Votre photo · smoothies</div></div>
+  <div>
+    <span class="kick">L'esprit Carmel</span>
+    <h2>Un petit coin douillet au cœur de Toulouse</h2>
+    <p>Ici, on vient pour un roll encore tiède, un smoothie plein de fruits, ou simplement pour faire une pause sur la place de la Trinité.</p>
+    <p>(Ce texte est un exemple. On l'écrit ensemble avec votre vraie histoire.)</p>
+    <a class="btn" href="https://www.instagram.com/carmelcoffeeshop/" target="_blank" rel="noopener">Suivre @carmelcoffeeshop</a>
+    <div class="ig" id="ig"></div>
+  </div>
+</div></section>
+
+<section id="commande"><div class="w"><div class="order">
+  <div><span class="kick" style="color:#ffe1a6">Click &amp; collect</span><h2>Commandez, on prépare, vous passez récupérer.</h2><p>Plus besoin d'attendre au comptoir : vos clients commandent depuis Instagram ou Google et paient en ligne.</p></div>
+  <div class="cart" id="cart"></div>
+</div></div></section>
+
+<section id="infos" class="visit" style="padding-top:0"><div class="w">
+  <div class="card"><h3>Nous trouver</h3><p style="color:var(--brown2)">Place de la Trinité<br>31000 Toulouse</p>
+    <ul class="hours" style="margin-top:16px"><li><span>Lundi – vendredi</span><b>8h – 18h</b></li><li><span>Samedi</span><b>9h – 19h</b></li><li><span>Dimanche</span><b>10h – 17h</b></li></ul>
+    <p class="small">Horaires d'exemple, à compléter.</p></div>
+  <a class="map" href="https://www.google.com/maps/search/?api=1&query=Place+de+la+Trinit%C3%A9+Toulouse" target="_blank" rel="noopener"><span class="pin">Carmel · Place de la Trinité</span></a>
+</div></section>
+
+<footer><div class="w"><div><a class="logo" href="#">Carmel<span style="color:var(--mango)">.</span></a><small>Coffee shop · Place de la Trinité, Toulouse</small></div><div><a href="https://www.instagram.com/carmelcoffeeshop/" target="_blank" rel="noopener">Instagram</a> · <a href="#infos">Infos pratiques</a></div></div></footer>
+
+<script>
+(function(){
+  const M={
+    rolls:[["roll:#c77b3f","Cinnamon roll classique","Pâte briochée, cannelle, glaçage cream cheese.","4,50 €","#f3d7b6"],["roll:#6b3b22","Roll chocolat noisette","Chocolat fondant et noisettes torréfiées.","4,90 €","#e8cbb0"],["roll:#d08a3a","Roll pomme caramel","Pommes rôties et caramel au beurre salé.","4,90 €","#f6dcc0"]],
+    smoothies:[["cup:#e0566f","Fraise banane","Fraise, banane, lait d'avoine.","5,50 €","#f7c6cf"],["cup:#f2a33a","Mangue passion","Mangue, passion, orange pressée.","5,90 €","#ffe1a6"],["cup:#7fb24a","Green détox","Épinard, kiwi, pomme, citron vert.","5,90 €","#d8e9c8"]],
+    cafe:[["mug:#a8744f","Flat white","Double espresso, lait velouté.","3,80 €","#e8d2bd"],["glass:#b98a64","Iced latte","Espresso, lait, glaçons. Sirop au choix.","4,50 €","#dfe7ec"],["mug:#c9925e","Chaï latte","Épices douces et lait mousseux.","4,50 €","#efd9bf"]]
+  };
+  const ART={
+    roll:c=>`<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="${c}"/><path d="M50 50m-3 0a3 3 0 1 1 6 0a9 9 0 1 1-18 0a15 15 0 1 1 30 0a21 21 0 1 1-42 0a27 27 0 1 1 54 0a33 33 0 1 1-66 0" fill="none" stroke="rgba(59,36,24,.55)" stroke-width="3.5" stroke-linecap="round"/><path d="M22 38c10-5 15 4 25-1s15 3 25-2 11 5 15 3" fill="none" stroke="#fffaf3" stroke-width="4.5" stroke-linecap="round"/></svg>`,
+    cup:c=>`<svg viewBox="0 0 100 100"><path d="M62 6l-8 24" stroke="#3b2418" stroke-width="4" stroke-linecap="round"/><path d="M24 28h52l-7 64H31z" fill="#fff" opacity=".7"/><path d="M27 42h46l-5 50H32z" fill="${c}"/><rect x="20" y="24" width="60" height="8" rx="4" fill="#3b2418"/></svg>`,
+    mug:c=>`<svg viewBox="0 0 100 100"><path d="M70 44h6a12 12 0 0 1 0 24h-6" fill="none" stroke="#fffaf3" stroke-width="6"/><path d="M18 34h54v34a18 18 0 0 1-18 18H36a18 18 0 0 1-18-18z" fill="#fffaf3"/><ellipse cx="45" cy="36" rx="25" ry="6" fill="${c}"/><path d="M38 14c-4 6 4 8 0 14M50 10c-4 6 4 8 0 14" stroke="#fffaf3" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`,
+    glass:c=>`<svg viewBox="0 0 100 100"><path d="M26 16h48l-6 76H32z" fill="#fff" opacity=".75"/><path d="M29 46h42l-4 46H33z" fill="${c}"/><rect x="36" y="30" width="12" height="12" rx="3" fill="#e9f4fb"/><rect x="52" y="36" width="12" height="12" rx="3" fill="#e9f4fb"/><path d="M58 4l-4 40" stroke="#3b2418" stroke-width="3.5" stroke-linecap="round"/></svg>`
+  };
+  const art=k=>{const [t,c]=k.split(":");return ART[t](c)};
+  const menu=document.getElementById("menu");
+  function show(c){menu.innerHTML=M[c].map(i=>`<div class="item"><div class="pic" style="background:${i[4]}">${art(i[0])}</div><div class="ib"><div class="row"><h3>${i[1]}</h3><span class="p">${i[3]}</span></div><p>${i[2]}</p></div></div>`).join("")}
+  show("rolls");
+  document.getElementById("ig").innerHTML=[["roll:#c77b3f","#f3d7b6"],["cup:#e0566f","#f7c6cf"],["mug:#a8744f","#e8d2bd"],["cup:#f2a33a","#ffe1a6"],["roll:#6b3b22","#f3d7b6"],["cup:#7fb24a","#d8e9c8"]].map(x=>`<div style="background:${x[1]}">${art(x[0])}</div>`).join("");
+  document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));t.classList.add("on");show(t.dataset.c)});
+  const C=[["Cinnamon roll classique",4.5,2],["Smoothie mangue passion",5.9,1],["Flat white",3.8,1]];
+  const cart=document.getElementById("cart");
+  const eur=n=>n.toFixed(2).replace(".",",")+" €";
+  function draw(){const tot=C.reduce((s,c)=>s+c[1]*c[2],0);
+    cart.innerHTML=`<b style="font-family:'Young Serif',serif;font-size:1.3rem">Votre commande</b>`+C.map((c,i)=>`<div class="l"><span>${c[0]}<br><small style="color:var(--brown2)">${eur(c[1])}</small></span><span class="q"><button data-i="${i}" data-d="-1" aria-label="Moins">−</button>${c[2]}<button data-i="${i}" data-d="1" aria-label="Plus">+</button></span></div>`).join("")+
+    `<div class="t"><span>Total</span><span>${eur(tot)}</span></div><label style="font-size:.85rem;font-weight:700">Retrait à</label><select style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);margin:6px 0 14px;font:inherit"><option>Dès que possible (~10 min)</option><option>Dans 30 min</option><option>Dans 1 h</option></select><button class="btn" id="pay">Payer et commander</button><div class="ok" id="ok">✓ Démo : sur le vrai site, paiement par carte / Apple Pay et vous recevez la commande sur votre téléphone.</div>`;
+    cart.querySelectorAll(".q button").forEach(b=>b.onclick=()=>{const c=C[b.dataset.i];c[2]=Math.max(0,c[2]+ +b.dataset.d);draw()});
+    document.getElementById("pay").onclick=()=>document.getElementById("ok").style.display="block"}
+  draw();
+})();
+</script>
+</body>
+</html>

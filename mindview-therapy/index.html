@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MindView Therapy · Online booking (preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3ee;--card:#fff;--ink:#1f2a2a;--ink2:#56625f;--sage:#5c7d6f;--sage-d:#3f5c50;--sand:#e9e1d4;--line:#e2dbcf;--r:18px}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.note{background:#2c3a36;color:#dfe8e3;font-size:.82rem;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:10;background:rgba(246,243,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:1.25rem;font-weight:600;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#9bb8a9,var(--sage-d));display:block}
+.nav ul{display:flex;gap:26px;list-style:none;padding:0;font-size:.95rem}
+.nav ul a{text-decoration:none;color:var(--ink2)}.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:600 .95rem Inter,sans-serif;padding:13px 22px;border-radius:999px;background:var(--sage-d);color:#fff;text-decoration:none;transition:.2s}
+.btn:hover{background:#2f473d;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.sm{padding:9px 16px;font-size:.88rem}
+.hero{padding:72px 0 56px}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.kick{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sage)}
+.hero h1{font-size:clamp(2.4rem,5vw,3.9rem);margin:14px 0 18px}
+.hero h1 em{font-style:italic;color:var(--sage)}
+.hero p{font-size:1.1rem;color:var(--ink2);max-width:520px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.trust{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap;font-size:.9rem;color:var(--ink2)}
+.trust b{display:block;font-family:Fraunces,serif;font-size:1.35rem;color:var(--ink)}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:200px 200px var(--r) var(--r);background:linear-gradient(160deg,#cfdcd3,#8fae9f 60%,#5c7d6f);overflow:hidden}
+.portrait span{position:absolute;inset:auto 0 0;padding:22px;color:#fff;font-size:.85rem;background:linear-gradient(transparent,rgba(0,0,0,.35))}
+.portrait svg{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:46%;opacity:.55}
+.float{position:absolute;left:-26px;bottom:44px;background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 12px 30px rgba(31,42,42,.12);font-size:.85rem;max-width:230px}
+.float b{display:block;font-size:.95rem}
+section{padding:72px 0}
+.head{max-width:640px;margin-bottom:36px}.head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-top:10px}
+.head p{color:var(--ink2);margin-top:12px}
+.alt{background:var(--sand)}
+/* booking */
+.book{display:grid;grid-template-columns:280px 1fr;gap:28px;background:var(--card);border-radius:24px;padding:28px;box-shadow:0 20px 50px rgba(31,42,42,.07)}
+.steps{list-style:none;padding:0;display:flex;flex-direction:column;gap:6px}
+.steps li{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;color:var(--ink2);font-weight:500}
+.steps li i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.85rem;border:1.5px solid var(--line)}
+.steps li.on{background:#eef3f0;color:var(--ink)}.steps li.on i{background:var(--sage-d);border-color:var(--sage-d);color:#fff}
+.steps li.ok i{background:#cfe0d6;border-color:#cfe0d6;color:var(--sage-d)}
+.side-sum{margin-top:18px;padding:16px;border-radius:12px;background:var(--bg);font-size:.88rem;color:var(--ink2)}
+.side-sum b{color:var(--ink)}
+.pane{display:none}.pane.on{display:block}
+.pane h3{font-size:1.45rem;margin-bottom:6px}.pane>p{color:var(--ink2);margin-bottom:20px}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.type{text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:16px;cursor:pointer;font:inherit;color:inherit;transition:.15s}
+.type:hover{border-color:var(--sage)}
+.type.sel{border-color:var(--sage-d);background:#f2f7f4;box-shadow:0 0 0 3px rgba(92,125,111,.15)}
+.type b{display:block;font-size:1rem}.type small{display:block;color:var(--ink2);margin:4px 0 10px;font-size:.85rem;line-height:1.45}
+.type .fee{font-weight:600;color:var(--sage-d)}.type .reb{font-size:.78rem;color:var(--ink2);font-weight:400}
+.mode{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font:500 .88rem Inter,sans-serif}
+.chip.sel{background:var(--sage-d);border-color:var(--sage-d);color:#fff}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-bottom:18px}
+.day{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 4px;text-align:center;cursor:pointer;font:inherit}
+.day small{display:block;font-size:.72rem;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
+.day b{font-size:1.15rem}.day.sel{background:var(--sage-d);color:#fff;border-color:var(--sage-d)}.day.sel small{color:#dfe8e3}
+.day:disabled{opacity:.35;cursor:not-allowed}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.time{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px;cursor:pointer;font:500 .92rem Inter,sans-serif}
+.time.sel{background:var(--sage-d);color:#fff;border-color:var(--sage-d)}
+.time:disabled{text-decoration:line-through;opacity:.4;cursor:not-allowed}
+form .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:.85rem;font-weight:600;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sage)}
+.full{grid-column:1/-1}
+.tick{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--ink2)}
+.tick input{width:auto;margin-top:4px;flex:none}
+.err{color:#a3402f;font-size:.85rem;margin-top:10px;display:none}
+.nav-btns{display:flex;justify-content:space-between;margin-top:24px;gap:12px}
+.done{text-align:center;padding:30px 10px}
+.done .ok{width:64px;height:64px;border-radius:50%;background:#e2ede6;color:var(--sage-d);display:grid;place-items:center;margin:0 auto 16px;font-size:1.8rem}
+.done p{color:var(--ink2);max-width:460px;margin:8px auto 0}
+/* content */
+.helps{display:flex;flex-wrap:wrap;gap:10px}
+.helps span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.92rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about p{color:var(--ink2);margin-bottom:14px}
+.creds{font-size:.88rem;color:var(--ink2);border-left:3px solid var(--sage);padding-left:14px;margin-top:18px}
+.creds b{color:var(--ink);display:block;font-family:Fraunces,serif;font-size:1.1rem}
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.methods div{background:#fff;border-radius:14px;padding:16px;font-size:.92rem;border:1px solid var(--line)}
+.fees{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fee-card{background:#fff;border-radius:var(--r);padding:24px;border:1px solid var(--line)}
+.fee-card h3{font-size:1.15rem;margin-bottom:6px}.fee-card p{font-size:.9rem;color:var(--ink2)}
+.fee-card .p{font-family:Fraunces,serif;font-size:2rem;margin:12px 0 2px}.fee-card small{color:var(--ink2);font-size:.82rem}
+.forensic{background:#2c3a36;color:#e6eeea;border-radius:24px;padding:44px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+.forensic h2{font-size:2rem;margin:10px 0 14px}.forensic p{color:#c4d2cb}.forensic .kick{color:#a9c6b7}
+.forensic ul{list-style:none;padding:0;display:grid;gap:10px}
+.forensic li{background:rgba(255,255,255,.06);border-radius:12px;padding:14px 16px}
+.forensic li b{display:block;color:#fff}
+.forensic .btn{background:#e6eeea;color:#2c3a36;margin-top:22px}
+details{background:#fff;border-radius:14px;border:1px solid var(--line);padding:18px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--sage);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink2);margin-top:10px;font-size:.95rem}
+.crisis{background:#fbeee9;border:1px solid #f0d3c8;border-radius:14px;padding:16px 18px;font-size:.9rem;margin-top:22px}
+footer{background:#1f2a2a;color:#b8c5bf;padding:48px 0 28px;font-size:.9rem}
+footer .fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-family:Fraunces,serif;font-weight:600;margin-bottom:10px}
+footer ul{list-style:none;padding:0;display:grid;gap:6px}footer a{text-decoration:none}
+footer .bt{border-top:1px solid #34413e;margin-top:30px;padding-top:18px;font-size:.8rem}
+.mobile-book{display:none}
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero .w,.two,.forensic{grid-template-columns:1fr}
+  .portrait{max-width:380px;margin:0 auto;width:100%}
+  .float{left:12px}
+  .book{grid-template-columns:1fr;padding:20px}
+  .steps{flex-direction:row;overflow-x:auto}.steps li{white-space:nowrap;padding:8px 10px;font-size:.85rem}.steps li span{display:none}.steps li.on span{display:inline}
+  .side-sum{display:none}
+  .fees{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .types,.methods,form .grid{grid-template-columns:1fr}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .times{grid-template-columns:repeat(3,1fr)}
+  .forensic{padding:28px}
+  footer .fg{grid-template-columns:1fr}
+  .nav .btn{display:none}
+  .mobile-book{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Website preview made for Farah Yusuf · MindView Therapy. The booking flow is a working demo; nothing is sent.</div>
+<header><div class="w nav">
+  <a class="logo" href="#top"><i></i>MindView Therapy</a>
+  <ul><li><a href="#helps">How I help</a></li><li><a href="#about">About</a></li><li><a href="#fees">Fees</a></li><li><a href="#forensic">Forensic</a></li><li><a href="#faq">FAQ</a></li></ul>
+  <a class="btn sm" href="#book">Book a session</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="w">
+  <div>
+    <span class="kick">Online therapy · Anywhere in Australia</span>
+    <h1>Insight-driven therapy for <em>meaningful change.</em></h1>
+    <p>If you feel like you're living on autopilot, my goal is to help you turn the lights on. Book a 50-minute session online, by phone, in person in Beenleigh, or as a walk-and-talk in Brisbane.</p>
+    <div class="ctas"><a class="btn" href="#book">Book online in 2 minutes</a><a class="btn ghost" href="#fees">See fees &amp; rebates</a></div>
+    <div class="trust"><div><b>~20 yrs</b>experience</div><div><b>Medicare</b>rebates with a MHTP</div><div><b>16+</b>clients aged</div></div>
+  </div>
+  <div style="position:relative">
+    <div class="portrait"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3"><circle cx="50" cy="36" r="16"/><path d="M18 92c4-20 18-30 32-30s28 10 32 30"/></svg><span>Your photo here</span></div>
+    <div class="float"><b>Next available</b><span id="nextSlot">Tomorrow · 10:00 am</span></div>
+  </div>
+</div></section>
+
+<section id="book" class="alt"><div class="w">
+  <div class="head"><span class="kick">Book online</span><h2>Choose a time that suits you</h2><p>Pick your session, choose a time, and fill in a short intake form. You'll get a confirmation email straight away. No more back-and-forth emails.</p></div>
+  <div class="book">
+    <div>
+      <ol class="steps" id="steps">
+        <li class="on"><i>1</i><span>Session type</span></li>
+        <li><i>2</i><span>Date &amp; time</span></li>
+        <li><i>3</i><span>Your details</span></li>
+        <li><i>4</i><span>Confirmed</span></li>
+      </ol>
+      <div class="side-sum" id="sum">Your booking will appear here.</div>
+    </div>
+    <div>
+      <div class="pane on" data-p="0">
+        <h3>What kind of session?</h3><p>All sessions are 50 minutes unless noted.</p>
+        <div class="types" id="types"></div>
+        <div class="err" id="e0">Please choose a session type.</div>
+        <div class="nav-btns"><span></span><button class="btn" data-next>Continue</button></div>
+      </div>
+      <div class="pane" data-p="1">
+        <h3>How and when?</h3><p>Choose how you'd like to meet, then pick a day and time (Brisbane time).</p>
+        <div class="mode" id="mode"><button class="chip sel">Video call</button><button class="chip">Phone</button><button class="chip">In person · Beenleigh</button></div>
+        <div class="days" id="days"></div>
+        <div class="times" id="times"></div>
+        <div class="err" id="e1">Please choose a day and time.</div>
+        <div class="nav-btns"><button class="btn ghost" data-back>Back</button><button class="btn" data-next>Continue</button></div>
+      </div>
+      <div class="pane" data-p="2">
+        <h3>A little about you</h3><p>This stays private and helps me prepare for our first session.</p>
+        <form id="intake" novalidate><div class="grid">
+          <div><label for="fn">Full name</label><input id="fn" required autocomplete="name"></div>
+          <div><label for="dob">Date of birth</label><input id="dob" type="date" required></div>
+          <div><label for="em">Email</label><input id="em" type="email" required autocomplete="email"></div>
+          <div><label for="ph">Mobile</label><input id="ph" type="tel" required autocomplete="tel"></div>
+          <div><label for="mhtp">Do you have a Mental Health Treatment Plan?</label><select id="mhtp"><option>Yes, from my GP</option><option>Not yet</option><option>Not sure</option></select></div>
+          <div><label for="ref">GP referral / MHTP (optional)</label><input id="ref" type="file" accept=".pdf,.jpg,.png"></div>
+          <div class="full"><label for="why">What would you like support with?</label><textarea id="why" rows="3" placeholder="A few words is fine."></textarea></div>
+          <div class="full"><label class="tick"><input type="checkbox" id="ok"> I've read the privacy and cancellation policy (24 hours' notice) and consent to telehealth if booking online.</label></div>
+        </div></form>
+        <div class="err" id="e2">Please fill in your name, date of birth, email and mobile, and tick the consent box.</div>
+        <div class="nav-btns"><button class="btn ghost" data-back>Back</button><button class="btn" data-next>Confirm booking</button></div>
+      </div>
+      <div class="pane" data-p="3">
+        <div class="done"><div class="ok">✓</div><h3>You're booked in</h3><p id="doneTxt"></p><p style="font-size:.85rem">(Demo only. On the live site this sends a confirmation email and SMS reminder, adds the booking to Farah's calendar, and can take a card payment or claim the Medicare rebate.)</p><button class="btn ghost" style="margin-top:20px" id="again">Make another booking</button></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="helps"><div class="w">
+  <div class="head"><span class="kick">How I help</span><h2>Support for clients aged 16 and above</h2><p>My goal is to support you to grow from your challenges, live by your values, and move forward to where you want to be in your life.</p></div>
+  <div class="helps"><span>Anxiety</span><span>Depression</span><span>Stress</span><span>Trauma</span><span>Adjustment difficulties</span><span>Life transitions</span><span>Grief</span><span>Self-esteem</span><span>Behavioural addictions</span><span>Anger management</span><span>Parenting challenges</span><span>Suicidal thoughts</span><span>Self-harm</span><span>ADHD</span></div>
+</div></section>
+
+<section id="about" class="alt"><div class="w two">
+  <div class="about">
+    <span class="kick">About me</span><h2 style="font-size:2.3rem;margin:10px 0 18px">Hi, I'm Farah.</h2>
+    <p>For nearly 20 years I've worked across forensics, child protection, disability and complex mental health, including years in prisons, with young people in the child protection system and with people with disabilities.</p>
+    <p>My approach is person-centred and flexible. I value collaboration and transparency, and I believe it's important for you to feel deeply understood, with a therapeutic connection based on emotional safety.</p>
+    <div class="creds"><b>Farah Yusuf · Registered Psychologist</b>B.Psychology (Honours), B.Behavioural Science, B.A. Criminology &amp; Criminal Justice</div>
+  </div>
+  <div>
+    <span class="kick">Evidence-based approaches</span>
+    <div class="methods" style="margin-top:14px"><div>Acceptance &amp; Commitment Therapy</div><div>Cognitive Behavioural Therapy</div><div>Dialectical Behaviour Therapy</div><div>Motivational Interviewing</div><div>Positive Behaviour Support</div><div>Mindfulness-based interventions</div></div>
+  </div>
+</div></section>
+
+<section id="fees"><div class="w">
+  <div class="head"><span class="kick">Fees &amp; rebates</span><h2>Clear pricing, no surprises</h2><p>Medicare claims can be processed on your behalf within 2–5 days.</p></div>
+  <div class="fees">
+    <div class="fee-card"><h3>Therapy with a MHTP</h3><p>In person, phone or video. With a GP Mental Health Treatment Plan.</p><div class="p">$118.45</div><small>out of pocket ($220 fee − $101.55 rebate)</small></div>
+    <div class="fee-card"><h3>Private therapy</h3><p>No MHTP needed. In person, phone or video.</p><div class="p">$220</div><small>per 50-minute session</small></div>
+    <div class="fee-card"><h3>Walk &amp; talk</h3><p>Therapy outdoors at a set location in Brisbane. Phone or video if it rains.</p><div class="p">$260</div><small>$158.45 out of pocket with a MHTP</small></div>
+  </div>
+  <p style="color:var(--ink2);font-size:.9rem;margin-top:18px">Bulk-billed sessions under a MHTP may be available, case by case, for people receiving the Disability Support Pension or Parenting Payment, or with a Low Income Health Care Card or Pensioner Concession Card.</p>
+</div></section>
+
+<section id="forensic" style="padding-top:0"><div class="w"><div class="forensic">
+  <div><span class="kick">Forensic services</span><h2>Experienced, court-ready support</h2><p>From 2004 to 2013 I worked with Queensland Corrective Services across several correctional centres, including Sexual Offending Treatment programs. I'm an affiliate of SAARNA and trained in static and dynamic risk assessment.</p><a class="btn" href="#book">Book a forensic session</a></div>
+  <ul><li><b>Pre-sentence intervention · $220</b>50-minute sessions to build coping skills and understanding of past behaviour.</li><li><b>Pre-sentence reports</b>Comprehensive reports before sentencing. A 2–3 hour interview, in person or by video, with a referral from your lawyer.</li><li><b>Lawyer referrals</b>Online referral form with secure document upload (on the live site).</li></ul>
+</div></div></section>
+
+<section id="faq" class="alt"><div class="w" style="max-width:820px">
+  <div class="head"><span class="kick">FAQ</span><h2>Common questions</h2></div>
+  <details open><summary>Is MindView Therapy available Australia-wide?</summary><p>Yes. Sessions are available by telehealth anywhere in Australia. You just need an internet connection, a reliable device and a private space.</p></details>
+  <details><summary>Where are in-person sessions held?</summary><p>At a comfortable clinic in Beenleigh, Queensland.</p></details>
+  <details><summary>What is a Mental Health Treatment Plan?</summary><p>A support plan written by your GP, with a referral to a psychologist. It gives you access to up to 10 Medicare-subsidised sessions per calendar year.</p></details>
+  <details><summary>Can I book without a MHTP?</summary><p>Yes, you can book a private session, but no Medicare rebate applies.</p></details>
+  <div class="crisis"><b>Need help now?</b> This service isn't for emergencies. If you're in crisis, call 000 or Lifeline on 13 11 14 (24/7).</div>
+</div></section>
+</main>
+
+<footer><div class="w">
+  <div class="fg">
+    <div><h4>MindView Therapy</h4><p>Online therapy from anywhere in Australia. In-person sessions in Beenleigh, QLD.</p></div>
+    <div><h4>Explore</h4><ul><li><a href="#helps">How I help</a></li><li><a href="#fees">Fees</a></li><li><a href="#forensic">Forensic services</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h4>Get in touch</h4><ul><li><a href="#book">Book online</a></li><li>Email &amp; phone here</li><li>Privacy policy</li></ul></div>
+  </div>
+  <div class="bt">© 2026 MindView Therapy · Website preview</div>
+</div></footer>
+<a class="btn mobile-book" href="#book">Book a session</a>
+
+<script>
+(function(){
+  const TYPES=[
+    ["Therapy with a MHTP","In person, phone or video, with a GP plan.","$220","$118.45 after rebate"],
+    ["Private therapy","No MHTP needed.","$220",""],
+    ["Bulk-billed (MHTP)","Telehealth, for eligible concession holders.","$0","Case by case"],
+    ["Walk & talk","Outdoors in Brisbane.","$260","$158.45 after rebate"],
+    ["Pre-sentence intervention","For people involved with the justice system.","$220",""],
+    ["Pre-sentence report interview","2–3 hours. Lawyer referral needed.","Quote",""]
+  ];
+  const S={type:null,mode:"Video call",day:null,time:null,step:0};
+  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+  $("#types").innerHTML=TYPES.map((t,i)=>`<button class="type" data-i="${i}"><b>${t[0]}</b><small>${t[1]}</small><span class="fee">${t[2]}</span> <span class="reb">${t[3]}</span></button>`).join("");
+  $$(".type").forEach(b=>b.onclick=()=>{$$(".type").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");S.type=+b.dataset.i;sum()});
+  $$("#mode .chip").forEach(b=>b.onclick=()=>{$$("#mode .chip").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");S.mode=b.textContent;sum()});
+  const DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const days=[];const d0=new Date();for(let i=1;days.length<7;i++){const d=new Date(d0);d.setDate(d0.getDate()+i);days.push(d)}
+  $("#days").innerHTML=days.map((d,i)=>`<button class="day" data-i="${i}" ${d.getDay()===0?"disabled":""}><small>${DN[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join("");
+  const SLOTS=["9:00 am","10:00 am","11:00 am","1:00 pm","2:00 pm","3:00 pm","4:00 pm","5:30 pm"];
+  function times(){const di=S.day;$("#times").innerHTML=SLOTS.map((t,k)=>`<button class="time" ${di===null||((k*3+di)%4===0)?"disabled":""}>${t}</button>`).join("");
+    $$(".time").forEach(b=>b.onclick=()=>{$$(".time").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");S.time=b.textContent;sum()})}
+  times();
+  $$(".day").forEach(b=>b.onclick=()=>{$$(".day").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");S.day=+b.dataset.i;S.time=null;times();sum()});
+  const first=days.find(d=>d.getDay()!==0);$("#nextSlot").textContent=`${DN[first.getDay()]} ${first.getDate()} ${MN[first.getMonth()]} · 10:00 am`;
+  function when(){return S.day===null?"":`${DN[days[S.day].getDay()]} ${days[S.day].getDate()} ${MN[days[S.day].getMonth()]}${S.time?" · "+S.time:""}`}
+  function sum(){const t=S.type===null?null:TYPES[S.type];$("#sum").innerHTML=t?`<b>${t[0]}</b><br>${t[2]}${t[3]?" · "+t[3]:""}<br>${S.mode}${when()?"<br><b>"+when()+"</b>":""}`:"Your booking will appear here."}
+  function go(n){S.step=n;$$(".pane").forEach(p=>p.classList.toggle("on",+p.dataset.p===n));$$("#steps li").forEach((l,i)=>{l.classList.toggle("on",i===n);l.classList.toggle("ok",i<n)});$$(".err").forEach(e=>e.style.display="none");
+    if(n===3){$("#doneTxt").textContent=`${TYPES[S.type][0]} · ${S.mode} · ${when()}. A confirmation has been sent to ${$("#em").value}.`}}
+  $$("[data-next]").forEach(b=>b.onclick=()=>{
+    if(S.step===0&&S.type===null) return $("#e0").style.display="block";
+    if(S.step===1&&(S.day===null||!S.time)) return $("#e1").style.display="block";
+    if(S.step===2){const ok=["#fn","#dob","#em","#ph"].every(s=>$(s).value.trim())&&/\S+@\S+\.\S+/.test($("#em").value)&&$("#ok").checked;if(!ok) return $("#e2").style.display="block"}
+    go(S.step+1)});
+  $$("[data-back]").forEach(b=>b.onclick=()=>go(S.step-1));
+  $("#again").onclick=()=>{location.hash="book";location.reload()};
+})();
+</script>
+</body>
+</html>

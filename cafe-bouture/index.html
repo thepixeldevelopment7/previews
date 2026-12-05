@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Café Bouture · Le premier café à plantes de Nantes (aperçu)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0e6;--leaf:#2f5d43;--leaf-d:#1d3d2b;--moss:#8fae6b;--terra:#c8693f;--clay:#ead8c4;--ink:#1b2a21;--ink2:#56645b;--line:#dcd6c4}
+*{box-sizing:border-box;margin:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.note{background:var(--leaf-d);color:#d8e6dc;font-size:.8rem;text-align:center;padding:7px 14px}
+header{position:sticky;top:0;z-index:10;background:rgba(243,240,230,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Instrument Serif",serif;font-size:1.8rem;text-decoration:none}
+.logo svg{width:30px;height:30px}
+.nav ul{display:flex;gap:28px;list-style:none;padding:0;font-weight:500;font-size:.95rem}
+.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--terra)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--leaf);color:#fff;border:0;padding:13px 24px;border-radius:999px;font:700 .95rem Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--leaf-d);transform:translateY(-2px)}
+.btn.out{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.terra{background:var(--terra)}.btn.terra:hover{background:#a85430}
+.btn.sm{padding:9px 18px;font-size:.88rem}
+.hero{position:relative;padding:40px 0 0}
+.hero-card{position:relative;border-radius:32px;overflow:hidden;min-height:600px;background:radial-gradient(circle at 80% 20%,#5d8a63,transparent 55%),linear-gradient(160deg,#2f5d43,#173324);color:#fff;display:flex;align-items:flex-end;padding:56px}
+.leaves{position:absolute;inset:0;pointer-events:none}
+.hero-txt{position:relative;max-width:640px}
+.pill{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px;font-size:.85rem}
+.hero h1{font-size:clamp(3.2rem,8vw,7rem);margin:16px 0 14px}
+.hero h1 em{color:#c9e3a5}
+.hero p{font-size:1.15rem;color:#d8e6dc;max-width:480px}
+.ctas{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.ctas .btn.out{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.since{position:absolute;right:48px;top:48px;width:140px;height:140px;border-radius:50%;background:var(--clay);color:var(--leaf-d);display:grid;place-items:center;text-align:center;font-family:"Instrument Serif",serif;font-size:1.25rem;line-height:1.1;transform:rotate(-8deg)}
+.since small{display:block;font-family:Manrope,sans-serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}
+section{padding:88px 0}
+.kick{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra)}
+.big{font-size:clamp(2.4rem,5vw,4rem);margin-top:10px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.three div{background:#fff;border-radius:24px;padding:28px;border:1px solid var(--line)}
+.three .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;margin-bottom:16px}
+.three h3{font-size:1.7rem;margin-bottom:6px}.three p{color:var(--ink2)}
+.brunch{background:var(--leaf-d);color:#e6efe8;border-radius:32px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.brunch h2{font-size:clamp(2.4rem,5vw,4rem)}.brunch .kick{color:#c9e3a5}
+.brunch p{color:#b9cbbf;margin:14px 0 24px}
+.res{background:#fff;color:var(--ink);border-radius:24px;padding:26px}
+.res h3{font-size:1.6rem;margin-bottom:12px}
+.res label{display:block;font-size:.82rem;font-weight:700;margin:12px 0 6px}
+.res select,.res input{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:#fff}
+.seats{display:flex;gap:8px}
+.seats button{flex:1;padding:10px 0;border-radius:12px;border:1.5px solid var(--line);background:#fff;font:700 .95rem Manrope,sans-serif;cursor:pointer}
+.seats button.on{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.res .btn{width:100%;justify-content:center;margin-top:18px}
+.ok{display:none;background:#eaf3e4;color:var(--leaf-d);border-radius:12px;padding:12px;margin-top:12px;font-size:.9rem}
+.menu-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.menu-list h3{font-size:2rem;margin:30px 0 8px;color:var(--leaf)}
+.menu-list h3:first-child{margin-top:0}
+.li{display:flex;align-items:baseline;gap:10px;padding:10px 0}
+.li b{font-weight:700}.li i{flex:1;border-bottom:1.5px dotted var(--line)}.li span{font-weight:700;color:var(--terra)}
+.li small{display:block;color:var(--ink2);font-size:.88rem}
+.plants{background:var(--clay)}
+.pl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.plant{background:var(--bg);border-radius:24px;overflow:hidden}
+.plant .pic{aspect-ratio:1;display:grid;place-items:center;background:linear-gradient(180deg,#e6ecd9,#cfdcbc)}
+.plant .pic svg{width:58%}
+.plant div.b{padding:16px 18px}
+.plant h3{font-size:1.5rem}.plant small{color:var(--ink2)}
+.plant .row{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.plant .p{font-weight:700}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#fff;border-radius:28px;padding:36px;border:1px solid var(--line)}
+.card h2{font-size:2.6rem;margin:8px 0 16px}
+.hours{list-style:none;padding:0}.hours li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.map{border-radius:28px;min-height:360px;position:relative;overflow:hidden;background:#dfe5d2;display:grid;place-items:center;text-decoration:none}
+.map::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(100deg,transparent 46%,#fff 46% 50%,transparent 50%),linear-gradient(10deg,transparent 56%,#fff 56% 59%,transparent 59%),linear-gradient(160deg,transparent 30%,#f6f4ec 30% 32%,transparent 32%)}
+.map::after{content:"";position:absolute;left:8%;top:12%;width:30%;height:26%;border-radius:40%;background:#c3d4a8}
+.pin{position:relative;z-index:1;background:var(--leaf);color:#fff;padding:12px 18px;border-radius:14px;font-weight:700;box-shadow:0 12px 24px rgba(0,0,0,.18)}
+footer{background:var(--leaf-d);color:#c3d3c8;padding:48px 0 30px}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .logo{color:#fff}
+@media (max-width:920px){.nav ul{display:none}.three,.brunch,.menu-wrap,.visit .w{grid-template-columns:1fr}.pl{grid-template-columns:1fr 1fr}.hero-card{padding:32px;min-height:540px}.since{right:24px;top:24px;width:110px;height:110px;font-size:1rem}.brunch{padding:32px}}
+@media (max-width:560px){section{padding:60px 0}.hero-card{border-radius:24px}.since{display:none}.pl{grid-template-columns:1fr 1fr;gap:10px}.plant h3{font-size:1.2rem}.plant .row .btn{padding:7px 12px;font-size:.8rem}.card{padding:26px}}
+</style>
+</head>
+<body>
+<div class="note">Aperçu de site réalisé pour Café Bouture · photos, prix et horaires d'exemple, à remplacer par les vôtres</div>
+<header><div class="w nav">
+  <a class="logo" href="#"><svg viewBox="0 0 32 32" fill="none"><path d="M16 29V14" stroke="#2f5d43" stroke-width="2.4" stroke-linecap="round"/><path d="M16 16C16 9 11 5 4 5c0 7 5 11 12 11z" fill="#8fae6b"/><path d="M16 13c0-6 4-9 11-9 0 6-4 9-11 9z" fill="#2f5d43"/></svg>Café Bouture</a>
+  <ul><li><a href="#lieu">Le lieu</a></li><li><a href="#carte">La carte</a></li><li><a href="#brunch">Brunch</a></li><li><a href="#plantes">Plantes</a></li><li><a href="#infos">Infos</a></li></ul>
+  <a class="btn sm" href="#brunch">Réserver le brunch</a>
+</div></header>
+
+<section class="hero"><div class="w"><div class="hero-card">
+  <svg class="leaves" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" fill="none">
+    <g opacity=".5"><path d="M1000 600c-40-160 20-300 160-380" stroke="#8fae6b" stroke-width="4"/><path d="M1030 470c-80-10-130-60-140-140 80 10 130 60 140 140z" fill="#4f7f55"/><path d="M1060 380c60-40 120-40 170 0-60 40-120 40-170 0z" fill="#6c9a5c"/><path d="M1100 290c-10-70 20-120 80-150 10 70-20 120-80 150z" fill="#4f7f55"/></g>
+    <g opacity=".35"><path d="M760 600c0-120 40-200 120-260" stroke="#8fae6b" stroke-width="3"/><path d="M790 470c-60-30-80-80-60-140 60 30 80 80 60 140z" fill="#6c9a5c"/><path d="M830 400c50-20 100-10 130 30-50 20-100 10-130-30z" fill="#4f7f55"/></g>
+    <circle cx="1080" cy="120" r="90" fill="#c9e3a5" opacity=".12"/>
+  </svg>
+  <div class="since"><div><small>Ouvert depuis</small>février 2025</div></div>
+  <div class="hero-txt">
+    <span class="pill">90 rue Maréchal Joffre · Nantes</span>
+    <h1>Le premier <em>café à plantes</em> de Nantes.</h1>
+    <p>Un café, une cantine et une jungle d'intérieur. Venez boire un café au milieu des plantes et bruncher le samedi.</p>
+    <div class="ctas"><a class="btn terra" href="#brunch">Réserver le brunch du samedi</a><a class="btn out" href="#carte">Voir la carte</a></div>
+  </div>
+</div></div></section>
+
+<section id="lieu"><div class="w">
+  <span class="kick">Le lieu</span>
+  <h2 class="big">Prendre un café,<br>repartir avec une plante.</h2>
+  <div class="three">
+    <div><div class="ic" style="background:#e5eedb"><svg viewBox="0 0 32 32" width="28" fill="none" stroke="#2f5d43" stroke-width="2.2" stroke-linecap="round"><path d="M6 12h17v8a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M23 14h2a3 3 0 0 1 0 6h-2M11 4c-1.5 2 1.5 3 0 5M16 4c-1.5 2 1.5 3 0 5"/></svg></div><h3>Café &amp; cantine</h3><p>Boissons chaudes, jus et petits plats faits maison, à déguster sur place au milieu des plantes.</p></div>
+    <div><div class="ic" style="background:#f6e1d4"><svg viewBox="0 0 32 32" width="28" fill="none" stroke="#c8693f" stroke-width="2.2" stroke-linecap="round"><ellipse cx="16" cy="22" rx="12" ry="4"/><path d="M6 18c0-3 4-4 10-4s10 1 10 4M8 14c1-3 4-4 8-4s7 1 8 4"/><path d="M19 6c2 0 3 2 2 4"/></svg></div><h3>Brunch du samedi</h3><p>Le rendez-vous de la semaine. Réservez votre table en ligne en quelques secondes.</p></div>
+    <div><div class="ic" style="background:#e8ecd4"><svg viewBox="0 0 32 32" width="28" fill="none" stroke="#2f5d43" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20h12l-2 9h-8z"/><path d="M16 20v-8M16 14c-1-4-4-6-8-6 0 4 3 6 8 6zM16 12c1-4 4-6 8-6 0 4-3 6-8 6z"/></svg></div><h3>Plantes &amp; boutures</h3><p>Une sélection de plantes à adopter, avec des conseils pour qu'elles se plaisent chez vous.</p></div>
+  </div>
+</div></section>
+
+<section id="carte" style="padding-top:0"><div class="w menu-wrap">
+  <div><span class="kick">La carte</span><h2 class="big">Fait maison, de saison.</h2><p style="color:var(--ink2);margin-top:14px">La carte change souvent ? Sur le vrai site, vous la modifiez depuis votre téléphone en 2 minutes.</p></div>
+  <div class="menu-list">
+    <h3>Boissons</h3>
+    <div class="li"><b>Espresso</b><i></i><span>2,00 €</span></div>
+    <div class="li"><b>Cappuccino</b><i></i><span>3,80 €</span></div>
+    <div class="li"><div><b>Matcha latte</b><small>Lait végétal au choix</small></div><i></i><span>4,80 €</span></div>
+    <div class="li"><b>Jus pressé du jour</b><i></i><span>4,50 €</span></div>
+    <h3>Cantine</h3>
+    <div class="li"><div><b>Assiette du jour</b><small>Selon le marché</small></div><i></i><span>13,50 €</span></div>
+    <div class="li"><b>Soupe &amp; tartine</b><i></i><span>9,50 €</span></div>
+    <div class="li"><b>Pâtisserie maison</b><i></i><span>4,00 €</span></div>
+    <p style="color:var(--ink2);font-size:.85rem;margin-top:14px">Carte et prix d'exemple.</p>
+  </div>
+</div></section>
+
+<section id="brunch" style="padding-top:0"><div class="w"><div class="brunch">
+  <div><span class="kick">Brunch du samedi</span><h2>Votre table vous attend.</h2><p>Fini les messages Instagram pour réserver : vos clients choisissent le créneau et le nombre de personnes, et vous recevez la réservation directement.</p>
+    <ul style="list-style:none;padding:0;display:grid;gap:10px;color:#e6efe8"><li>— Formule brunch : sucré + salé + boisson</li><li>— Option végétarienne</li><li>— Rappel automatique la veille</li></ul></div>
+  <div class="res">
+    <h3>Réserver</h3>
+    <label>Samedi</label><select id="date"></select>
+    <label>Créneau</label><select><option>10h00</option><option>11h30</option><option>13h00</option></select>
+    <label>Personnes</label><div class="seats" id="seats"><button>1</button><button class="on">2</button><button>3</button><button>4</button><button>5+</button></div>
+    <label for="nom">Nom</label><input id="nom" placeholder="Votre nom">
+    <button class="btn" id="book">Confirmer la réservation</button>
+    <div class="ok" id="ok">✓ Démo : sur le vrai site, la réservation arrive sur votre téléphone et le client reçoit une confirmation.</div>
+  </div>
+</div></div></section>
+
+<section id="plantes" class="plants"><div class="w">
+  <span class="kick">Plantes</span><h2 class="big">À adopter cette semaine</h2>
+  <div class="pl" id="pl"></div>
+  <p style="color:var(--ink2);font-size:.85rem;margin-top:18px">Exemples. Option possible : réservation en ligne, retrait au café.</p>
+</div></section>
+
+<section id="infos" class="visit"><div class="w">
+  <div class="card"><span class="kick">Infos pratiques</span><h2>Venir nous voir</h2>
+    <p style="font-size:1.1rem">90 rue Maréchal Joffre<br>44000 Nantes</p>
+    <ul class="hours" style="margin-top:18px"><li><span>Mardi – vendredi</span><b>9h – 18h</b></li><li><span>Samedi · brunch</span><b>10h – 16h</b></li><li><span>Dimanche – lundi</span><b>Fermé</b></li></ul>
+    <p style="color:var(--ink2);font-size:.85rem;margin-top:12px">Horaires d'exemple, à compléter.</p>
+    <a class="btn" style="margin-top:18px" href="https://www.instagram.com/cafe.bouture/" target="_blank" rel="noopener">Suivre @cafe.bouture</a></div>
+  <a class="map" href="https://www.google.com/maps/search/?api=1&query=90+rue+Mar%C3%A9chal+Joffre+44000+Nantes" target="_blank" rel="noopener"><span class="pin">Café Bouture</span></a>
+</div></section>
+
+<footer><div class="w"><a class="logo" href="#">Café Bouture</a><span>Le premier café à plantes · Nantes</span><a href="https://www.instagram.com/cafe.bouture/" target="_blank" rel="noopener">Instagram</a></div></footer>
+
+<script>
+(function(){
+  const P=[["Monstera","Facile · lumière indirecte","25 €","#2f5d43"],["Pothos","Idéal débutant","14 €","#5d8a3f"],["Calathea","Aime l'humidité","22 €","#3e6b4f"],["Bouture surprise","En petit pot","6 €","#8fae6b"]];
+  document.getElementById("pl").innerHTML=P.map(p=>`<div class="plant"><div class="pic"><svg viewBox="0 0 100 100"><path d="M34 70h32l-4 22H38z" fill="#c8693f"/><path d="M50 70V38" stroke="${p[3]}" stroke-width="3"/><path d="M50 50c-4-14-16-20-28-18 2 12 14 20 28 18z" fill="${p[3]}"/><path d="M50 44c4-14 16-20 28-18-2 12-14 20-28 18z" fill="${p[3]}" opacity=".8"/><path d="M50 38c-6-10-4-22 4-28 6 10 4 22-4 28z" fill="${p[3]}" opacity=".9"/></svg></div><div class="b"><h3>${p[0]}</h3><small>${p[1]}</small><div class="row"><span class="p">${p[2]}</span><a class="btn sm" href="#infos">Réserver</a></div></div></div>`).join("");
+  const sel=document.getElementById("date"),d=new Date(),M=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
+  d.setDate(d.getDate()+((6-d.getDay()+7)%7||7));
+  for(let i=0;i<4;i++){const x=new Date(d);x.setDate(d.getDate()+7*i);sel.innerHTML+=`<option>Samedi ${x.getDate()} ${M[x.getMonth()]}</option>`}
+  document.querySelectorAll("#seats button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#seats button").forEach(x=>x.classList.remove("on"));b.classList.add("on")});
+  document.getElementById("book").onclick=()=>document.getElementById("ok").style.display="block";
+})();
+</script>
+</body>
+</html>
