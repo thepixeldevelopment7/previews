@@ -91,6 +91,32 @@ LEADS += [
  J("kinomi-bagel","kinomiベーグル","kinomi","kinomi_bagel",("#7A4A34","#43281D","#F2E5DE"),"ベーグル","広島・安佐南区","長期低温発酵のもちもちベーグル。"),
 ]
 
+def A(slug,name,short,ig,theme,kind,city,area,tagline):
+    return dict(slug=slug,name=name,short=short,ig=ig,initials="",color=theme[0],logo="logo-%s.jpg"%ig,theme=theme,kind=kind,city=city,area=area,tagline=tagline,hours=None,au2=True)
+AU2 = [
+    A("beebs-coffee","Beebs Coffee","BEEBS","beebs_coffee",("#CD8256","#9D572E","#F5E7DF"),"Mobile coffee van","Brisbane","Brisbane QLD","Great coffee, wherever you are. Find the Beebs van around Brisbane or book us for your next event."),
+    A("sakuraya","Sakuraya","SAKURAYA","sakuraya_brisbane",("#E8896A","#C2532C","#F8E6DE"),"Bubble tea & drinks","Sunnybank, Brisbane","Sunnybank QLD","Fresh bubble tea, fruit teas and sweet treats, made to order in Sunnybank."),
+    A("handcrafted-cafe","Handcrafted Café","HANDCRAFTED","hcbymochamartin",("#6B5A4E","#4A3D34","#F1EBE6"),"Café by Mocha Martin","Brisbane","Brisbane QLD","Coffee and food made by hand, with care, every single day."),
+    A("cult-coffee","Cult Coffee","CULT","cult.coffee.brisbane",("#E8604F","#B83A2B","#F8E2DE"),"Specialty coffee","Brisbane","Brisbane QLD","Specialty coffee for the regulars who keep coming back. Join the cult."),
+    A("ugly-coffee","Ugly Coffee","UGLY","ugly.coffeegraceville",("#8C7A5B","#5F523C","#F2EAD9"),"Neighbourhood coffee","Graceville, Brisbane","Graceville QLD","Beautiful coffee with a not-so-pretty name. Your local in Graceville."),
+    A("sunny-side","Sunny Side Café","SUNNY SIDE","sunnyosidecafe",("#2B2B2B","#111111","#EEECE8"),"Café","Eatons Hill, Brisbane","Eatons Hill QLD","Coffee, brunch and good vibes on the sunny side of Eatons Hill."),
+    A("espresso-one","Espresso One","ESPRESSO ONE","espresso_one_drive_thru",("#C9242B","#8C191E","#F6DEDF"),"Drive-thru coffee","Queensland","QLD","Fast, friendly drive-thru coffee. Order, pick up and keep moving."),
+    A("homebody-cafe","Homebody Café","HOMEBODY","homebodycafe_",("#1C1C1C","#000000","#EDEDED"),"Coffee & toasties","Cranbourne, Melbourne","Cranbourne VIC","Good coffee and golden toasties in Cranbourne. Come as you are."),
+    A("pop-n-co","Pop N Co","POP N CO","popnco_coffee",("#1E1E1E","#000000","#EFEFEF"),"Coffee van","Australia","AU","Pop in, perk up. Coffee on wheels for markets, parties and events."),
+    A("canned","canned.","CANNED","canned.melb",("#E8506A","#B8253F","#F8E0E5"),"Drinks delivery","Melbourne West & Geelong","Melbourne West & Geelong VIC","Your favourite café drinks, sealed fresh in a can and delivered across Melbourne West and Geelong."),
+    A("dipped-loaded","Dipped & Loaded","DIPPED","dipped.loaded",("#6B3E26","#47291A","#F3E6D6"),"Desserts & drinks","Menai, Sydney","Sydney NSW","Desserts, drinks, custom cakes and dessert bars for every celebration."),
+    A("betterburnt","Betterburnt","BETTERBURNT","betterburnt.melb",("#5E6E4E","#3E4A33","#DCE3D3"),"Basque cheesecake","Melbourne","Melbourne VIC","Gluten-free Basque cheesecake, baked fresh and creamy. Flavours rotate in store."),
+    A("market-espresso","Market Espresso","MARKET","marketespresso",("#3F7FB0","#2A5A80","#E2ECF4"),"Café","Queen Vic Market, Melbourne","Queen Victoria Market, Melbourne VIC","A quirky little café in the hustle and bustle of the Queen Vic Market. Look for the blue cup."),
+    A("moffee","moffee","MOFFEE","moffee_cafe",("#1A1A1A","#000000","#EEEAE4"),"Café","Craigieburn, Melbourne","312 Hume Hwy, Craigieburn VIC","Early coffee and good food on the Hume Highway, Craigieburn. Open from 5:45am weekdays."),
+    A("at-home-coffee","At Home Coffee Co.","AT HOME","athomecoffeeco",("#4A4A42","#2E2E29","#EFEDE6"),"Coffee & kitchen","Australia","AU","Let's meet at home. Coffee, drinks and food, Monday to Saturday from 7am."),
+    A("ena-coffee","ENA Coffee Roasters","ENA","enacoffeeroasters",("#1A1A1A","#000000","#ECECEC"),"Coffee roasters","Sydney","Sydney NSW","Small-batch specialty coffee, roasted with care in Sydney."),
+    A("frankies-coffee-bar","Frankies Coffee Bar","FRANKIES","frankiescoffeebar",("#495B7C","#333F56","#E5E9EF"),"Coffee shop","Brisbane","Brisbane QLD","Early coffee from 5am, burgers and brekky on the weekend. Your morning stop."),
+    A("corn-street","Corn Street","CORN STREET","_cornstreet",("#1F3E7A","#142A54","#E1E8F4"),"Kitchen · merchant · social","Waterworks Rd, Brisbane","498 Waterworks Rd, Brisbane QLD","Kitchen, merchant and social spot on Waterworks Road. Coffee, food and good company."),
+    A("junction-bne","Junction","JUNCTION","junction.bne",("#6A1A2A","#43101A","#F4E1E5"),"Specialty drinks & brunch","Brisbane","Brisbane QLD","Specialty drinks and brunch, open daily. Meet you at the Junction."),
+    A("cafe-mori","Cafe Mori","MORI","cafemoribne",("#2F4A3E","#1E3028","#E3ECE7"),"Specialty coffee & breakfast","Brisbane","Brisbane QLD","Specialty coffee and Japanese-inspired breakfast, in a calm little forest café."),
+]
+LEADS += AU2
+
 HERO_CSS = """
 /* preview hero */
 .hero0{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--brandc) 35%,transparent),transparent 55%),var(--cream);padding:120px 0 70px;overflow:hidden}
@@ -104,6 +130,7 @@ HERO_CSS = """
 .hero0 .badge0 img{width:170px;height:170px;border-radius:50%;box-shadow:0 0 0 6px #fff,0 0 0 10px var(--brandc)}
 .hero0 .meta0{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:.92rem;color:var(--muted)}
 .hero0 .meta0 b{display:block;color:var(--ink);font-family:var(--f-display);font-size:1.2rem}
+.pvbox{max-width:1100px;margin:0 auto;padding:0 24px;transform:translateY(-34px)}.pvbox div{background:var(--brandsoft);border:2px dashed var(--brandc);border-radius:18px;padding:18px 22px;font-size:1rem;line-height:1.55;color:var(--ink)}.pvbox b{color:var(--brandc)}
 .pv-note{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;display:inline-block;padding:6px 12px;border-radius:999px}
 @media (max-width:860px){.hero0 .wrap{grid-template-columns:1fr}.hero0 .badge0{width:min(240px,60vw);order:-1}}
 """
@@ -174,11 +201,12 @@ def build(l):
       <h1>{l['name'].replace(' ', ' <em>', 1) + '</em>' if ' ' in l['name'] else '<em>' + l['name'] + '</em>'}</h1>
       <p class="lead0">{l['tagline']}</p>
       <div class="ctas0"><a class="btn btn-red" href="#menu">{'メニューを見る' if l.get('jp') else 'See the menu'}</a><a class="btn btn-line" href="#visit">{'アクセス' if l.get('jp') else 'Visit us'}</a></div>
-      <div class="meta0"><div><b>@{l['ig']}</b>{'Instagram' if l.get('jp') else 'on Instagram'}</div><div><b>{l['city'].split(',')[0]}</b>{'日本' if l.get('jp') else (l['area'].split(',')[-1].strip() if ',' in l['area'] else 'QLD')}</div></div>
+      <div class="meta0"><div><b>@{l['ig']}</b>{'Instagram' if l.get('jp') else 'on Instagram'}</div><div><b>{l['city'].split(',')[0]}</b>{'日本' if l.get('jp') else (l['area'].split(',')[-1].strip() if ',' in l['area'] else l['area'].split()[-1])}</div></div>
     </div>
     <div class="badge0"><img src="img/logo.jpg" alt="{l['name']} logo"></div>
   </div>
 </section>
+{('<div class="pvbox"><div><b>👋 This is a free preview made for @'+l['ig']+'.</b> The drinks, food, photos and prices below are only examples. Your real website will show <b>your own drinks, menu, photos and colours</b> — exactly as you choose. No cost, no obligation.</div></div>') if l.get('au2') else ''}
 
 """
             s = s.replace("<!-- FLAVOUR SWITCHER -->", hero + "<!-- FLAVOUR SWITCHER -->", 1)
@@ -214,5 +242,7 @@ def build(l):
     print("built", dst)
 
 
+import os
 for lead in LEADS:
+    if os.environ.get('ONLY')=='au2' and not lead.get('au2'): continue
     build(lead)
