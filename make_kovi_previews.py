@@ -177,7 +177,16 @@ def build(l):
         ip = dst / "index.html"; t = ip.read_text(encoding="utf-8")
         t = t.replace("money=v=>'A$'+(Math.round(v*100)/100).toFixed(2)", "money=v=>'¥'+(Math.round(v*10)*10).toLocaleString()")
         t = re.sub(r"A\$(\d+(?:\.\d+)?)", yen, t).replace("(AUD)", "(JPY, sample)").replace("Prices in AUD", "Prices in JPY (sample)").replace('<html lang="en">','<html lang="ja">')
+        import ja_text
+        t = re.sub(r"Specialty coffee, matcha and our signature cold foam, served with a smile in [^<]*", ja_text.DESC_STORY, t)
+        for a, b in ja_text.PAGE:
+            t = t.replace(a, b)
+        for a, b in sorted(ja_text.WORDS.items(), key=lambda x: -len(x[0])):
+            t = t.replace("'" + a + "'", "'" + b + "'").replace('"' + a + '"', '"' + b + '"').replace(">" + a + "<", ">" + b + "<")
+        for a, b in ja_text.CATS.items():
+            t = t.replace("'" + a + "'", "'" + b + "'")
         ip.write_text(t, encoding="utf-8")
+        m = ja_text.menu_js(m)
     md.write_text(m, encoding="utf-8")
     print("built", dst)
 

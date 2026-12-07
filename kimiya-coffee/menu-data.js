@@ -1,144 +1,144 @@
 window.KOVI_MENU = {
 "cats": [
-"Cold Foam Series",
-"Hot Coffee",
-"Matcha & Tea",
-"Iced & Shakes",
-"Smoothies & Acai",
-"Food",
-"Bakery & Cookies",
-"Combos",
-"Take Home"
+"コールドフォーム",
+"ホットコーヒー",
+"抹茶・お茶",
+"アイス・シェイク",
+"スムージー・アサイー",
+"フード",
+"ベーカリー・クッキー",
+"セット",
+"おみやげ"
 ],
 "items": [
 {
-"n": "Blackberry Cheesecake",
+"n": "ブラックベリーチーズケーキ",
 "p": "¥1,250",
-"c": "Cold Foam Series",
-"d": "Ceremonial-grade matcha meets house-made blackberry purée in this layered drink.",
-"full": "Ceremonial-grade matcha meets house-made blackberry purée in this layered drink. Choose your preferred milk, then enjoy it topped with smooth vanilla cold foam. A blackberry cheesecake-inspired combination of fruity and creamy flavors.",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/blackberry-cheescake-t.webp",
 "ai": false,
 "sizes": [],
 "base": 12.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -147,133 +147,133 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/blackberry-cheescake/2FHHAJAENE4MFU6RDZUNTE2V"
 },
 {
-"n": "Blackberry Vanilla Float",
+"n": "ブラックベリーバニラフロート",
 "p": "¥1,250",
-"c": "Cold Foam Series",
-"d": "Black raspberry iced latte with vanilla-bean cold foam.",
-"full": "Black raspberry iced latte with vanilla-bean cold foam.",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/blackberry-vanilla-float-t.webp",
 "ai": true,
 "sizes": [],
 "base": 12.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -282,106 +282,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/blackberry-vanilla-float/3AQKFQY5RAAQJYMACVIJC7ZG"
 },
 {
-"n": "Bounty Cloud",
+"n": "ココナッツチョコクラウド",
 "p": "¥1,050",
-"c": "Cold Foam Series",
-"d": "",
-"full": "",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/bounty-cloud-t.webp",
 "ai": true,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -390,106 +390,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/bounty-cloud/2POTS6TOWTFAG6UACHGEAPCJ"
 },
 {
-"n": "Brown Sugar Iced Latte",
+"n": "黒糖アイスラテ",
 "p": "¥1,050",
-"c": "Cold Foam Series",
-"d": "Double shot espresso Choice of Milk In house made brown sugar syrup Brown sugar cold foam",
-"full": "Double shot espresso Choice of Milk In house made brown sugar syrup Brown sugar cold foam",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/brown-sugar-iced-latte-t.webp",
 "ai": true,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -498,133 +498,133 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/brown-sugar-iced-latte/PTINOJC3455X5Y4WTIVFGZVY"
 },
 {
-"n": "Bueno Iced Latte",
+"n": "ブエノアイスラテ",
 "p": "¥1,050",
-"c": "Cold Foam Series",
-"d": "A double shot of espresso served over ice with your choice of milk.",
-"full": "A double shot of espresso served over ice with your choice of milk. Topped with Bueno cold foam for a creamy finish and a hint of white chocolate-hazelnut flavor.",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/bueno-iced-latte-t.webp",
 "ai": false,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -633,106 +633,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/bueno-iced-latte/J4EKYVQ6WLMQ6X2NPTQ4MZOZ"
 },
 {
-"n": "Caramelised Banana Brûlée",
+"n": "キャラメルバナナブリュレ",
 "p": "¥1,250",
-"c": "Cold Foam Series",
-"d": "Caramelised banana, double shot of espresso and vanilla-bean cold foam.",
-"full": "Caramelised banana, double shot of espresso and vanilla-bean cold foam.",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/caramelised-banana-br-l-e-t.webp",
 "ai": true,
 "sizes": [],
 "base": 12.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -741,133 +741,133 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/caramelised-banana-br-l-e/S3I2FHZF4Z72EM33VPEUNZDC"
 },
 {
-"n": "Cookie Butter Iced Latte",
+"n": "クッキーバターアイスラテ",
 "p": "¥1,050",
-"c": "Cold Foam Series",
-"d": "A double shot of espresso and your choice of milk are served over ice, topped with creamy cookie butter cold foam.",
-"full": "A double shot of espresso and your choice of milk are served over ice, topped with creamy cookie butter cold foam.",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/cookie-butter-iced-latte-t.webp",
 "ai": false,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -876,133 +876,133 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cookie-butter-iced-latte/LQX4JIINKQSWAVJLZUZIYCUE"
 },
 {
-"n": "Cookies & Cream Iced Latte",
+"n": "クッキー＆クリームアイスラテ",
 "p": "¥1,250",
-"c": "Cold Foam Series",
-"d": "",
-"full": "",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/cookies-cream-iced-latte-t.webp",
 "ai": true,
 "sizes": [],
 "base": 12.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -1011,11 +1011,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cookies-cream-iced-latte/EG4N5COCUOQMRMY4PUKCJENZ"
 },
 {
-"n": "Cracked Iced Latte or Matcha",
+"n": "クラックアイスラテまたは抹茶",
 "p": "¥1,250",
-"c": "Cold Foam Series",
-"d": "Kinder Bueno or Pistachio White Choc Matcha",
-"full": "Kinder Bueno or Pistachio White Choc Matcha",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/cracked-iced-latte-or-matcha-t.webp",
 "ai": true,
 "sizes": [],
@@ -1024,133 +1024,133 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cracked-iced-latte-or-matcha/SPLAWW2D4N7XTMPODKLPZRLB"
 },
 {
-"n": "Gingerbread Iced Latte",
+"n": "ジンジャーブレッドアイスラテ",
 "p": "¥1,150",
-"c": "Cold Foam Series",
-"d": "",
-"full": "",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/gingerbread-iced-latte-t.webp",
 "ai": true,
 "sizes": [],
 "base": 11.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -1159,106 +1159,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/gingerbread-iced-latte/3IN4ERZC6CNT6BUHPJYDA47V"
 },
 {
-"n": "Mango Matcha Coconut Cloud",
+"n": "マンゴー抹茶ココナッツクラウド",
 "p": "¥1,050",
-"c": "Cold Foam Series",
-"d": "",
-"full": "",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/mango-matcha-coconut-cloud-t.webp",
 "ai": true,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -1267,133 +1267,133 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mango-matcha-coconut-cloud/DQ5TSWEHBJU4DXNONA6V4GUH"
 },
 {
-"n": "Maple Sea Salt Iced Matcha",
+"n": "メープル塩アイス抹茶",
 "p": "¥1,050",
-"c": "Cold Foam Series",
-"d": "",
-"full": "",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/maple-sea-salt-iced-matcha-t.webp",
 "ai": true,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -1402,133 +1402,133 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/maple-sea-salt-iced-matcha/3GMDWV2GEMN56TQ576KSZIQ2"
 },
 {
-"n": "Mint Crisp Iced Latte",
+"n": "ミントクリスプアイスラテ",
 "p": "¥1,150",
-"c": "Cold Foam Series",
-"d": "Iced Mocha with Mint Cold Foam",
-"full": "Iced Mocha with Mint Cold Foam",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/mint-crisp-iced-latte-t.webp",
 "ai": true,
 "sizes": [],
 "base": 11.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -1537,11 +1537,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mint-crisp-iced-latte/HFYFUNFLXOGNDAWRYMBEV5XQ"
 },
 {
-"n": "Mont Blanc",
+"n": "モンブラン",
 "p": "¥1,150",
-"c": "Cold Foam Series",
-"d": "our in house brewed ( 24 hr extractions ) single origin cold brew served on ice with choc orange cold foam",
-"full": "our in house brewed ( 24 hr extractions ) single origin cold brew served on ice with choc orange cold foam",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/mont-blanc-t.webp",
 "ai": false,
 "sizes": [],
@@ -1550,106 +1550,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mont-blanc/IRNYHXSPUR3VNRCXRRHUS2ZG"
 },
 {
-"n": "Neapolitan Iced Latte",
+"n": "ナポリタンアイスラテ",
 "p": "¥1,250",
-"c": "Cold Foam Series",
-"d": "In house made colombian dark chocolate blended with our double shot espresso Choice of Milk In house made strawberry cold foam",
-"full": "In house made colombian dark chocolate blended with our double shot espresso Choice of Milk In house made strawberry cold foam",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/neapolitan-iced-latte-t.webp",
 "ai": false,
 "sizes": [],
 "base": 12.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -1658,106 +1658,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/neapolitan-iced-latte/ADBLYNGK26GJS44EBNMZ4QRB"
 },
 {
-"n": "S'Mores Iced Latte",
+"n": "スモアアイスラテ",
 "p": "¥1,250",
-"c": "Cold Foam Series",
-"d": "",
-"full": "",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/s-mores-iced-latte-t.webp",
 "ai": true,
 "sizes": [],
 "base": 12.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -1766,106 +1766,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/s-mores-iced-latte/7QMEECCIB476SDMEPX4E5FIY"
 },
 {
-"n": "Sticky Cinnamon Iced Latte",
+"n": "シナモンアイスラテ",
 "p": "¥1,050",
-"c": "Cold Foam Series",
-"d": "",
-"full": "",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/sticky-cinnamon-iced-latte-t.webp",
 "ai": true,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -1874,133 +1874,133 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/sticky-cinnamon-iced-latte/ZOBRHXE6VD37URMZAAISFNPY"
 },
 {
-"n": "The Salty Nut",
+"n": "ソルティナッツ",
 "p": "¥1,150",
-"c": "Cold Foam Series",
-"d": "The Salty Nut is an iced espresso drink inspired by the flavors of a Snickers bar.",
-"full": "The Salty Nut is an iced espresso drink inspired by the flavors of a Snickers bar. It combines a double shot of espresso with your choice of milk, in-house-made Colombian dark chocolate peanut butter, and caramel cold foam.",
+"c": "コールドフォーム",
+"d": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
+"full": "なめらかなコールドフォームをのせた、お店の看板ドリンク。",
 "img": "img/the-salty-nut-t.webp",
 "ai": false,
 "sizes": [],
 "base": 11.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Cold Foam Series",
+"n": "コールドフォーム",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Iced Latte",
+"n": "アイスラテ",
 "p": 0
 },
 {
-"n": "Iced Long Black",
+"n": "アイスロングブラック",
 "p": 0
 },
 {
-"n": "Matcha",
+"n": "抹茶",
 "p": 0
 },
 {
-"n": "Single Origin Cold Brew",
+"n": "シングルオリジン水出し",
 "p": 0
 },
 {
-"n": "Iced Chocolate",
+"n": "アイスチョコレート",
 "p": 0
 }
 ]
@@ -2009,43 +2009,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/the-salty-nut/Q74RTALDDQUSGUNVFUIOVLAX"
 },
 {
-"n": "Babyccino",
+"n": "ベビーチーノ",
 "p": "¥250",
-"c": "Hot Coffee",
-"d": "Steamed milk foam with chocolate sprinkle & marshmallow",
-"full": "Steamed milk foam with chocolate sprinkle & marshmallow",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/babyccino-t.webp",
 "ai": true,
 "sizes": [],
 "base": 2.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -2054,134 +2054,134 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/babyccino/JO6QPX3QIEHQ4OEJGXAWUFRJ"
 },
 {
-"n": "Cappuccino",
+"n": "カプチーノ",
 "p": "¥550 – ¥750",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/cappuccino-t.webp",
 "ai": true,
 "sizes": [
 {
-"n": "Small",
+"n": "S",
 "p": 5.5
 },
 {
-"n": "Regular",
+"n": "M",
 "p": 6.5
 },
 {
-"n": "Large",
+"n": "L",
 "p": 7.5
 }
 ],
 "base": 5.5,
 "groups": [
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Hot / Warm",
+"n": "温度",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Extra Hot",
+"n": "熱め",
 "p": 0
 },
 {
-"n": "Warm",
+"n": "ぬるめ",
 "p": 0
 }
 ]
@@ -2190,134 +2190,134 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cappuccino/ZSGBKJ6WJHFKVTWAIVCKQCD6"
 },
 {
-"n": "Chai Latte",
+"n": "チャイラテ",
 "p": "¥520 – ¥720",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/chai-latte-t.webp",
 "ai": true,
 "sizes": [
 {
-"n": "Small",
+"n": "S",
 "p": 5.2
 },
 {
-"n": "Regular",
+"n": "M",
 "p": 6.2
 },
 {
-"n": "Large",
+"n": "L",
 "p": 7.2
 }
 ],
 "base": 5.2,
 "groups": [
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Hot / Warm",
+"n": "温度",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Extra Hot",
+"n": "熱め",
 "p": 0
 },
 {
-"n": "Warm",
+"n": "ぬるめ",
 "p": 0
 }
 ]
@@ -2326,106 +2326,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chai-latte/EA2NIZWW6COEOJYSL4U3K7PW"
 },
 {
-"n": "Espresso",
+"n": "エスプレッソ",
 "p": "¥450",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/espresso-t.webp",
 "ai": true,
 "sizes": [],
 "base": 4.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -2434,119 +2434,119 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/espresso/FHXHDTAQVUQ6DBF5ODZXLDMW"
 },
 {
-"n": "Flat White",
+"n": "フラットホワイト",
 "p": "¥550 – ¥750",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/flat-white-t.webp",
 "ai": true,
 "sizes": [
 {
-"n": "Small",
+"n": "S",
 "p": 5.5
 },
 {
-"n": "Regular",
+"n": "M",
 "p": 6.5
 },
 {
-"n": "Large",
+"n": "L",
 "p": 7.5
 }
 ],
 "base": 5.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -2555,134 +2555,134 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/flat-white/3IZW5COZT7KYOUGB56WHRKIL"
 },
 {
-"n": "Latte",
+"n": "カフェラテ",
 "p": "¥550 – ¥750",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/latte-t.webp",
 "ai": true,
 "sizes": [
 {
-"n": "Small",
+"n": "S",
 "p": 5.5
 },
 {
-"n": "Regular",
+"n": "M",
 "p": 6.5
 },
 {
-"n": "Large",
+"n": "L",
 "p": 7.5
 }
 ],
 "base": 5.5,
 "groups": [
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Hot / Warm",
+"n": "温度",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Extra Hot",
+"n": "熱め",
 "p": 0
 },
 {
-"n": "Warm",
+"n": "ぬるめ",
 "p": 0
 }
 ]
@@ -2691,119 +2691,119 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/latte/AVHNBME4W526CDCKAUNNSYWL"
 },
 {
-"n": "Long Black",
+"n": "ロングブラック",
 "p": "¥530 – ¥730",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/long-black-t.webp",
 "ai": true,
 "sizes": [
 {
-"n": "Small",
+"n": "S",
 "p": 5.3
 },
 {
-"n": "Regular",
+"n": "M",
 "p": 6.3
 },
 {
-"n": "Large",
+"n": "L",
 "p": 7.3
 }
 ],
 "base": 5.3,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -2812,106 +2812,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/long-black/WRBM5X2R52H5SLWIYFHAVYI3"
 },
 {
-"n": "Magic",
+"n": "マジック",
 "p": "¥600",
-"c": "Hot Coffee",
-"d": "Double ristretto with silky steamed milk, served short for a rich, full coffee flavour. A Melbourne favourite.One size",
-"full": "Double ristretto with silky steamed milk, served short for a rich, full coffee flavour. A Melbourne favourite.One size",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/magic-t.webp",
 "ai": true,
 "sizes": [],
 "base": 6,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -2920,119 +2920,119 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/magic/CSZ4SG4XPI2YPMUAHSHL7VQQ"
 },
 {
-"n": "Matcha Latte",
+"n": "抹茶ラテ",
 "p": "¥600 – ¥800",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/matcha-latte-t.webp",
 "ai": true,
 "sizes": [
 {
-"n": "Small",
+"n": "S",
 "p": 6
 },
 {
-"n": "Regular",
+"n": "M",
 "p": 7
 },
 {
-"n": "Large",
+"n": "L",
 "p": 8
 }
 ],
 "base": 6,
 "groups": [
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -3041,106 +3041,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/matcha-latte/CY3K6QOYBLQFI3G3MQXAOH4T"
 },
 {
-"n": "Piccolo",
+"n": "ピッコロ",
 "p": "¥470",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/piccolo-t.webp",
 "ai": true,
 "sizes": [],
 "base": 4.7,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -3149,43 +3149,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/piccolo/H6H5Q75LNVDHW7YQPPW5UWEC"
 },
 {
-"n": "Tiramisu Latte",
+"n": "ティラミスラテ",
 "p": "¥950",
-"c": "Hot Coffee",
-"d": "",
-"full": "",
+"c": "ホットコーヒー",
+"d": "ていねいに淹れた、あたたかい一杯。",
+"full": "ていねいに淹れた、あたたかい一杯。",
 "img": "img/tiramisu-latte-t.webp",
 "ai": true,
 "sizes": [],
 "base": 9.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -3194,106 +3194,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/tiramisu-latte/H5BOIRDVYNVFDRTA5O3ESW25"
 },
 {
-"n": "Coconut Mango Matcha",
+"n": "ココナッツマンゴー抹茶",
 "p": "¥1,050",
-"c": "Matcha & Tea",
-"d": "",
-"full": "",
+"c": "抹茶・お茶",
+"d": "香りのよい抹茶とお茶。",
+"full": "香りのよい抹茶とお茶。",
 "img": "img/coconut-mango-matcha-t.webp",
 "ai": true,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -3302,43 +3302,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/coconut-mango-matcha/JPQUQ4A2W5EKKC6SRKX2QX7I"
 },
 {
-"n": "Green Tea",
+"n": "緑茶",
 "p": "¥500",
-"c": "Matcha & Tea",
-"d": "",
-"full": "",
+"c": "抹茶・お茶",
+"d": "香りのよい抹茶とお茶。",
+"full": "香りのよい抹茶とお茶。",
 "img": "img/green-tea-t.webp",
 "ai": true,
 "sizes": [],
 "base": 5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -3347,11 +3347,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/green-tea/U7XW4CQX2A3SGROEF5XFVZG6"
 },
 {
-"n": "Lemongrass & Ginger",
+"n": "レモングラス＆ジンジャー",
 "p": "¥500",
-"c": "Matcha & Tea",
-"d": "",
-"full": "",
+"c": "抹茶・お茶",
+"d": "香りのよい抹茶とお茶。",
+"full": "香りのよい抹茶とお茶。",
 "img": "img/lemongrass-ginger-t.webp",
 "ai": true,
 "sizes": [],
@@ -3360,11 +3360,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/lemongrass-ginger/MG6QW5PVJHSOYTTGTT6TKJ6F"
 },
 {
-"n": "Peaches & Cream Matcha",
+"n": "ピーチ＆クリーム抹茶",
 "p": "¥1,250",
-"c": "Matcha & Tea",
-"d": "",
-"full": "",
+"c": "抹茶・お茶",
+"d": "香りのよい抹茶とお茶。",
+"full": "香りのよい抹茶とお茶。",
 "img": "img/peaches-cream-matcha-t.webp",
 "ai": true,
 "sizes": [],
@@ -3373,11 +3373,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/peaches-cream-matcha/3FCMHNLRUJXSRIDPJVAUSBML"
 },
 {
-"n": "Peppermint",
+"n": "ペパーミント",
 "p": "¥500",
-"c": "Matcha & Tea",
-"d": "",
-"full": "",
+"c": "抹茶・お茶",
+"d": "香りのよい抹茶とお茶。",
+"full": "香りのよい抹茶とお茶。",
 "img": "img/peppermint-t.webp",
 "ai": true,
 "sizes": [],
@@ -3386,43 +3386,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/peppermint/LXCT3RHRWPASJFDCUWONMAUS"
 },
 {
-"n": "Ube Cloud Matcha",
+"n": "紫芋クラウド抹茶",
 "p": "¥950",
-"c": "Matcha & Tea",
-"d": "",
-"full": "",
+"c": "抹茶・お茶",
+"d": "香りのよい抹茶とお茶。",
+"full": "香りのよい抹茶とお茶。",
 "img": "img/ube-cloud-matcha-t.webp",
 "ai": true,
 "sizes": [],
 "base": 9.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -3431,43 +3431,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/ube-cloud-matcha/3A3AB2C5NXITAUXOWS2LLIIB"
 },
 {
-"n": "Caramel Milkshake",
+"n": "キャラメルシェイク",
 "p": "¥850",
-"c": "Iced & Shakes",
-"d": "",
-"full": "",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/caramel-milkshake-t.webp",
 "ai": true,
 "sizes": [],
 "base": 8.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -3476,43 +3476,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/caramel-milkshake/PTNAXLR2O37DTLY5MAPRLD6K"
 },
 {
-"n": "Chocolate Milkshake",
+"n": "チョコレートシェイク",
 "p": "¥850",
-"c": "Iced & Shakes",
-"d": "",
-"full": "",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/chocolate-milkshake-t.webp",
 "ai": true,
 "sizes": [],
 "base": 8.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -3521,106 +3521,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chocolate-milkshake/C6TFUC3ADZ5FDY3C7OBJ7BFD"
 },
 {
-"n": "Cold Brew",
+"n": "水出しコーヒー",
 "p": "¥900",
-"c": "Iced & Shakes",
-"d": "",
-"full": "",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/cold-brew-t.webp",
 "ai": true,
 "sizes": [],
 "base": 9,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -3629,43 +3629,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cold-brew/65CIPQ4CGUVSOUY57EDDXL3R"
 },
 {
-"n": "Cookies & Cream Milkshake",
+"n": "クッキー＆クリームシェイク",
 "p": "¥850",
-"c": "Iced & Shakes",
-"d": "",
-"full": "",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/cookies-cream-milkshake-t.webp",
 "ai": true,
 "sizes": [],
 "base": 8.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -3674,106 +3674,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cookies-cream-milkshake/H2NF6DHL4S7RJC7GBPXGNID2"
 },
 {
-"n": "Iced Chai Latte",
+"n": "アイスチャイラテ",
 "p": "¥800",
-"c": "Iced & Shakes",
-"d": "",
-"full": "",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/iced-chai-latte-t.webp",
 "ai": true,
 "sizes": [],
 "base": 8,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
@@ -3782,11 +3782,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/iced-chai-latte/SISI5IHO5DRTYQMCRQNWNM2K"
 },
 {
-"n": "Iced Coffee",
+"n": "アイスコーヒー",
 "p": "¥800",
-"c": "Iced & Shakes",
-"d": "coffee; milk and ice cream",
-"full": "coffee; milk and ice cream",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/iced-coffee-t.webp",
 "ai": true,
 "sizes": [],
@@ -3795,70 +3795,70 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/iced-coffee/NSX2CNFGRJCK6NCZQUBO62WN"
 },
 {
-"n": "Iced Matcha",
+"n": "アイス抹茶",
 "p": "¥850",
-"c": "Iced & Shakes",
-"d": "Ceremonial Grade Matcha Choose Your Flavour Strawberry/Mango/Ube",
-"full": "Ceremonial Grade Matcha Choose Your Flavour Strawberry/Mango/Ube",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/iced-matcha-t.webp",
 "ai": true,
 "sizes": [],
 "base": 8.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Matcha Add Ons",
+"n": "抹茶トッピング",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Strawberry",
+"n": "いちご",
 "p": 1.5
 },
 {
-"n": "Mango",
+"n": "マンゴー",
 "p": 1.5
 },
 {
-"n": "Blueberry",
+"n": "ブルーベリー",
 "p": 1.5
 },
 {
-"n": "Caramel",
+"n": "キャラメル",
 "p": 1
 },
 {
-"n": "Ube",
+"n": "紫芋",
 "p": 1.5
 }
 ]
@@ -3867,106 +3867,106 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/iced-matcha/KG55GXKUFXU6RVZYLFR6ZSHY"
 },
 {
-"n": "Iced Mocha",
+"n": "アイスモカ",
 "p": "¥850",
-"c": "Iced & Shakes",
-"d": "",
-"full": "",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/iced-mocha-t.webp",
 "ai": true,
 "sizes": [],
 "base": 8.5,
 "groups": [
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -3975,11 +3975,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/iced-mocha/5FPGTMZFVNVMZJRGMVWOPVHL"
 },
 {
-"n": "Vanilla Milkshake",
+"n": "バニラシェイク",
 "p": "¥850",
-"c": "Iced & Shakes",
-"d": "",
-"full": "",
+"c": "アイス・シェイク",
+"d": "ひんやり冷たいドリンクとシェイク。",
+"full": "ひんやり冷たいドリンクとシェイク。",
 "img": "img/vanilla-milk-shake-t.webp",
 "ai": true,
 "sizes": [],
@@ -3988,11 +3988,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/vanilla-milk-shake/DP6NGLB5LRUKQOH2OEMWGF3R"
 },
 {
-"n": "Acai Power Smoothie",
+"n": "アサイーパワースムージー",
 "p": "¥1,150",
-"c": "Smoothies & Acai",
-"d": "",
-"full": "",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/acai-power-smootie-t.webp",
 "ai": true,
 "sizes": [],
@@ -4001,51 +4001,51 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/acai-power-smootie/33QVXIPKDGE2K3SINVFXAXT7"
 },
 {
-"n": "Açai Classic Bowl",
+"n": "アサイーボウル",
 "p": "¥2,050",
-"c": "Smoothies & Acai",
-"d": "Açai, banana, berries, granola, & honey + Add ons",
-"full": "Açai, banana, berries, granola, & honey + Add ons",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/a-ai-classic-bowl-t.webp",
 "ai": true,
 "sizes": [],
 "base": 20.5,
 "groups": [
 {
-"n": "Acai Add Ons",
+"n": "アサイートッピング",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Strawberry",
+"n": "いちご",
 "p": 2
 },
 {
-"n": "Blueberry",
+"n": "ブルーベリー",
 "p": 2
 },
 {
-"n": "Pistachio",
+"n": "ピスタチオ",
 "p": 0
 },
 {
-"n": "Peanut butter",
+"n": "ピーナッツバター",
 "p": 0
 },
 {
-"n": "Kiwi fruit",
+"n": "キウイ",
 "p": 0
 },
 {
-"n": "Extra granola",
+"n": "グラノーラ追加",
 "p": 0
 },
 {
-"n": "Nutella",
+"n": "ヌテラ",
 "p": 0
 },
 {
-"n": "Biscoff",
+"n": "ビスコフ",
 "p": 0
 }
 ]
@@ -4054,11 +4054,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/a-ai-classic-bowl/JBWKZ63K4YYJZZALJBJDICKN"
 },
 {
-"n": "Berry Blush",
+"n": "ベリーブラッシュ",
 "p": "¥1,250",
-"c": "Smoothies & Acai",
-"d": "Berry Blush combines strawberry, raspberry, and blueberry with banana and coconut milk.",
-"full": "Berry Blush combines strawberry, raspberry, and blueberry with banana and coconut milk. This fruit blend brings together the flavors of mixed berries and banana in a smooth, creamy drink. Enjoy it as a refreshing option for breakfast or a snack.",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/berry-blush-t.webp",
 "ai": false,
 "sizes": [],
@@ -4067,11 +4067,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/berry-blush/HH5MKVYRI6GO7TQ5DR5ZBS36"
 },
 {
-"n": "Blue Ocean",
+"n": "ブルーオーシャン",
 "p": "¥1,450",
-"c": "Smoothies & Acai",
-"d": "",
-"full": "",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/blue-ocean-t.webp",
 "ai": true,
 "sizes": [],
@@ -4080,11 +4080,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/blue-ocean/RSPUNPIHH634DQKM7HG5UT3F"
 },
 {
-"n": "Chia Pudding Cup",
+"n": "チアプディング",
 "p": "¥1,090",
-"c": "Smoothies & Acai",
-"d": "made fresh daily topped with berries and coconut flakes",
-"full": "made fresh daily topped with berries and coconut flakes",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/chia-pudding-cup-t.webp",
 "ai": true,
 "sizes": [],
@@ -4093,11 +4093,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chia-pudding-cup/JWAU2QJP3NCFDCMREYCH6XNS"
 },
 {
-"n": "Dragon Kiss",
+"n": "ドラゴンフルーツ",
 "p": "¥1,250",
-"c": "Smoothies & Acai",
-"d": "Dragon Kiss combines mango, dragon fruit, and strawberry with coconut water.",
-"full": "Dragon Kiss combines mango, dragon fruit, and strawberry with coconut water. The blend brings together tropical fruit flavors with a refreshing coconut water base. Enjoy it chilled as a ready-to-drink beverage.",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/dragon-kiss-t.webp",
 "ai": false,
 "sizes": [],
@@ -4106,11 +4106,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/dragon-kiss/TD4GI2XUBGYSDLPQCZLKDTK2"
 },
 {
-"n": "Green Machine",
+"n": "グリーンスムージー",
 "p": "¥1,250",
-"c": "Smoothies & Acai",
-"d": "Mango,pineapple,passionfruit,,banana and greens",
-"full": "Mango,pineapple,passionfruit, ,banana and greens",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/green-machine-t.webp",
 "ai": false,
 "sizes": [],
@@ -4119,11 +4119,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/green-machine/KLMLMUFR265AU2CNEA72X2P6"
 },
 {
-"n": "Mango Mood",
+"n": "マンゴームード",
 "p": "¥1,250",
-"c": "Smoothies & Acai",
-"d": "Its bright, fruity taste offers an uplifting appeal, making it a fitting choice for a flavorful break.",
-"full": "Mango Mood brings a tropical mango flavor to a convenient format for easy enjoyment. Its bright, fruity taste offers an uplifting appeal, making it a fitting choice for a flavorful break. Enjoy Mango Mood whenever you’re in the mood for a tropical-inspired treat.",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/mango-mood-t.webp",
 "ai": false,
 "sizes": [],
@@ -4132,11 +4132,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mango-mood/24BAF6DEKBGIY2E6UEOVS3SL"
 },
 {
-"n": "Mini Acai Cup",
+"n": "ミニアサイー",
 "p": "¥1,450",
-"c": "Smoothies & Acai",
-"d": "",
-"full": "",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/mini-acai-cup-t.webp",
 "ai": true,
 "sizes": [],
@@ -4145,11 +4145,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mini-acai-cup/Q3M2ZKD53FG3R7EAWMABDJMO"
 },
 {
-"n": "Peachy Coco",
+"n": "ピーチココ",
 "p": "¥1,250",
-"c": "Smoothies & Acai",
-"d": "Mango,pineapple, passionfruit & Banana",
-"full": "Mango,pineapple, passionfruit & Banana",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/peachy-coco-t.webp",
 "ai": false,
 "sizes": [],
@@ -4158,11 +4158,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/peachy-coco/XSCI4ISDHATP5GYBH3ACDNSF"
 },
 {
-"n": "Tropical Crush",
+"n": "トロピカル",
 "p": "¥1,250",
-"c": "Smoothies & Acai",
-"d": "Mango,Pineapple, passionfruit, and banana",
-"full": "Mango,Pineapple, passionfruit , and banana",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/tropical-crush-t.webp",
 "ai": false,
 "sizes": [],
@@ -4171,11 +4171,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/tropical-crush/ARFJHLRBXOGAOMIEKQA33E7O"
 },
 {
-"n": "Tropical Green Glow",
+"n": "トロピカルグリーン",
 "p": "¥1,150",
-"c": "Smoothies & Acai",
-"d": "",
-"full": "",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/tropical-green-glow-t.webp",
 "ai": true,
 "sizes": [],
@@ -4184,11 +4184,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/tropical-green-glow/4QJFSL2BOQR3KEVPS7R7GDPN"
 },
 {
-"n": "Yoghurt Granola Cup",
+"n": "ヨーグルトグラノーラ",
 "p": "¥1,190",
-"c": "Smoothies & Acai",
-"d": "Greek yoghurt with crunchy granola and honey and fresh season fruits",
-"full": "Greek yoghurt with crunchy granola and honey and fresh season fruits",
+"c": "スムージー・アサイー",
+"d": "フルーツたっぷりのスムージーとアサイー。",
+"full": "フルーツたっぷりのスムージーとアサイー。",
 "img": "img/yoghurt-granola-cup-t.webp",
 "ai": true,
 "sizes": [],
@@ -4197,27 +4197,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/yoghurt-granola-cup/MJD7J2DGKWMK2T7EWMHERBQE"
 },
 {
-"n": "Bacon & Egg Roll",
+"n": "ベーコンエッグロール",
 "p": "¥890",
-"c": "Food",
-"d": "Crispy bacon and a freshly cooked egg are served together in a soft brioche bun.",
-"full": "Crispy bacon and a freshly cooked egg are served together in a soft brioche bun. Savory flavors make this a satisfying breakfast sandwich.add cheese, hash brown or avocado",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/bacon-egg-roll-t.webp",
 "ai": false,
 "sizes": [],
 "base": 8.9,
 "groups": [
 {
-"n": "Sauces",
+"n": "ソース",
 "min": 1,
 "max": 7,
 "ch": [
 {
-"n": "Cheese",
+"n": "チーズ",
 "p": 1
 },
 {
-"n": "Hashbrown",
+"n": "ハッシュブラウン",
 "p": 1.5
 },
 {
@@ -4225,35 +4225,35 @@ window.KOVI_MENU = {
 "p": 0
 },
 {
-"n": "Tomato",
+"n": "トマト",
 "p": 0
 },
 {
-"n": "Blue Cheese Sauce",
+"n": "ブルーチーズソース",
 "p": 0
 },
 {
-"n": "Aioli",
+"n": "アイオリ",
 "p": 0
 },
 {
-"n": "Peri-Peri",
+"n": "ピリピリ",
 "p": 0
 },
 {
-"n": "Mustard",
+"n": "マスタード",
 "p": 0
 },
 {
-"n": "Truffle Mayo",
+"n": "トリュフマヨ",
 "p": 0
 },
 {
-"n": "Hollandaise",
+"n": "オランデーズ",
 "p": 0
 },
 {
-"n": "NO SAUCE",
+"n": "ソースなし",
 "p": 0
 }
 ]
@@ -4262,11 +4262,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/bacon-egg-roll/GTNBYF6L5WN7Q74XECWGWK3U"
 },
 {
-"n": "Breakfast Wrap (2 pieces)",
+"n": "ブレックファストラップ（2個）",
 "p": "¥1,500",
-"c": "Food",
-"d": "Two breakfast wraps filled with scrambled eggs, melted cheese, smoked short cut bacon & crispy hash brown wrapped in a soft spinach tortilla.",
-"full": "Two breakfast wraps filled with scrambled eggs, melted cheese, smoked short cut bacon & crispy hash brown wrapped in a soft spinach tortilla.",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/breakfast-wrap-2-pieces-t.webp",
 "ai": false,
 "sizes": [],
@@ -4275,27 +4275,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/breakfast-wrap-2-pieces-/JEDFDKFUHZYK2JVV6SU76LKF"
 },
 {
-"n": "Breakfast Wrap 1 piece",
+"n": "ブレックファストラップ（1個）",
 "p": "¥790",
-"c": "Food",
-"d": "A warm breakfast wrap filled with fluffy scrambled eggs, melted cheese, and smoked short cut bacon, all tucked into a soft spinach and herb tortilla.",
-"full": "A warm breakfast wrap filled with fluffy scrambled eggs, melted cheese, and smoked short cut bacon, all tucked into a soft spinach and herb tortilla.",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/breakfast-wrap-1-piece-t.webp",
 "ai": false,
 "sizes": [],
 "base": null,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4304,11 +4304,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/breakfast-wrap-1-piece/7BLFJN4WINWGWP4D4OEFGK22"
 },
 {
-"n": "Chicken & Avo Ciabatta",
+"n": "チキン＆アボカドチャバタ",
 "p": "¥1,190",
-"c": "Food",
-"d": "made on Burleigh Bakers sourdough ciabbatta with feta cheese and mayo",
-"full": "made on Burleigh Bakers sourdough ciabbatta with feta cheese and mayo",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/chicken-avo-ciabatta-t.webp",
 "ai": true,
 "sizes": [],
@@ -4317,27 +4317,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chicken-avo-ciabatta/5JAWD26HYROGKOKN3XDWSNGP"
 },
 {
-"n": "Chicken Bagel",
+"n": "チキンベーグル",
 "p": "¥1,390",
-"c": "Food",
-"d": "",
-"full": "",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/chicken-bagel-t.webp",
 "ai": true,
 "sizes": [],
 "base": 13.9,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4346,11 +4346,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chicken-bagel/CRDHQNWPKUHTRNX7KQBDHKKM"
 },
 {
-"n": "Chicken Burger",
+"n": "チキンバーガー",
 "p": "¥1,490",
-"c": "Food",
-"d": "Chicken schnitzel oven baked Fresh cos lettuce Cesar dressing Parmesan cheese Smokey chipotle mayo",
-"full": "Chicken schnitzel oven baked Fresh cos lettuce Cesar dressing Parmesan cheese Smokey chipotle mayo",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/chicken-burger-t.webp",
 "ai": true,
 "sizes": [],
@@ -4359,27 +4359,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chicken-burger/FK7CBHFZQ2YFAUOMZPNK5A3J"
 },
 {
-"n": "Chicken Wrap 1 Piece",
+"n": "チキンラップ",
 "p": "¥850",
-"c": "Food",
-"d": "chicken schnitzel iceberg lettuce bellini tomatoes avocado parmesan cheese finished with a smokey chipotle sauce half wrap of a 12 * 12 inch wrap",
-"full": "chicken schnitzel iceberg lettuce bellini tomatoes avocado parmesan cheese finished with a smokey chipotle sauce half wrap of a 12 * 12 inch wrap",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/chicken-wrap-1-piece-t.webp",
 "ai": true,
 "sizes": [],
 "base": null,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4388,11 +4388,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chicken-wrap-1-piece/XAEWMBUHZ3ETVBFKX745IQGM"
 },
 {
-"n": "Feta & Spinach Roll",
+"n": "フェタ＆ほうれん草ロール",
 "p": "¥850",
-"c": "Food",
-"d": "",
-"full": "",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/fetta-spinach-roll-t.webp",
 "ai": true,
 "sizes": [],
@@ -4401,27 +4401,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/fetta-spinach-roll/5XXYCXRABCTFGRFEURTM3IYB"
 },
 {
-"n": "Ham & Cheese Croissant",
+"n": "ハムチーズクロワッサン",
 "p": "¥950",
-"c": "Food",
-"d": "sourdough croissaint over 30 hrs fermented with smoked ham and sliced cheese",
-"full": "sourdough croissaint over 30 hrs fermented with smoked ham and sliced cheese",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/ham-cheese-croissant-t.webp",
 "ai": true,
 "sizes": [],
 "base": 9.5,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4430,27 +4430,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/-ham-cheese-croissant/WPVW7DBV7K6C3GAFX3YNX75O"
 },
 {
-"n": "Ham & Cheese Toastie",
+"n": "ハムチーズトースト",
 "p": "¥1,050",
-"c": "Food",
-"d": "Smoked ham and melted cheese on toasted sourdough bagel",
-"full": "Smoked ham and melted cheese on toasted sourdough bagel",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/ham-cheese-toastie-t.webp",
 "ai": true,
 "sizes": [],
 "base": 10.5,
 "groups": [
 {
-"n": "Sauces",
+"n": "ソース",
 "min": 1,
 "max": 7,
 "ch": [
 {
-"n": "Cheese",
+"n": "チーズ",
 "p": 1
 },
 {
-"n": "Hashbrown",
+"n": "ハッシュブラウン",
 "p": 1.5
 },
 {
@@ -4458,35 +4458,35 @@ window.KOVI_MENU = {
 "p": 0
 },
 {
-"n": "Tomato",
+"n": "トマト",
 "p": 0
 },
 {
-"n": "Blue Cheese Sauce",
+"n": "ブルーチーズソース",
 "p": 0
 },
 {
-"n": "Aioli",
+"n": "アイオリ",
 "p": 0
 },
 {
-"n": "Peri-Peri",
+"n": "ピリピリ",
 "p": 0
 },
 {
-"n": "Mustard",
+"n": "マスタード",
 "p": 0
 },
 {
-"n": "Truffle Mayo",
+"n": "トリュフマヨ",
 "p": 0
 },
 {
-"n": "Hollandaise",
+"n": "オランデーズ",
 "p": 0
 },
 {
-"n": "NO SAUCE",
+"n": "ソースなし",
 "p": 0
 }
 ]
@@ -4495,27 +4495,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/ham-cheese-toastie-/NOGJMFZEH7IUYHZFBEXKMQMM"
 },
 {
-"n": "Ham, Cheese & Tomato Toastie",
+"n": "ハムチーズトマトトースト",
 "p": "¥1,150",
-"c": "Food",
-"d": "A toasted sourdough bagel filled with savory ham, melted cheese, and juicy tomato.",
-"full": "A toasted sourdough bagel filled with savory ham, melted cheese, and juicy tomato.",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/ham-cheese-tomato-toastie-t.webp",
 "ai": true,
 "sizes": [],
 "base": 11.5,
 "groups": [
 {
-"n": "Sauces",
+"n": "ソース",
 "min": 1,
 "max": 7,
 "ch": [
 {
-"n": "Cheese",
+"n": "チーズ",
 "p": 1
 },
 {
-"n": "Hashbrown",
+"n": "ハッシュブラウン",
 "p": 1.5
 },
 {
@@ -4523,35 +4523,35 @@ window.KOVI_MENU = {
 "p": 0
 },
 {
-"n": "Tomato",
+"n": "トマト",
 "p": 0
 },
 {
-"n": "Blue Cheese Sauce",
+"n": "ブルーチーズソース",
 "p": 0
 },
 {
-"n": "Aioli",
+"n": "アイオリ",
 "p": 0
 },
 {
-"n": "Peri-Peri",
+"n": "ピリピリ",
 "p": 0
 },
 {
-"n": "Mustard",
+"n": "マスタード",
 "p": 0
 },
 {
-"n": "Truffle Mayo",
+"n": "トリュフマヨ",
 "p": 0
 },
 {
-"n": "Hollandaise",
+"n": "オランデーズ",
 "p": 0
 },
 {
-"n": "NO SAUCE",
+"n": "ソースなし",
 "p": 0
 }
 ]
@@ -4560,11 +4560,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/ham-cheese-tomato-toastie/Q5DMD7YU5CQXADTVWTWX4DSG"
 },
 {
-"n": "Mortadella Croissant",
+"n": "モルタデッラクロワッサン",
 "p": "¥1,590",
-"c": "Food",
-"d": "Flaky sourdough croissant filled with pistachio mortadella, pesto, truffle, sun-dried tomatoes, and peppery rocket leaves.",
-"full": "Flaky sourdough croissant filled with pistachio mortadella, pesto, truffle, sun-dried tomatoes, and peppery rocket leaves.",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/mortadella-croissant-t.webp",
 "ai": false,
 "sizes": [],
@@ -4573,11 +4573,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mortadella-croissant/7EIOKBTDJRSSFG5XINN3XX45"
 },
 {
-"n": "Roast Beef Brekky Roll",
+"n": "ローストビーフロール",
 "p": "¥1,590",
-"c": "Food",
-"d": "2 slices of Roast beef, fried egg, cheese, truffle mayo, dijon mustard brioche buns",
-"full": "2 slices of Roast beef, fried egg, cheese, truffle mayo, dijon mustard brioche buns",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/roast-beef-brekky-roll-t.webp",
 "ai": false,
 "sizes": [],
@@ -4586,11 +4586,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/roast-beef-brekky-roll/7O6CXMUC5CHNZDSRDANWKNMP"
 },
 {
-"n": "Salmon Bagel",
+"n": "サーモンベーグル",
 "p": "¥1,590",
-"c": "Food",
-"d": "Smoked salmon, creamy cream cheese, smashed avocado, and crisp red onion layered on a toasted sourdough bagel.",
-"full": "Smoked salmon, creamy cream cheese, smashed avocado, and crisp red onion layered on a toasted sourdough bagel.",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/salmon-bagel-t.webp",
 "ai": false,
 "sizes": [],
@@ -4599,39 +4599,39 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/salmon-bagel/VZMZKTHVUS7TTI7FWWVQZMVO"
 },
 {
-"n": "Smashed Avo & Feta",
+"n": "アボカド＆フェタトースト",
 "p": "¥1,150",
-"c": "Food",
-"d": "Thick-cut Burleigh Baker sourdough topped with creamy smashed avocado, crumbled feta, and a drizzle of tangy balsamic glaze.",
-"full": "Thick-cut Burleigh Baker sourdough topped with creamy smashed avocado, crumbled feta, and a drizzle of tangy balsamic glaze.",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/smashed-avo-feta-t.webp",
 "ai": false,
 "sizes": [],
 "base": 11.5,
 "groups": [
 {
-"n": "Open Toastie Add Ons",
+"n": "トーストのトッピング",
 "min": 1,
 "max": 0,
 "ch": [
 {
-"n": "Avocado",
+"n": "アボカド",
 "p": 3.5
 },
 {
-"n": "Egg",
+"n": "たまご",
 "p": 2.5
 },
 {
-"n": "Bacon",
+"n": "ベーコン",
 "p": 3
 },
 {
-"n": "Mushroom",
+"n": "きのこ",
 "p": 3.5
 },
 {
-"n": "No Add On",
+"n": "なし",
 "p": 0
 }
 ]
@@ -4640,11 +4640,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/smashed-avo-feta/T4VWKZHZNEHEJSIKF4LCVETU"
 },
 {
-"n": "Three Cheese Toastie",
+"n": "3種チーズトースト",
 "p": "¥990",
-"c": "Food",
-"d": "Mozzarella, Cheddar, and tasty cheese melt",
-"full": "Mozzarella, Cheddar, and tasty cheese melt",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/three-cheese-toastie-t.webp",
 "ai": true,
 "sizes": [],
@@ -4653,27 +4653,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/three-cheese-toastie/ETJTZWMKO7FOCWP5URQVP5TM"
 },
 {
-"n": "Truffle & Basil Pesto Chicken Croissant",
+"n": "トリュフバジルチキンクロワッサン",
 "p": "¥1,590",
-"c": "Food",
-"d": "Chicken on sourdough croissaint with basil pesto, truffle, sun-dried tomatoes, and melted mozzarella.",
-"full": "Chicken on sourdough croissaint with basil pesto, truffle, sun-dried tomatoes, and melted mozzarella. Served on sourdough focaccia with a savory, herbaceous flavor and a tender, chewy texture.",
+"c": "フード",
+"d": "毎朝つくる、できたてのフード。",
+"full": "毎朝つくる、できたてのフード。",
 "img": "img/truffle-basil-pesto-chicken-croissaint-t.webp",
 "ai": false,
 "sizes": [],
 "base": 15.9,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4682,11 +4682,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/truffle-basil-pesto-chicken-croissaint/I3SQXYXFW6GFKW24ZPA35DQ2"
 },
 {
-"n": "Almond Croissant",
+"n": "アーモンドクロワッサン",
 "p": "¥920",
-"c": "Bakery & Cookies",
-"d": "Boozy Rum & Almond Twice-Baked Croissant.",
-"full": "Boozy Rum & Almond Twice-Baked Croissant. We soak a golden butter croissant in a rich, dark rum syrup, load it with almond frangipane, and finish it with a blanket of flaked almonds that toast to a golden, nutty crunch on the second bake. Rich, aromatic, and deeply indulgent, it’s a showstopping counter piece designed to captivate sophisticated palates, boost ticket sizes, and turn casual coffee runs into luxury treat moments.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/almond-croissant-t.webp",
 "ai": false,
 "sizes": [],
@@ -4695,11 +4695,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/almond-croissant/HEXXJLEARPFQCPXCFXFF4MLK"
 },
 {
-"n": "Birthday Cake",
+"n": "バースデーケーキ",
 "p": "¥990",
-"c": "Bakery & Cookies",
-"d": "About the product A sweet dough mixed with malt powder, loaded with caramelised white chocolate chips and of course, sprinkles!",
-"full": "About the product A sweet dough mixed with malt powder, loaded with caramelised white chocolate chips and of course, sprinkles! Ingredients: Plain Flour (Wheat), Brown Sugar, White Chocolate (13%) (Sugar, Cocoa butter, Full cream Milk powder, Emulsifier, Soy lecithin, Vanillin), Unsalted Butter (Milk), Caster Sugar, Sprinkles (Sugar, Vegetable Fat (emulsifiers 322- Soy Lecithin), Glucose (from Wheat), Colours (124, 110, 123, 102, 133, 122) Glazing Agent), Egg, Malted Milk Powder (Milk), Pasteurized Egg Yolk, Vanilla Paste, Baking Powder, Baking Soda, Table Salt. Allergens: Contains Wheat, Glut",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/birthday-cake-t.webp",
 "ai": false,
 "sizes": [],
@@ -4708,11 +4708,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/birthday-cake/RNAMCFJR5D2VWG7S45H7SIKR"
 },
 {
-"n": "Brown Butter Choc Chip GF",
+"n": "焦がしバターチョコチップ（GF）",
 "p": "¥990",
-"c": "Bakery & Cookies",
-"d": "A brown butter NY style cookie made with Gluten Free Flour pumped with milk and dark chocolate, and topped with sea salt Allergens: Contains Soy, Milk, Egg.",
-"full": "A brown butter NY style cookie made with Gluten Free Flour pumped with milk and dark chocolate, and topped with sea salt Allergens: Contains Soy, Milk, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/brown-butter-choc-chip-gf-t.webp",
 "ai": true,
 "sizes": [],
@@ -4721,11 +4721,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/brown-butter-choc-chip-gf/YIBAKMBD2JT4M6YTMIMKY3JD"
 },
 {
-"n": "Bueno Donut",
+"n": "ブエノドーナツ",
 "p": "¥550",
-"c": "Bakery & Cookies",
-"d": "Built on a pillowy, slow-fermented donut base, each oversized treat is generously filled with a silky hazelnut-chocolate cream, dipped in sugar.",
-"full": "Built on a pillowy, slow-fermented donut base, each oversized treat is generously filled with a silky hazelnut-chocolate cream, dipped in sugar. It offers an irresistible mix of smooth creaminess, light dough, and Bueno flavour—making it a viral, Instagram",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/bueno-donut-t.webp",
 "ai": true,
 "sizes": [],
@@ -4734,11 +4734,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/bueno-donut/UMMZSEOHCHQVDULSKCQ4EE5F"
 },
 {
-"n": "Caramel Slice Cookie",
+"n": "キャラメルクッキー",
 "p": "¥990",
-"c": "Bakery & Cookies",
-"d": "About the product A chocolatey cocoa cookie filled with milk chocolate, a caramel filling and baked onto a shortbread cookie base.",
-"full": "About the product A chocolatey cocoa cookie filled with milk chocolate, a caramel filling and baked onto a shortbread cookie base. Ingredients: Plain Flour (Wheat), Milk Compound Chocolate (20%) (Sugar, hydrogenated vegetable oil, milk solids, cocoa powder, emulsifier (Soy lecithin), stabiliser (492) emulsifier (476), flavourings), Unsalted Butter (Milk), Brown Sugar, Dulce de Leche (Milk) (Whole Milk (61%) sugar, dried skimmed Milk) (13%), Caster Sugar, Egg, Cocoa Powder, Vanilla Paste, Baking Powder, Baking Soda, Table Salt. Allergens: Contains Wheat, Gluten, Milk, Soy, Egg. Halal Friendly",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/caramel-slice-cookie-t.webp",
 "ai": false,
 "sizes": [],
@@ -4747,11 +4747,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/caramel-slice-cookie/J734NENV5LCPFFOS3QIRQUR7"
 },
 {
-"n": "Cherry Danish",
+"n": "チェリーデニッシュ",
 "p": "¥750",
-"c": "Bakery & Cookies",
-"d": "",
-"full": "",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/cherry-danish-t.webp",
 "ai": true,
 "sizes": [],
@@ -4760,11 +4760,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cherry-danish/JUMWUBH6GLQN55YYYH4KHVEK"
 },
 {
-"n": "Choc-Biscoff Croissant",
+"n": "チョコビスコフクロワッサン",
 "p": "¥890",
-"c": "Bakery & Cookies",
-"d": "We take a flaky chocolate croissant, generously stuff it with rich, spiced Biscoff frangipane, and twice-bake it to perfection before finishing it with a silky Biscoff dr",
-"full": "We take a flaky chocolate croissant, generously stuff it with rich, spiced Biscoff frangipane, and twice-bake it to perfection before finishing it with a silky Biscoff drizzle and crunchy cookie crumb. The irresistible combination of warm spiced caramel, dark chocolate, and multi-textured crunch makes this an effortless.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/choc-biscoff-croissaint-t.webp",
 "ai": false,
 "sizes": [],
@@ -4773,27 +4773,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/choc-biscoff-croissaint/DEYUFQG22HPXDULVHLG2KCD4"
 },
 {
-"n": "Chocolate Croissant",
+"n": "チョコクロワッサン",
 "p": "¥850",
-"c": "Bakery & Cookies",
-"d": "",
-"full": "",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/chocolate-croissaint-t.webp",
 "ai": false,
 "sizes": [],
 "base": 7.5,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4802,27 +4802,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chocolate-croissaint/MFH3H6Q53DSJ5O4XTQUBCUPA"
 },
 {
-"n": "Chocolate Croissant",
+"n": "チョコクロワッサン",
 "p": "¥750",
-"c": "Bakery & Cookies",
-"d": "Made from our signature hand-rolled French butter croissant dough, each pastry enfolds two premium French dark chocolate batons that melt into rich, silky ribbons during ",
-"full": "Made from our signature hand-rolled French butter croissant dough, each pastry enfolds two premium French dark chocolate batons that melt into rich, silky ribbons during baking. The contrast between the ultra-flaky, buttery exterior and the bittersweet chocolate center makes this an irresistible cafe essential.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/chocolate-croissaint-t.webp",
 "ai": false,
 "sizes": [],
 "base": 7.5,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4831,11 +4831,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/chocolate-croissaint/MFH3H6Q53DSJ5O4XTQUBCUPA"
 },
 {
-"n": "Cookie BUENO",
+"n": "ブエノクッキー",
 "p": "¥990",
-"c": "Bakery & Cookies",
-"d": "A milk choc chip cookie with crunchy pieces of wafer throughout.",
-"full": "A milk choc chip cookie with crunchy pieces of wafer throughout. Filled with a white hazelnut spread and topped with chocolate flakes Ingredients: Plain Flour (Wheat), Milk Chocolate (17%) (Sugar, cocoa butter, milk solids, cocoa mass, emulsifier (Soy lecithin), natural flavourings), Brown Sugar, Unsalted Butter (Milk), Egg, Caster Sugar, Irca Nocciolata Bianca (Veg oils, sugar, Hazelnuts, Skimmed Milk powder, Whey powder, Lactose, emulsifier; Soy lecithin, flavours), Feuiletine (Wheat flour, Concentrated Butter (Milk), Milk sugar, Milk proteins, salt, malt extract (barley), and a raising agen",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/cookie-bueno-t.webp",
 "ai": false,
 "sizes": [],
@@ -4844,27 +4844,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cookie-bueno/TW7FLV3S6274PUVUR5UMTJOA"
 },
 {
-"n": "Cruffin -  Assorted",
+"n": "クラフィン（各種）",
 "p": "¥750",
-"c": "Bakery & Cookies",
-"d": "nutella tiramisu or raspberry",
-"full": "nutella tiramisu or raspberry",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/cruffin-assorted-t.webp",
 "ai": true,
 "sizes": [],
 "base": 7.5,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4873,11 +4873,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cruffin-assorted/N7VYZZOMG3G7AXJSBS7NR3DY"
 },
 {
-"n": "Danish - Mango & Toasted Coconut",
+"n": "マンゴーココナッツデニッシュ",
 "p": "¥750",
-"c": "Bakery & Cookies",
-"d": "Our signature golden, butter-laminated Danish is filled with a vibrant mango compote and velvety coconut custard, then topped with toasted coconut flakes and a delicate d",
-"full": "Our signature golden, butter-laminated Danish is filled with a vibrant mango compote and velvety coconut custard, then topped with toasted coconut flakes and a delicate dusting of powdered sugar.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/danish-mango-toasted-coconut-t.webp",
 "ai": false,
 "sizes": [],
@@ -4886,27 +4886,27 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/danish-mango-toasted-coconut/RK326JBUVOLH43YYIO5ICHOC"
 },
 {
-"n": "Danish - Spiced Apple, Blueberry & Almond",
+"n": "りんごブルーベリーデニッシュ",
 "p": "¥850",
-"c": "Bakery & Cookies",
-"d": "Golden, butter-laminated pastry wrapped around a luscious filling of warm, spiced apple compote, sweet-tart blueberries, and velvety almond frangipane.",
-"full": "Golden, butter-laminated pastry wrapped around a luscious filling of warm, spiced apple compote, sweet-tart blueberries, and velvety almond frangipane. Finished with a scatter of toasted sliced almonds and a light dusting of powdered sugar, this pastry delivers a harmonious blend of crisp, buttery layers, nutty richness, and a bright burst of spiced fruit.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/danish-spiced-apple-blueberry-almond-t.webp",
 "ai": false,
 "sizes": [],
 "base": 8.5,
 "groups": [
 {
-"n": "Preparation",
+"n": "仕上げ",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Fresh",
+"n": "そのまま",
 "p": 0
 },
 {
-"n": "Toasted",
+"n": "トースト",
 "p": 0
 }
 ]
@@ -4915,11 +4915,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/danish-spiced-apple-blueberry-almond/2XZQMP7RCDB42XCWQM7YHFHZ"
 },
 {
-"n": "Milk Choc Chip",
+"n": "ミルクチョコチップ",
 "p": "¥890",
-"c": "Bakery & Cookies",
-"d": "Our classic thick cookie loaded with milk chocolate chips Allergens: Contains Milk, Soy, Wheat, Gluten, Egg.",
-"full": "Our classic thick cookie loaded with milk chocolate chips Allergens: Contains Milk, Soy, Wheat, Gluten, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts. Halal friendly",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/milk-choc-chip-t.webp",
 "ai": true,
 "sizes": [],
@@ -4928,11 +4928,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/milk-choc-chip/HC5CV4EVHRFVK5D7IOV6MIPI"
 },
 {
-"n": "Mini Pastries",
+"n": "ミニペストリー",
 "p": "¥490",
-"c": "Bakery & Cookies",
-"d": "apple crumble, almond croissant, apricot danish, cherry danish",
-"full": "apple crumble, almond croissant, apricot danish, cherry danish",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/mini-pastries-t.webp",
 "ai": true,
 "sizes": [],
@@ -4941,11 +4941,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mini-pastries/AQALZ5M3IBCZ2A55IBJ7LRXS"
 },
 {
-"n": "Mixed Berry Danish",
+"n": "ミックスベリーデニッシュ",
 "p": "¥850",
-"c": "Bakery & Cookies",
-"d": "Danish with house blueberry jam, topped with raspberries and custard made from free range eggs and cream",
-"full": "Danish with house blueberry jam, topped with raspberries and custard made from free range eggs and cream",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/mixed-berry-danish-t.webp",
 "ai": true,
 "sizes": [],
@@ -4954,11 +4954,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mixed-berry-danish/BJOV6I3FU6YRXFO3NR7K3KS2"
 },
 {
-"n": "Mushroom Quiche",
+"n": "きのこキッシュ",
 "p": "¥1,490",
-"c": "Bakery & Cookies",
-"d": "",
-"full": "",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/mashroom-quiche-t.webp",
 "ai": true,
 "sizes": [],
@@ -4967,11 +4967,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mashroom-quiche/L4WONQDCZZOFQPAF35DJIMR5"
 },
 {
-"n": "Nutella Choc Chip",
+"n": "ヌテラチョコチップ",
 "p": "¥890",
-"c": "Bakery & Cookies",
-"d": "Our most famous cookie – a choc chip cookie of white chocolate and dark chocolate with a Nutella filling.",
-"full": "Our most famous cookie – a choc chip cookie of white chocolate and dark chocolate with a Nutella filling. Topped with sea salt Allergens: Contains Wheat, Gluten, Hazelnut, Milk, Soy, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/nutella-choc-chip-t.webp",
 "ai": true,
 "sizes": [],
@@ -4980,11 +4980,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/nutella-choc-chip/JZCH6OSR4KAT5DY7VUCBO4OW"
 },
 {
-"n": "Oreo & Whipped Peanut Butter",
+"n": "オレオ＆ピーナッツバター",
 "p": "¥990",
-"c": "Bakery & Cookies",
-"d": "An oreo & black cocoa cookie with milk chocolate, filled with a light & fluffy whipped peanut butter filling Ingredients: Plain Flour (Wheat), Caster Sugar, Milk Chocolat",
-"full": "An oreo & black cocoa cookie with milk chocolate, filled with a light & fluffy whipped peanut butter filling Ingredients: Plain Flour (Wheat), Caster Sugar, Milk Chocolate (12%) (Sugar, cocoa butter, milk solids, cocoa mass, emulsifier (Soy lecithin), natural flavourings), Unsalted Butter (Milk), Brown Sugar, Egg, Baking Powder, Cocoa Powder, Peanut Butter (Roasted Peanuts, Vegetable Oil, Sugar, Salt), Icing Sugar, Cornstarch, Black Cocoa Powder, Baking Soda, Table Salt, Vanilla Paste, Thickened Cream (Milk). Allergens: Contains Peanuts, Wheat, Gluten, Soy, Milk, Egg. Halal Friendly",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/oreo-whipped-peanut-butter-t.webp",
 "ai": false,
 "sizes": [],
@@ -4993,11 +4993,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/oreo-whipped-peanut-butter/35UGHYTNKZXPCH3M6P5JWWJJ"
 },
 {
-"n": "Quiche Pumpkin",
+"n": "かぼちゃキッシュ",
 "p": "¥1,490",
-"c": "Bakery & Cookies",
-"d": "Sourdough Shortcrust Pastry, custard of free range eggs, cream, 3 cheese, pumpkin",
-"full": "Sourdough Shortcrust Pastry, custard of free range eggs, cream, 3 cheese, pumpkin",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/quiche-pumpkin-t.webp",
 "ai": true,
 "sizes": [],
@@ -5006,11 +5006,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/quiche-pumpkin/6UWXOA5A4IW5V22QSBR3TGSO"
 },
 {
-"n": "Quiche Tomato & Feta",
+"n": "トマトフェタキッシュ",
 "p": "¥1,450",
-"c": "Bakery & Cookies",
-"d": "Sourdough Shortcrust pastry, custard of freerange eggs, cream, 3 cheese, tomato",
-"full": "Sourdough Shortcrust pastry, custard of freerange eggs, cream, 3 cheese, tomato",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/quiche-tomato-feta-t.webp",
 "ai": false,
 "sizes": [],
@@ -5019,11 +5019,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/quiche-tomato-feta/4SAYIIYBBCKHZGQSNQ5OB6OV"
 },
 {
-"n": "Salted Caramel with White Choc & Macadamia",
+"n": "塩キャラメルマカダミア",
 "p": "¥890",
-"c": "Bakery & Cookies",
-"d": "A cookie with salted caramel, white chocolate and jersey caramels folded through the dough.",
-"full": "A cookie with salted caramel, white chocolate and jersey caramels folded through the dough. Topped with white chocolate, macadamia and jersey caramels Allergens: Contains Wheat, Gluten, Milk, Macadamias, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/salted-caramel-with-white-choc-macadamia-t.webp",
 "ai": true,
 "sizes": [],
@@ -5032,11 +5032,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/salted-caramel-with-white-choc-macadamia/IAA65IQLP3RXPFDPONGQZI5A"
 },
 {
-"n": "Snickerdoodle",
+"n": "スニッカードゥードル",
 "p": "¥990",
-"c": "Bakery & Cookies",
-"d": "Our classic thick cookie loaded with milk chocolate chips Allergens: Contains Milk, Soy, Wheat, Gluten, Egg.",
-"full": "Our classic thick cookie loaded with milk chocolate chips Allergens: Contains Milk, Soy, Wheat, Gluten, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts. Halal friendly",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/snickerdoodle-t.webp",
 "ai": false,
 "sizes": [],
@@ -5045,11 +5045,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/snickerdoodle/UFLUAGH325E5X4B7ZWQJAIHF"
 },
 {
-"n": "Triple Choc Fudge Brownie GF",
+"n": "トリプルチョコブラウニー（GF）",
 "p": "¥990",
-"c": "Bakery & Cookies",
-"d": "A fudge brownie-style cookie made with a Gluten Free Flour, cookie dough based in dark chocolate, and filled throughout with more dark and white chocolate chips Allergens",
-"full": "A fudge brownie-style cookie made with a Gluten Free Flour, cookie dough based in dark chocolate, and filled throughout with more dark and white chocolate chips Allergens: Contains Soy, Milk, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts.",
+"c": "ベーカリー・クッキー",
+"d": "焼きたてのパンとクッキー。",
+"full": "焼きたてのパンとクッキー。",
 "img": "img/triple-choc-fudge-brownie-gf-t.webp",
 "ai": false,
 "sizes": [],
@@ -5058,121 +5058,121 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/triple-choc-fudge-brownie-gf/ORRINZ5RQZ4SCFAMCPOVWSV2"
 },
 {
-"n": "Bacon & Egg Roll & Iced Latte",
+"n": "ベーコンエッグロール＋アイスラテ",
 "p": "¥1,650",
-"c": "Combos",
-"d": "Medium Iced Latte & Bacon Egg Roll",
-"full": "Medium Iced Latte & Bacon Egg Roll",
+"c": "セット",
+"d": "お得なセットメニュー。",
+"full": "お得なセットメニュー。",
 "img": "",
 "ai": false,
 "sizes": [],
 "base": 16.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Sauces",
+"n": "ソース",
 "min": 1,
 "max": 7,
 "ch": [
 {
-"n": "Cheese",
+"n": "チーズ",
 "p": 1
 },
 {
-"n": "Hashbrown",
+"n": "ハッシュブラウン",
 "p": 1.5
 },
 {
@@ -5180,35 +5180,35 @@ window.KOVI_MENU = {
 "p": 0
 },
 {
-"n": "Tomato",
+"n": "トマト",
 "p": 0
 },
 {
-"n": "Blue Cheese Sauce",
+"n": "ブルーチーズソース",
 "p": 0
 },
 {
-"n": "Aioli",
+"n": "アイオリ",
 "p": 0
 },
 {
-"n": "Peri-Peri",
+"n": "ピリピリ",
 "p": 0
 },
 {
-"n": "Mustard",
+"n": "マスタード",
 "p": 0
 },
 {
-"n": "Truffle Mayo",
+"n": "トリュフマヨ",
 "p": 0
 },
 {
-"n": "Hollandaise",
+"n": "オランデーズ",
 "p": 0
 },
 {
-"n": "NO SAUCE",
+"n": "ソースなし",
 "p": 0
 }
 ]
@@ -5217,136 +5217,136 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/bacon-egg-roll-iced-latte/OZF5LRGEDAARBDQOYCYGM4ZC"
 },
 {
-"n": "Bacon & Egg Roll + Coffee",
+"n": "ベーコンエッグロール＋コーヒー",
 "p": "¥1,690",
-"c": "Combos",
-"d": "bacon and egg roll and small coffee",
-"full": "bacon and egg roll and small coffee",
+"c": "セット",
+"d": "お得なセットメニュー。",
+"full": "お得なセットメニュー。",
 "img": "",
 "ai": false,
 "sizes": [],
 "base": 16.9,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Hot / Warm",
+"n": "温度",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Extra Hot",
+"n": "熱め",
 "p": 0
 },
 {
-"n": "Warm",
+"n": "ぬるめ",
 "p": 0
 }
 ]
 },
 {
-"n": "Sauces",
+"n": "ソース",
 "min": 1,
 "max": 7,
 "ch": [
 {
-"n": "Cheese",
+"n": "チーズ",
 "p": 1
 },
 {
-"n": "Hashbrown",
+"n": "ハッシュブラウン",
 "p": 1.5
 },
 {
@@ -5354,54 +5354,54 @@ window.KOVI_MENU = {
 "p": 0
 },
 {
-"n": "Tomato",
+"n": "トマト",
 "p": 0
 },
 {
-"n": "Blue Cheese Sauce",
+"n": "ブルーチーズソース",
 "p": 0
 },
 {
-"n": "Aioli",
+"n": "アイオリ",
 "p": 0
 },
 {
-"n": "Peri-Peri",
+"n": "ピリピリ",
 "p": 0
 },
 {
-"n": "Mustard",
+"n": "マスタード",
 "p": 0
 },
 {
-"n": "Truffle Mayo",
+"n": "トリュフマヨ",
 "p": 0
 },
 {
-"n": "Hollandaise",
+"n": "オランデーズ",
 "p": 0
 },
 {
-"n": "NO SAUCE",
+"n": "ソースなし",
 "p": 0
 }
 ]
 },
 {
-"n": "Combo small Coffee options",
+"n": "セットのコーヒー",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Latte",
+"n": "カフェラテ",
 "p": 0
 },
 {
-"n": "Cappucino",
+"n": "カプチーノ",
 "p": 0
 },
 {
-"n": "Flat White",
+"n": "フラットホワイト",
 "p": 0
 }
 ]
@@ -5410,43 +5410,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/bacon-egg-roll-coffee/TWV4DFRQEODWUFCJZ47VU2XG"
 },
 {
-"n": "Banana Bread + Small Coffee",
+"n": "バナナブレッド＋コーヒー",
 "p": "¥1,090",
-"c": "Combos",
-"d": "would you like to add butter and toasted?",
-"full": "would you like to add butter and toasted?",
+"c": "セット",
+"d": "お得なセットメニュー。",
+"full": "お得なセットメニュー。",
 "img": "",
 "ai": false,
 "sizes": [],
 "base": 10.9,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -5455,140 +5455,140 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/banana-bread-small-coffee/LM7SZU7RZKW72J3AMMOR2TUP"
 },
 {
-"n": "Coffee + Brekky Wrap",
+"n": "コーヒー＋ラップ",
 "p": "¥1,450",
-"c": "Combos",
-"d": "Small Coffee and half brekky wrap filled with scrambled egg,bacon,avo,cheese,tomatoes",
-"full": "Small Coffee and half brekky wrap filled with scrambled egg,bacon,avo,cheese,tomatoes",
+"c": "セット",
+"d": "お得なセットメニュー。",
+"full": "お得なセットメニュー。",
 "img": "",
 "ai": false,
 "sizes": [],
 "base": 14.5,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
 },
 {
-"n": "Add Ons",
+"n": "トッピング",
 "min": 0,
 "max": 7,
 "ch": [
 {
-"n": "Extra Shot",
+"n": "エクストラショット",
 "p": 1
 },
 {
-"n": "1/2 Strength",
+"n": "1/2の濃さ",
 "p": 0
 },
 {
-"n": "1/4 strength",
+"n": "1/4の濃さ",
 "p": 0
 },
 {
-"n": "Decaf",
+"n": "デカフェ",
 "p": 0
 },
 {
-"n": "vanilla syrup",
+"n": "バニラシロップ",
 "p": 1
 },
 {
-"n": "hazelnut syrup",
+"n": "ヘーゼルナッツシロップ",
 "p": 1
 },
 {
-"n": "caramel syrup",
+"n": "キャラメルシロップ",
 "p": 1
 },
 {
-"n": "honey",
+"n": "はちみつ",
 "p": 0
 },
 {
-"n": "sweetener",
+"n": "甘味料",
 "p": 0
 },
 {
-"n": "1 sugar",
+"n": "砂糖1",
 "p": 0
 },
 {
-"n": "2 sugar",
+"n": "砂糖2",
 "p": 0
 },
 {
-"n": "3 sugar",
+"n": "砂糖3",
 "p": 0
 },
 {
-"n": "4 sugar",
+"n": "砂糖4",
 "p": 0
 },
 {
-"n": "Cold Foam",
+"n": "コールドフォーム",
 "p": 2.5
 }
 ]
 },
 {
-"n": "Hot / Warm",
+"n": "温度",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Extra Hot",
+"n": "熱め",
 "p": 0
 },
 {
-"n": "Warm",
+"n": "ぬるめ",
 "p": 0
 }
 ]
 },
 {
-"n": "Combo small Coffee options",
+"n": "セットのコーヒー",
 "min": 0,
 "max": 1,
 "ch": [
 {
-"n": "Latte",
+"n": "カフェラテ",
 "p": 0
 },
 {
-"n": "Cappucino",
+"n": "カプチーノ",
 "p": 0
 },
 {
-"n": "Flat White",
+"n": "フラットホワイト",
 "p": 0
 }
 ]
@@ -5597,43 +5597,43 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/coffee-brekky-wrap/7ELMA35355QQ5WY4FJJVF22P"
 },
 {
-"n": "Mini Acai Cup & Iced Matcha",
+"n": "ミニアサイー＋アイス抹茶",
 "p": "¥1,990",
-"c": "Combos",
-"d": "Choose your matcha flavour Mango,Strawberry or Ube",
-"full": "Choose your matcha flavour Mango,Strawberry or Ube",
+"c": "セット",
+"d": "お得なセットメニュー。",
+"full": "お得なセットメニュー。",
 "img": "",
 "ai": false,
 "sizes": [],
 "base": 19.9,
 "groups": [
 {
-"n": "Milk Addition",
+"n": "ミルク",
 "min": 0,
 "max": 0,
 "ch": [
 {
-"n": "Almond Milk",
+"n": "アーモンドミルク",
 "p": 1
 },
 {
-"n": "Lactose-Free Milk",
+"n": "ラクトースフリーミルク",
 "p": 1
 },
 {
-"n": "Oat Milk",
+"n": "オーツミルク",
 "p": 1
 },
 {
-"n": "Soy Milk",
+"n": "豆乳",
 "p": 1
 },
 {
-"n": "Skim",
+"n": "無脂肪乳",
 "p": 0
 },
 {
-"n": "Full Cream",
+"n": "牛乳",
 "p": 0
 }
 ]
@@ -5642,11 +5642,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/mini-acai-cup-iced-matcha/WWOZTGLOD7B256ZJW5AYCKBE"
 },
 {
-"n": "Small Coffee + Pastry",
+"n": "コーヒー＋ペストリー",
 "p": "¥790",
-"c": "Combos",
-"d": "Choose any pastries from our display cabinet",
-"full": "Choose any pastries from our display cabinet",
+"c": "セット",
+"d": "お得なセットメニュー。",
+"full": "お得なセットメニュー。",
 "img": "",
 "ai": false,
 "sizes": [],
@@ -5655,11 +5655,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/small-coffee-pastry/M4H5U2NU6FROSUGU6MIP4ZKG"
 },
 {
-"n": "Blackboard 1kg",
+"n": "コーヒー豆 1kg",
 "p": "¥6,800",
-"c": "Take Home",
-"d": "",
-"full": "",
+"c": "おみやげ",
+"d": "おうちで楽しめるおみやげ。",
+"full": "おうちで楽しめるおみやげ。",
 "img": "",
 "ai": false,
 "sizes": [],
@@ -5668,11 +5668,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/blackboard-1kg/FKBM7S4NGTMJGFCFU2T7GDA2"
 },
 {
-"n": "Cold Pressed Juice",
+"n": "コールドプレスジュース",
 "p": "¥750",
-"c": "Take Home",
-"d": "",
-"full": "",
+"c": "おみやげ",
+"d": "おうちで楽しめるおみやげ。",
+"full": "おうちで楽しめるおみやげ。",
 "img": "",
 "ai": false,
 "sizes": [],
@@ -5681,11 +5681,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/cold-pressed-juice/5ANDTWINGJKP2I6VIUYIJGMK"
 },
 {
-"n": "Flavoured Sparkling Water",
+"n": "フレーバー炭酸水",
 "p": "¥550",
-"c": "Take Home",
-"d": "",
-"full": "",
+"c": "おみやげ",
+"d": "おうちで楽しめるおみやげ。",
+"full": "おうちで楽しめるおみやげ。",
 "img": "",
 "ai": false,
 "sizes": [],
@@ -5694,11 +5694,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/sparkling-water-flavoured-/4N4UOSU5SEJADB2JBIHUEUWE"
 },
 {
-"n": "Single Origin Espresso 250g",
+"n": "シングルオリジン豆 250g",
 "p": "¥2,200",
-"c": "Take Home",
-"d": "",
-"full": "",
+"c": "おみやげ",
+"d": "おうちで楽しめるおみやげ。",
+"full": "おうちで楽しめるおみやげ。",
 "img": "",
 "ai": false,
 "sizes": [],
@@ -5707,11 +5707,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/single-origin-espresso-250g/2BUWH2OEHM5GS5I45PBJEHXS"
 },
 {
-"n": "UnTinto Estate",
+"n": "コーヒー豆 エステート",
 "p": "¥2,600",
-"c": "Take Home",
-"d": "",
-"full": "",
+"c": "おみやげ",
+"d": "おうちで楽しめるおみやげ。",
+"full": "おうちで楽しめるおみやげ。",
 "img": "",
 "ai": false,
 "sizes": [],
@@ -5720,11 +5720,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/untinto-estate/XCBAEVANCM4PWGXINSY37BHP"
 },
 {
-"n": "UnTinto Tinto Cream",
+"n": "コーヒー豆 クリーム",
 "p": "¥2,000",
-"c": "Take Home",
-"d": "",
-"full": "",
+"c": "おみやげ",
+"d": "おうちで楽しめるおみやげ。",
+"full": "おうちで楽しめるおみやげ。",
 "img": "",
 "ai": false,
 "sizes": [],
@@ -5733,11 +5733,11 @@ window.KOVI_MENU = {
 "link": "https://www.kovicafe.com.au/product/untinto-tinto-cream/HTTYRSDSSP7ZXTILGCECALBJ"
 },
 {
-"n": "Untinto Java",
+"n": "コーヒー豆 ジャワ",
 "p": "¥3,000",
-"c": "Take Home",
-"d": "",
-"full": "",
+"c": "おみやげ",
+"d": "おうちで楽しめるおみやげ。",
+"full": "おうちで楽しめるおみやげ。",
 "img": "",
 "ai": false,
 "sizes": [],
