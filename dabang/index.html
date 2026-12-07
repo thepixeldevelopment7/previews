@@ -11,7 +11,7 @@
 <style>
 /* KOVI brand: coral studio backdrop, sage plates, red cup logo. Hero = flavour switcher; each drink brings its own colour world. */
 :root{
-  --brandc:#5A3E2B;
+  --brandc:#5A3E2B;--brandsoft:#EADFD3;
   --coral:#F05A47; --coral-d:#D9442F; --sage:#A9C5A0; --sage-d:#5F7F58; --red:#C8102E;
   --cream:#F7F4EE; --ink:#1F1A17; --muted:#6E625A;
   --bg:#F2E3CF; --deep:#6B3E1E; --acc:#C47A3D;          /* changed per flavour */
@@ -283,17 +283,20 @@ body.lock{overflow:hidden}
 @media (max-width:860px){.sticky{display:block}footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 96px)}}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}}
+:root{--coral:#5A3E2B;--coral-d:#3A271B;--red:#5A3E2B;--sage:#EADFD3;--sage-d:#3A271B}
+.btn-red{background:#5A3E2B!important}.btn-red:hover{background:#3A271B!important}
+#sprog{background:#5A3E2B!important}
 
 /* preview hero */
-.hero0{position:relative;min-height:88vh;display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--brandc) 35%,transparent),transparent 55%),var(--cream);padding:120px 0 70px;overflow:hidden}
+.hero0{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--brandc) 35%,transparent),transparent 55%),var(--cream);padding:120px 0 70px;overflow:hidden}
 .hero0 .big{position:absolute;right:-2vw;bottom:-4vw;font-family:var(--f-display);font-weight:900;font-size:clamp(6rem,24vw,24rem);line-height:.8;color:var(--brandc);opacity:.08;white-space:nowrap;pointer-events:none}
 .hero0 .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
 .hero0 h1{font-size:clamp(3rem,8vw,7rem);margin:14px 0 18px}
 .hero0 h1 em{color:var(--brandc);font-style:italic}
 .hero0 p.lead0{font-size:1.15rem;color:var(--muted);max-width:44ch}
 .hero0 .ctas0{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.hero0 .badge0{justify-self:center;width:min(360px,80vw);aspect-ratio:1;border-radius:50%;background:#fff;border:6px solid var(--brandc);overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.15)}
-.hero0 .badge0 img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.hero0 .badge0{justify-self:center;width:min(300px,70vw);aspect-ratio:1;border-radius:50%;background:var(--brandsoft);display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.15)}
+.hero0 .badge0 img{width:170px;height:170px;border-radius:50%;box-shadow:0 0 0 6px #fff,0 0 0 10px var(--brandc)}
 .hero0 .meta0{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:.92rem;color:var(--muted)}
 .hero0 .meta0 b{display:block;color:var(--ink);font-family:var(--f-display);font-size:1.2rem}
 .pv-note{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;display:inline-block;padding:6px 12px;border-radius:999px}
