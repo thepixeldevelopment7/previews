@@ -43,12 +43,37 @@ LEADS = [
          hours=None),
 ]
 
+def J(slug,name,short,ig,theme,kind,city,tagline):
+    return dict(slug=slug,name=name,short=short,ig=ig,initials="",color=theme[0],logo="logo-%s.jpg"%ig,theme=theme,kind=kind,city=city,area=city,tagline=tagline,hours=None,jp=True)
+LEADS += [
+ J("lucky-coffee-stand","LUCKY COFFEE STAND","LUCKY","luckycoffeestand",("#4C5241","#2F3328","#E4E7DC"),"コーヒースタンド","鎌倉","2026年12月20日オープン。鎌倉の小さなコーヒースタンド。"),
+ J("mikke-cafe","cafe&space mikke","mikke","mikke.cafe",("#8A6F5A","#5C4636","#F1E8DF"),"カフェ＆スペース","日本","みんなが集まる、あたたかいカフェ＆スペース。"),
+ J("open-mind-cafe","Open Mind Cafe","OPEN MIND","openmindcafe_jp",("#7A5A3A","#3B2A1A","#EFE4D6"),"ほうじ茶カフェ","広島","広島のほうじ茶カフェ。12月19日オープン。"),
+ J("anba-roasters","ANBA ROASTERS TOKYO","ANBA","anba.coffee",("#3C3A36","#1E1D1B","#E8E5DE"),"コーヒーロースター","東京・文京区小石川","小石川の自家焙煎コーヒー。"),
+ J("engawa-cafe","ENGAWA CAFE","ENGAWA","engawa_cafe.dog",("#8A7A5C","#5A4E38","#EFEADF"),"ドッグラン併設カフェ","日本","愛犬と一緒にくつろげる縁側カフェ。"),
+ J("hanauta","Food Studio Hanauta","HANAUTA","hanauta.hokkaido",("#6B7F5E","#45553C","#E6EDE0"),"フードスタジオ","北海道・深川","深川のフードスタジオ。心がはなうたになるごはん。"),
+ J("kimiya-coffee","KIMIYA COFFEE","KIMIYA","kimiya_tokyo",("#7E8C66","#4F5A3E","#E9EDE0"),"コーヒー","東京・足立区","足立区のコーヒー店。12月16日オープン。"),
+ J("le-canari","Le Canari","CANARI","le_canari",("#0189C5","#016591","#D6EEF8"),"フレンチレストラン","葉山","葉山の小さなフレンチレストラン。"),
+ J("panya-nichigetsu","ぱんや ニチゲツ","ニチゲツ","panya.nichigetsu",("#9A6B3F","#5E3F22","#F3E8DA"),"パン屋","千葉・印西","印西の小さなパン屋さん。"),
+ J("tsukinoshita","Tsukinoshita","月の下","komori_no_tsukinoshita",("#4D86E5","#2F5FAF","#DDE8FA"),"宿と喫茶","岡山","岡山の宿と喫茶。"),
+ J("hanatoki-cafe","花と木","花と木","hanatoki_cafe1119",("#799655","#52683A","#E7EEDC"),"カフェ","福井・越前","越前のカフェ。11月19日オープン。"),
+ J("lolo-cafe","LOLO CAFE","LOLO","lolo_cafe.aizu",("#6B4A2B","#47331E","#EFE4D6"),"蔵カフェ","福島・喜多方","喜多方の蔵カフェ。2027年春オープン予定。"),
+ J("tenshi-no-hashigo","天使のはしご","天使のはしご","tensino.hasigo",("#7A6A35","#4A3F1E","#F0EADA"),"自家焙煎珈琲","日本","自家焙煎珈琲の店。"),
+ J("lily-bakery","LILY BAKERY","LILY","lilybakery.kyoto",("#B08A5E","#7A5C3A","#F5EDE2"),"ベーカリー","京都・出町柳","出町柳のベーカリー。12月15日オープン。"),
+ J("melon-lab","MELON LAB. 保谷","MELON LAB","melonlab_houya",("#7DAA3C","#4F7322","#EAF3DC"),"メロンパン専門店","西東京市・保谷","保谷のメロンパン専門店。"),
+ J("iride","IRIDE","IRIDE","iride.komagome",("#BA8E2F","#83611B","#F6EBD3"),"イタリアン","東京・駒込","駒込の小さなイタリアン。2027年1月オープン。"),
+ J("hanasaki-ramen","花咲ラーメン店","花咲","hanasaki.ramen",("#B5332A","#7A1F19","#F6DCD9"),"ラーメン","山梨・韮崎","韮崎のラーメン店。12月4日オープン。"),
+ J("ramen-meiso","らぁ麺 明蒼","明蒼","ramen.meiso2026",("#2F4A6B","#1C2E44","#DDE5EF"),"醤油らぁ麺","福岡・久留米","久留米の醤油らぁ麺。12月中旬オープン。"),
+ J("imillee-cafe","imillee cafe","imillee","imillee_cafe",("#7D8EA3","#526276","#E6EBF1"),"カフェ","東京・墨田区両国","両国のカフェ。11:00〜18:00。"),
+ J("125-street-diner","125 STREET DINER","125","125streetdiner",("#4F1B40","#33102A","#F0DCE9"),"アメリカンダイナー","埼玉・行田","古き良きアメリカンカルチャーを、行田から。"),
+]
+
 HERO_CSS = """
 /* preview hero */
 .hero0{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--brandc) 35%,transparent),transparent 55%),var(--cream);padding:120px 0 70px;overflow:hidden}
 .hero0 .big{position:absolute;right:-2vw;bottom:-4vw;font-family:var(--f-display);font-weight:900;font-size:clamp(6rem,24vw,24rem);line-height:.8;color:var(--brandc);opacity:.08;white-space:nowrap;pointer-events:none}
 .hero0 .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.hero0 h1{font-size:clamp(3rem,8vw,7rem);margin:14px 0 18px}
+.hero0 h1{font-size:clamp(2.6rem,7vw,6.4rem);word-break:keep-all;overflow-wrap:anywhere;margin:14px 0 18px}
 .hero0 h1 em{color:var(--brandc);font-style:italic}
 .hero0 p.lead0{font-size:1.15rem;color:var(--muted);max-width:44ch}
 .hero0 .ctas0{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
@@ -121,12 +146,12 @@ def build(l):
   <div class="big" aria-hidden="true">{l['short']}</div>
   <div class="wrap">
     <div>
-      <span class="pv-note">Free website preview for @{l['ig']}</span>
+      <span class="pv-note">{('@'+l['ig']+'様への無料ウェブサイトプレビュー') if l.get('jp') else ('Free website preview for @'+l['ig'])}</span>
       <span class="eyebrow" style="display:block;margin-top:18px">{l['kind']} · {l['city']}</span>
       <h1>{l['name'].replace(' ', ' <em>', 1) + '</em>' if ' ' in l['name'] else '<em>' + l['name'] + '</em>'}</h1>
       <p class="lead0">{l['tagline']}</p>
-      <div class="ctas0"><a class="btn btn-red" href="#menu">See the menu</a><a class="btn btn-line" href="#visit">Visit us</a></div>
-      <div class="meta0"><div><b>@{l['ig']}</b>on Instagram</div><div><b>{l['city'].split(',')[0]}</b>{l['area'].split(',')[-1].strip() if ',' in l['area'] else 'QLD'}</div></div>
+      <div class="ctas0"><a class="btn btn-red" href="#menu">{'メニューを見る' if l.get('jp') else 'See the menu'}</a><a class="btn btn-line" href="#visit">{'アクセス' if l.get('jp') else 'Visit us'}</a></div>
+      <div class="meta0"><div><b>@{l['ig']}</b>{'Instagram' if l.get('jp') else 'on Instagram'}</div><div><b>{l['city'].split(',')[0]}</b>{'日本' if l.get('jp') else (l['area'].split(',')[-1].strip() if ',' in l['area'] else 'QLD')}</div></div>
     </div>
     <div class="badge0"><img src="img/logo.jpg" alt="{l['name']} logo"></div>
   </div>
@@ -144,6 +169,14 @@ def build(l):
     if l["city"].endswith(("Texas","Georgia")):
         m = m.replace("A$", "$")
         ip = dst / "index.html"; t = ip.read_text(encoding="utf-8").replace("A$", "$").replace("Prices in AUD", "Prices in USD").replace("(AUD)", "(USD)")
+        ip.write_text(t, encoding="utf-8")
+    if l.get("jp"):
+        import re
+        yen=lambda mo: "¥{:,}".format(int(round(float(mo.group(1))*100,-1)))
+        m = re.sub(r"A\$(\d+(?:\.\d+)?)", yen, m)
+        ip = dst / "index.html"; t = ip.read_text(encoding="utf-8")
+        t = t.replace("money=v=>'A$'+(Math.round(v*100)/100).toFixed(2)", "money=v=>'¥'+(Math.round(v*10)*10).toLocaleString()")
+        t = re.sub(r"A\$(\d+(?:\.\d+)?)", yen, t).replace("(AUD)", "(JPY, sample)").replace("Prices in AUD", "Prices in JPY (sample)").replace('<html lang="en">','<html lang="ja">')
         ip.write_text(t, encoding="utf-8")
     md.write_text(m, encoding="utf-8")
     print("built", dst)
