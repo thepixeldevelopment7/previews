@@ -13,7 +13,7 @@ window.KOVI_MENU = {
 "items": [
 {
 "n": "Blackberry Cheesecake",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Cold Foam Series",
 "d": "Ceremonial-grade matcha meets house-made blackberry purée in this layered drink.",
 "full": "Ceremonial-grade matcha meets house-made blackberry purée in this layered drink. Choose your preferred milk, then enjoy it topped with smooth vanilla cold foam. A blackberry cheesecake-inspired combination of fruity and creamy flavors.",
@@ -148,7 +148,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Blackberry Vanilla Float",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Cold Foam Series",
 "d": "Black raspberry iced latte with vanilla-bean cold foam.",
 "full": "Black raspberry iced latte with vanilla-bean cold foam.",
@@ -283,7 +283,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Bounty Cloud",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Cold Foam Series",
 "d": "",
 "full": "",
@@ -391,7 +391,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Brown Sugar Iced Latte",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Cold Foam Series",
 "d": "Double shot espresso Choice of Milk In house made brown sugar syrup Brown sugar cold foam",
 "full": "Double shot espresso Choice of Milk In house made brown sugar syrup Brown sugar cold foam",
@@ -499,7 +499,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Bueno Iced Latte",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Cold Foam Series",
 "d": "A double shot of espresso served over ice with your choice of milk.",
 "full": "A double shot of espresso served over ice with your choice of milk. Topped with Bueno cold foam for a creamy finish and a hint of white chocolate-hazelnut flavor.",
@@ -634,7 +634,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Caramelised Banana Brûlée",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Cold Foam Series",
 "d": "Caramelised banana, double shot of espresso and vanilla-bean cold foam.",
 "full": "Caramelised banana, double shot of espresso and vanilla-bean cold foam.",
@@ -742,7 +742,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cookie Butter Iced Latte",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Cold Foam Series",
 "d": "A double shot of espresso and your choice of milk are served over ice, topped with creamy cookie butter cold foam.",
 "full": "A double shot of espresso and your choice of milk are served over ice, topped with creamy cookie butter cold foam.",
@@ -877,7 +877,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cookies & Cream Iced Latte",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Cold Foam Series",
 "d": "",
 "full": "",
@@ -1012,7 +1012,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cracked Iced Latte or Matcha",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Cold Foam Series",
 "d": "Kinder Bueno or Pistachio White Choc Matcha",
 "full": "Kinder Bueno or Pistachio White Choc Matcha",
@@ -1025,7 +1025,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Gingerbread Iced Latte",
-"p": "A$11.50",
+"p": "$11.50",
 "c": "Cold Foam Series",
 "d": "",
 "full": "",
@@ -1160,7 +1160,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mango Matcha Coconut Cloud",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Cold Foam Series",
 "d": "",
 "full": "",
@@ -1268,7 +1268,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Maple Sea Salt Iced Matcha",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Cold Foam Series",
 "d": "",
 "full": "",
@@ -1403,7 +1403,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mint Crisp Iced Latte",
-"p": "A$11.50",
+"p": "$11.50",
 "c": "Cold Foam Series",
 "d": "Iced Mocha with Mint Cold Foam",
 "full": "Iced Mocha with Mint Cold Foam",
@@ -1538,7 +1538,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mont Blanc",
-"p": "A$11.50",
+"p": "$11.50",
 "c": "Cold Foam Series",
 "d": "our in house brewed ( 24 hr extractions ) single origin cold brew served on ice with choc orange cold foam",
 "full": "our in house brewed ( 24 hr extractions ) single origin cold brew served on ice with choc orange cold foam",
@@ -1551,7 +1551,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Neapolitan Iced Latte",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Cold Foam Series",
 "d": "In house made colombian dark chocolate blended with our double shot espresso Choice of Milk In house made strawberry cold foam",
 "full": "In house made colombian dark chocolate blended with our double shot espresso Choice of Milk In house made strawberry cold foam",
@@ -1659,7 +1659,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "S'Mores Iced Latte",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Cold Foam Series",
 "d": "",
 "full": "",
@@ -1767,7 +1767,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Sticky Cinnamon Iced Latte",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Cold Foam Series",
 "d": "",
 "full": "",
@@ -1875,7 +1875,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "The Salty Nut",
-"p": "A$11.50",
+"p": "$11.50",
 "c": "Cold Foam Series",
 "d": "The Salty Nut is an iced espresso drink inspired by the flavors of a Snickers bar.",
 "full": "The Salty Nut is an iced espresso drink inspired by the flavors of a Snickers bar. It combines a double shot of espresso with your choice of milk, in-house-made Colombian dark chocolate peanut butter, and caramel cold foam.",
@@ -2010,7 +2010,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Babyccino",
-"p": "A$2.50",
+"p": "$2.50",
 "c": "Hot Coffee",
 "d": "Steamed milk foam with chocolate sprinkle & marshmallow",
 "full": "Steamed milk foam with chocolate sprinkle & marshmallow",
@@ -2055,7 +2055,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cappuccino",
-"p": "A$5.50 – A$7.50",
+"p": "$5.50 – $7.50",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -2191,7 +2191,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chai Latte",
-"p": "A$5.20 – A$7.20",
+"p": "$5.20 – $7.20",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -2327,7 +2327,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Espresso",
-"p": "A$4.50",
+"p": "$4.50",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -2435,7 +2435,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Flat White",
-"p": "A$5.50 – A$7.50",
+"p": "$5.50 – $7.50",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -2556,7 +2556,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Latte",
-"p": "A$5.50 – A$7.50",
+"p": "$5.50 – $7.50",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -2692,7 +2692,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Long Black",
-"p": "A$5.30 – A$7.30",
+"p": "$5.30 – $7.30",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -2813,7 +2813,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Magic",
-"p": "A$6.00",
+"p": "$6.00",
 "c": "Hot Coffee",
 "d": "Double ristretto with silky steamed milk, served short for a rich, full coffee flavour. A Melbourne favourite.One size",
 "full": "Double ristretto with silky steamed milk, served short for a rich, full coffee flavour. A Melbourne favourite.One size",
@@ -2921,7 +2921,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Matcha Latte",
-"p": "A$6.00 – A$8.00",
+"p": "$6.00 – $8.00",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -3042,7 +3042,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Piccolo",
-"p": "A$4.70",
+"p": "$4.70",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -3150,7 +3150,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Tiramisu Latte",
-"p": "A$9.50",
+"p": "$9.50",
 "c": "Hot Coffee",
 "d": "",
 "full": "",
@@ -3195,7 +3195,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Coconut Mango Matcha",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Matcha & Tea",
 "d": "",
 "full": "",
@@ -3303,7 +3303,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Green Tea",
-"p": "A$5.00",
+"p": "$5.00",
 "c": "Matcha & Tea",
 "d": "",
 "full": "",
@@ -3348,7 +3348,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Lemongrass & Ginger",
-"p": "A$5.00",
+"p": "$5.00",
 "c": "Matcha & Tea",
 "d": "",
 "full": "",
@@ -3361,7 +3361,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Peaches & Cream Matcha",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Matcha & Tea",
 "d": "",
 "full": "",
@@ -3374,7 +3374,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Peppermint",
-"p": "A$5.00",
+"p": "$5.00",
 "c": "Matcha & Tea",
 "d": "",
 "full": "",
@@ -3387,7 +3387,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Ube Cloud Matcha",
-"p": "A$9.50",
+"p": "$9.50",
 "c": "Matcha & Tea",
 "d": "",
 "full": "",
@@ -3432,7 +3432,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Caramel Milkshake",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Iced & Shakes",
 "d": "",
 "full": "",
@@ -3477,7 +3477,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chocolate Milkshake",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Iced & Shakes",
 "d": "",
 "full": "",
@@ -3522,7 +3522,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cold Brew",
-"p": "A$9.00",
+"p": "$9.00",
 "c": "Iced & Shakes",
 "d": "",
 "full": "",
@@ -3630,7 +3630,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cookies & Cream Milkshake",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Iced & Shakes",
 "d": "",
 "full": "",
@@ -3675,7 +3675,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Iced Chai Latte",
-"p": "A$8.00",
+"p": "$8.00",
 "c": "Iced & Shakes",
 "d": "",
 "full": "",
@@ -3783,7 +3783,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Iced Coffee",
-"p": "A$8.00",
+"p": "$8.00",
 "c": "Iced & Shakes",
 "d": "coffee; milk and ice cream",
 "full": "coffee; milk and ice cream",
@@ -3796,7 +3796,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Iced Matcha",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Iced & Shakes",
 "d": "Ceremonial Grade Matcha Choose Your Flavour Strawberry/Mango/Ube",
 "full": "Ceremonial Grade Matcha Choose Your Flavour Strawberry/Mango/Ube",
@@ -3868,7 +3868,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Iced Mocha",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Iced & Shakes",
 "d": "",
 "full": "",
@@ -3976,7 +3976,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Vanilla Milkshake",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Iced & Shakes",
 "d": "",
 "full": "",
@@ -3989,7 +3989,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Acai Power Smoothie",
-"p": "A$11.50",
+"p": "$11.50",
 "c": "Smoothies & Acai",
 "d": "",
 "full": "",
@@ -4002,7 +4002,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Açai Classic Bowl",
-"p": "A$20.50",
+"p": "$20.50",
 "c": "Smoothies & Acai",
 "d": "Açai, banana, berries, granola, & honey + Add ons",
 "full": "Açai, banana, berries, granola, & honey + Add ons",
@@ -4055,7 +4055,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Berry Blush",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Smoothies & Acai",
 "d": "Berry Blush combines strawberry, raspberry, and blueberry with banana and coconut milk.",
 "full": "Berry Blush combines strawberry, raspberry, and blueberry with banana and coconut milk. This fruit blend brings together the flavors of mixed berries and banana in a smooth, creamy drink. Enjoy it as a refreshing option for breakfast or a snack.",
@@ -4068,7 +4068,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Blue Ocean",
-"p": "A$14.50",
+"p": "$14.50",
 "c": "Smoothies & Acai",
 "d": "",
 "full": "",
@@ -4081,7 +4081,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chia Pudding Cup",
-"p": "A$10.90",
+"p": "$10.90",
 "c": "Smoothies & Acai",
 "d": "made fresh daily topped with berries and coconut flakes",
 "full": "made fresh daily topped with berries and coconut flakes",
@@ -4094,7 +4094,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Dragon Kiss",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Smoothies & Acai",
 "d": "Dragon Kiss combines mango, dragon fruit, and strawberry with coconut water.",
 "full": "Dragon Kiss combines mango, dragon fruit, and strawberry with coconut water. The blend brings together tropical fruit flavors with a refreshing coconut water base. Enjoy it chilled as a ready-to-drink beverage.",
@@ -4107,7 +4107,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Green Machine",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Smoothies & Acai",
 "d": "Mango,pineapple,passionfruit,,banana and greens",
 "full": "Mango,pineapple,passionfruit, ,banana and greens",
@@ -4120,7 +4120,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mango Mood",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Smoothies & Acai",
 "d": "Its bright, fruity taste offers an uplifting appeal, making it a fitting choice for a flavorful break.",
 "full": "Mango Mood brings a tropical mango flavor to a convenient format for easy enjoyment. Its bright, fruity taste offers an uplifting appeal, making it a fitting choice for a flavorful break. Enjoy Mango Mood whenever you’re in the mood for a tropical-inspired treat.",
@@ -4133,7 +4133,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mini Acai Cup",
-"p": "A$14.50",
+"p": "$14.50",
 "c": "Smoothies & Acai",
 "d": "",
 "full": "",
@@ -4146,7 +4146,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Peachy Coco",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Smoothies & Acai",
 "d": "Mango,pineapple, passionfruit & Banana",
 "full": "Mango,pineapple, passionfruit & Banana",
@@ -4159,7 +4159,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Tropical Crush",
-"p": "A$12.50",
+"p": "$12.50",
 "c": "Smoothies & Acai",
 "d": "Mango,Pineapple, passionfruit, and banana",
 "full": "Mango,Pineapple, passionfruit , and banana",
@@ -4172,7 +4172,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Tropical Green Glow",
-"p": "A$11.50",
+"p": "$11.50",
 "c": "Smoothies & Acai",
 "d": "",
 "full": "",
@@ -4185,7 +4185,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Yoghurt Granola Cup",
-"p": "A$11.90",
+"p": "$11.90",
 "c": "Smoothies & Acai",
 "d": "Greek yoghurt with crunchy granola and honey and fresh season fruits",
 "full": "Greek yoghurt with crunchy granola and honey and fresh season fruits",
@@ -4198,7 +4198,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Bacon & Egg Roll",
-"p": "A$8.90",
+"p": "$8.90",
 "c": "Food",
 "d": "Crispy bacon and a freshly cooked egg are served together in a soft brioche bun.",
 "full": "Crispy bacon and a freshly cooked egg are served together in a soft brioche bun. Savory flavors make this a satisfying breakfast sandwich.add cheese, hash brown or avocado",
@@ -4263,7 +4263,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Breakfast Wrap (2 pieces)",
-"p": "A$15.00",
+"p": "$15.00",
 "c": "Food",
 "d": "Two breakfast wraps filled with scrambled eggs, melted cheese, smoked short cut bacon & crispy hash brown wrapped in a soft spinach tortilla.",
 "full": "Two breakfast wraps filled with scrambled eggs, melted cheese, smoked short cut bacon & crispy hash brown wrapped in a soft spinach tortilla.",
@@ -4276,7 +4276,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Breakfast Wrap 1 piece",
-"p": "A$7.90",
+"p": "$7.90",
 "c": "Food",
 "d": "A warm breakfast wrap filled with fluffy scrambled eggs, melted cheese, and smoked short cut bacon, all tucked into a soft spinach and herb tortilla.",
 "full": "A warm breakfast wrap filled with fluffy scrambled eggs, melted cheese, and smoked short cut bacon, all tucked into a soft spinach and herb tortilla.",
@@ -4305,7 +4305,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chicken & Avo Ciabatta",
-"p": "A$11.90",
+"p": "$11.90",
 "c": "Food",
 "d": "made on Burleigh Bakers sourdough ciabbatta with feta cheese and mayo",
 "full": "made on Burleigh Bakers sourdough ciabbatta with feta cheese and mayo",
@@ -4318,7 +4318,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chicken Bagel",
-"p": "A$13.90",
+"p": "$13.90",
 "c": "Food",
 "d": "",
 "full": "",
@@ -4347,7 +4347,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chicken Burger",
-"p": "A$14.90",
+"p": "$14.90",
 "c": "Food",
 "d": "Chicken schnitzel oven baked Fresh cos lettuce Cesar dressing Parmesan cheese Smokey chipotle mayo",
 "full": "Chicken schnitzel oven baked Fresh cos lettuce Cesar dressing Parmesan cheese Smokey chipotle mayo",
@@ -4360,7 +4360,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chicken Wrap 1 Piece",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Food",
 "d": "chicken schnitzel iceberg lettuce bellini tomatoes avocado parmesan cheese finished with a smokey chipotle sauce half wrap of a 12 * 12 inch wrap",
 "full": "chicken schnitzel iceberg lettuce bellini tomatoes avocado parmesan cheese finished with a smokey chipotle sauce half wrap of a 12 * 12 inch wrap",
@@ -4389,7 +4389,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Feta & Spinach Roll",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Food",
 "d": "",
 "full": "",
@@ -4402,7 +4402,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Ham & Cheese Croissant",
-"p": "A$9.50",
+"p": "$9.50",
 "c": "Food",
 "d": "sourdough croissaint over 30 hrs fermented with smoked ham and sliced cheese",
 "full": "sourdough croissaint over 30 hrs fermented with smoked ham and sliced cheese",
@@ -4431,7 +4431,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Ham & Cheese Toastie",
-"p": "A$10.50",
+"p": "$10.50",
 "c": "Food",
 "d": "Smoked ham and melted cheese on toasted sourdough bagel",
 "full": "Smoked ham and melted cheese on toasted sourdough bagel",
@@ -4496,7 +4496,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Ham, Cheese & Tomato Toastie",
-"p": "A$11.50",
+"p": "$11.50",
 "c": "Food",
 "d": "A toasted sourdough bagel filled with savory ham, melted cheese, and juicy tomato.",
 "full": "A toasted sourdough bagel filled with savory ham, melted cheese, and juicy tomato.",
@@ -4561,7 +4561,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mortadella Croissant",
-"p": "A$15.90",
+"p": "$15.90",
 "c": "Food",
 "d": "Flaky sourdough croissant filled with pistachio mortadella, pesto, truffle, sun-dried tomatoes, and peppery rocket leaves.",
 "full": "Flaky sourdough croissant filled with pistachio mortadella, pesto, truffle, sun-dried tomatoes, and peppery rocket leaves.",
@@ -4574,7 +4574,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Roast Beef Brekky Roll",
-"p": "A$15.90",
+"p": "$15.90",
 "c": "Food",
 "d": "2 slices of Roast beef, fried egg, cheese, truffle mayo, dijon mustard brioche buns",
 "full": "2 slices of Roast beef, fried egg, cheese, truffle mayo, dijon mustard brioche buns",
@@ -4587,7 +4587,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Salmon Bagel",
-"p": "A$15.90",
+"p": "$15.90",
 "c": "Food",
 "d": "Smoked salmon, creamy cream cheese, smashed avocado, and crisp red onion layered on a toasted sourdough bagel.",
 "full": "Smoked salmon, creamy cream cheese, smashed avocado, and crisp red onion layered on a toasted sourdough bagel.",
@@ -4600,7 +4600,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Smashed Avo & Feta",
-"p": "A$11.50",
+"p": "$11.50",
 "c": "Food",
 "d": "Thick-cut Burleigh Baker sourdough topped with creamy smashed avocado, crumbled feta, and a drizzle of tangy balsamic glaze.",
 "full": "Thick-cut Burleigh Baker sourdough topped with creamy smashed avocado, crumbled feta, and a drizzle of tangy balsamic glaze.",
@@ -4641,7 +4641,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Three Cheese Toastie",
-"p": "A$9.90",
+"p": "$9.90",
 "c": "Food",
 "d": "Mozzarella, Cheddar, and tasty cheese melt",
 "full": "Mozzarella, Cheddar, and tasty cheese melt",
@@ -4654,7 +4654,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Truffle & Basil Pesto Chicken Croissant",
-"p": "A$15.90",
+"p": "$15.90",
 "c": "Food",
 "d": "Chicken on sourdough croissaint with basil pesto, truffle, sun-dried tomatoes, and melted mozzarella.",
 "full": "Chicken on sourdough croissaint with basil pesto, truffle, sun-dried tomatoes, and melted mozzarella. Served on sourdough focaccia with a savory, herbaceous flavor and a tender, chewy texture.",
@@ -4683,7 +4683,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Almond Croissant",
-"p": "A$9.25",
+"p": "$9.25",
 "c": "Bakery & Cookies",
 "d": "Boozy Rum & Almond Twice-Baked Croissant.",
 "full": "Boozy Rum & Almond Twice-Baked Croissant. We soak a golden butter croissant in a rich, dark rum syrup, load it with almond frangipane, and finish it with a blanket of flaked almonds that toast to a golden, nutty crunch on the second bake. Rich, aromatic, and deeply indulgent, it’s a showstopping counter piece designed to captivate sophisticated palates, boost ticket sizes, and turn casual coffee runs into luxury treat moments.",
@@ -4696,7 +4696,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Birthday Cake",
-"p": "A$9.90",
+"p": "$9.90",
 "c": "Bakery & Cookies",
 "d": "About the product A sweet dough mixed with malt powder, loaded with caramelised white chocolate chips and of course, sprinkles!",
 "full": "About the product A sweet dough mixed with malt powder, loaded with caramelised white chocolate chips and of course, sprinkles! Ingredients: Plain Flour (Wheat), Brown Sugar, White Chocolate (13%) (Sugar, Cocoa butter, Full cream Milk powder, Emulsifier, Soy lecithin, Vanillin), Unsalted Butter (Milk), Caster Sugar, Sprinkles (Sugar, Vegetable Fat (emulsifiers 322- Soy Lecithin), Glucose (from Wheat), Colours (124, 110, 123, 102, 133, 122) Glazing Agent), Egg, Malted Milk Powder (Milk), Pasteurized Egg Yolk, Vanilla Paste, Baking Powder, Baking Soda, Table Salt. Allergens: Contains Wheat, Glut",
@@ -4709,7 +4709,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Brown Butter Choc Chip GF",
-"p": "A$9.90",
+"p": "$9.90",
 "c": "Bakery & Cookies",
 "d": "A brown butter NY style cookie made with Gluten Free Flour pumped with milk and dark chocolate, and topped with sea salt Allergens: Contains Soy, Milk, Egg.",
 "full": "A brown butter NY style cookie made with Gluten Free Flour pumped with milk and dark chocolate, and topped with sea salt Allergens: Contains Soy, Milk, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts.",
@@ -4722,7 +4722,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Bueno Donut",
-"p": "A$5.50",
+"p": "$5.50",
 "c": "Bakery & Cookies",
 "d": "Built on a pillowy, slow-fermented donut base, each oversized treat is generously filled with a silky hazelnut-chocolate cream, dipped in sugar.",
 "full": "Built on a pillowy, slow-fermented donut base, each oversized treat is generously filled with a silky hazelnut-chocolate cream, dipped in sugar. It offers an irresistible mix of smooth creaminess, light dough, and Bueno flavour—making it a viral, Instagram",
@@ -4735,7 +4735,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Caramel Slice Cookie",
-"p": "A$9.90",
+"p": "$9.90",
 "c": "Bakery & Cookies",
 "d": "About the product A chocolatey cocoa cookie filled with milk chocolate, a caramel filling and baked onto a shortbread cookie base.",
 "full": "About the product A chocolatey cocoa cookie filled with milk chocolate, a caramel filling and baked onto a shortbread cookie base. Ingredients: Plain Flour (Wheat), Milk Compound Chocolate (20%) (Sugar, hydrogenated vegetable oil, milk solids, cocoa powder, emulsifier (Soy lecithin), stabiliser (492) emulsifier (476), flavourings), Unsalted Butter (Milk), Brown Sugar, Dulce de Leche (Milk) (Whole Milk (61%) sugar, dried skimmed Milk) (13%), Caster Sugar, Egg, Cocoa Powder, Vanilla Paste, Baking Powder, Baking Soda, Table Salt. Allergens: Contains Wheat, Gluten, Milk, Soy, Egg. Halal Friendly",
@@ -4748,7 +4748,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cherry Danish",
-"p": "A$7.50",
+"p": "$7.50",
 "c": "Bakery & Cookies",
 "d": "",
 "full": "",
@@ -4761,7 +4761,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Choc-Biscoff Croissant",
-"p": "A$8.90",
+"p": "$8.90",
 "c": "Bakery & Cookies",
 "d": "We take a flaky chocolate croissant, generously stuff it with rich, spiced Biscoff frangipane, and twice-bake it to perfection before finishing it with a silky Biscoff dr",
 "full": "We take a flaky chocolate croissant, generously stuff it with rich, spiced Biscoff frangipane, and twice-bake it to perfection before finishing it with a silky Biscoff drizzle and crunchy cookie crumb. The irresistible combination of warm spiced caramel, dark chocolate, and multi-textured crunch makes this an effortless.",
@@ -4774,7 +4774,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chocolate Croissant",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Bakery & Cookies",
 "d": "",
 "full": "",
@@ -4803,7 +4803,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Chocolate Croissant",
-"p": "A$7.50",
+"p": "$7.50",
 "c": "Bakery & Cookies",
 "d": "Made from our signature hand-rolled French butter croissant dough, each pastry enfolds two premium French dark chocolate batons that melt into rich, silky ribbons during ",
 "full": "Made from our signature hand-rolled French butter croissant dough, each pastry enfolds two premium French dark chocolate batons that melt into rich, silky ribbons during baking. The contrast between the ultra-flaky, buttery exterior and the bittersweet chocolate center makes this an irresistible cafe essential.",
@@ -4832,7 +4832,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cookie BUENO",
-"p": "A$9.90",
+"p": "$9.90",
 "c": "Bakery & Cookies",
 "d": "A milk choc chip cookie with crunchy pieces of wafer throughout.",
 "full": "A milk choc chip cookie with crunchy pieces of wafer throughout. Filled with a white hazelnut spread and topped with chocolate flakes Ingredients: Plain Flour (Wheat), Milk Chocolate (17%) (Sugar, cocoa butter, milk solids, cocoa mass, emulsifier (Soy lecithin), natural flavourings), Brown Sugar, Unsalted Butter (Milk), Egg, Caster Sugar, Irca Nocciolata Bianca (Veg oils, sugar, Hazelnuts, Skimmed Milk powder, Whey powder, Lactose, emulsifier; Soy lecithin, flavours), Feuiletine (Wheat flour, Concentrated Butter (Milk), Milk sugar, Milk proteins, salt, malt extract (barley), and a raising agen",
@@ -4845,7 +4845,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cruffin -  Assorted",
-"p": "A$7.50",
+"p": "$7.50",
 "c": "Bakery & Cookies",
 "d": "nutella tiramisu or raspberry",
 "full": "nutella tiramisu or raspberry",
@@ -4874,7 +4874,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Danish - Mango & Toasted Coconut",
-"p": "A$7.50",
+"p": "$7.50",
 "c": "Bakery & Cookies",
 "d": "Our signature golden, butter-laminated Danish is filled with a vibrant mango compote and velvety coconut custard, then topped with toasted coconut flakes and a delicate d",
 "full": "Our signature golden, butter-laminated Danish is filled with a vibrant mango compote and velvety coconut custard, then topped with toasted coconut flakes and a delicate dusting of powdered sugar.",
@@ -4887,7 +4887,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Danish - Spiced Apple, Blueberry & Almond",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Bakery & Cookies",
 "d": "Golden, butter-laminated pastry wrapped around a luscious filling of warm, spiced apple compote, sweet-tart blueberries, and velvety almond frangipane.",
 "full": "Golden, butter-laminated pastry wrapped around a luscious filling of warm, spiced apple compote, sweet-tart blueberries, and velvety almond frangipane. Finished with a scatter of toasted sliced almonds and a light dusting of powdered sugar, this pastry delivers a harmonious blend of crisp, buttery layers, nutty richness, and a bright burst of spiced fruit.",
@@ -4916,7 +4916,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Milk Choc Chip",
-"p": "A$8.90",
+"p": "$8.90",
 "c": "Bakery & Cookies",
 "d": "Our classic thick cookie loaded with milk chocolate chips Allergens: Contains Milk, Soy, Wheat, Gluten, Egg.",
 "full": "Our classic thick cookie loaded with milk chocolate chips Allergens: Contains Milk, Soy, Wheat, Gluten, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts. Halal friendly",
@@ -4929,7 +4929,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mini Pastries",
-"p": "A$4.90",
+"p": "$4.90",
 "c": "Bakery & Cookies",
 "d": "apple crumble, almond croissant, apricot danish, cherry danish",
 "full": "apple crumble, almond croissant, apricot danish, cherry danish",
@@ -4942,7 +4942,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mixed Berry Danish",
-"p": "A$8.50",
+"p": "$8.50",
 "c": "Bakery & Cookies",
 "d": "Danish with house blueberry jam, topped with raspberries and custard made from free range eggs and cream",
 "full": "Danish with house blueberry jam, topped with raspberries and custard made from free range eggs and cream",
@@ -4955,7 +4955,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mushroom Quiche",
-"p": "A$14.90",
+"p": "$14.90",
 "c": "Bakery & Cookies",
 "d": "",
 "full": "",
@@ -4968,7 +4968,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Nutella Choc Chip",
-"p": "A$8.90",
+"p": "$8.90",
 "c": "Bakery & Cookies",
 "d": "Our most famous cookie – a choc chip cookie of white chocolate and dark chocolate with a Nutella filling.",
 "full": "Our most famous cookie – a choc chip cookie of white chocolate and dark chocolate with a Nutella filling. Topped with sea salt Allergens: Contains Wheat, Gluten, Hazelnut, Milk, Soy, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts.",
@@ -4981,7 +4981,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Oreo & Whipped Peanut Butter",
-"p": "A$9.90",
+"p": "$9.90",
 "c": "Bakery & Cookies",
 "d": "An oreo & black cocoa cookie with milk chocolate, filled with a light & fluffy whipped peanut butter filling Ingredients: Plain Flour (Wheat), Caster Sugar, Milk Chocolat",
 "full": "An oreo & black cocoa cookie with milk chocolate, filled with a light & fluffy whipped peanut butter filling Ingredients: Plain Flour (Wheat), Caster Sugar, Milk Chocolate (12%) (Sugar, cocoa butter, milk solids, cocoa mass, emulsifier (Soy lecithin), natural flavourings), Unsalted Butter (Milk), Brown Sugar, Egg, Baking Powder, Cocoa Powder, Peanut Butter (Roasted Peanuts, Vegetable Oil, Sugar, Salt), Icing Sugar, Cornstarch, Black Cocoa Powder, Baking Soda, Table Salt, Vanilla Paste, Thickened Cream (Milk). Allergens: Contains Peanuts, Wheat, Gluten, Soy, Milk, Egg. Halal Friendly",
@@ -4994,7 +4994,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Quiche Pumpkin",
-"p": "A$14.90",
+"p": "$14.90",
 "c": "Bakery & Cookies",
 "d": "Sourdough Shortcrust Pastry, custard of free range eggs, cream, 3 cheese, pumpkin",
 "full": "Sourdough Shortcrust Pastry, custard of free range eggs, cream, 3 cheese, pumpkin",
@@ -5007,7 +5007,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Quiche Tomato & Feta",
-"p": "A$14.50",
+"p": "$14.50",
 "c": "Bakery & Cookies",
 "d": "Sourdough Shortcrust pastry, custard of freerange eggs, cream, 3 cheese, tomato",
 "full": "Sourdough Shortcrust pastry, custard of freerange eggs, cream, 3 cheese, tomato",
@@ -5020,7 +5020,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Salted Caramel with White Choc & Macadamia",
-"p": "A$8.90",
+"p": "$8.90",
 "c": "Bakery & Cookies",
 "d": "A cookie with salted caramel, white chocolate and jersey caramels folded through the dough.",
 "full": "A cookie with salted caramel, white chocolate and jersey caramels folded through the dough. Topped with white chocolate, macadamia and jersey caramels Allergens: Contains Wheat, Gluten, Milk, Macadamias, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts.",
@@ -5033,7 +5033,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Snickerdoodle",
-"p": "A$9.90",
+"p": "$9.90",
 "c": "Bakery & Cookies",
 "d": "Our classic thick cookie loaded with milk chocolate chips Allergens: Contains Milk, Soy, Wheat, Gluten, Egg.",
 "full": "Our classic thick cookie loaded with milk chocolate chips Allergens: Contains Milk, Soy, Wheat, Gluten, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts. Halal friendly",
@@ -5046,7 +5046,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Triple Choc Fudge Brownie GF",
-"p": "A$9.90",
+"p": "$9.90",
 "c": "Bakery & Cookies",
 "d": "A fudge brownie-style cookie made with a Gluten Free Flour, cookie dough based in dark chocolate, and filled throughout with more dark and white chocolate chips Allergens",
 "full": "A fudge brownie-style cookie made with a Gluten Free Flour, cookie dough based in dark chocolate, and filled throughout with more dark and white chocolate chips Allergens: Contains Soy, Milk, Egg. May contain traces of: Wheat, Gluten, Milk, Egg, Soy, Tree Nuts.",
@@ -5059,7 +5059,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Bacon & Egg Roll & Iced Latte",
-"p": "A$16.50",
+"p": "$16.50",
 "c": "Combos",
 "d": "Medium Iced Latte & Bacon Egg Roll",
 "full": "Medium Iced Latte & Bacon Egg Roll",
@@ -5218,7 +5218,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Bacon & Egg Roll + Coffee",
-"p": "A$16.90",
+"p": "$16.90",
 "c": "Combos",
 "d": "bacon and egg roll and small coffee",
 "full": "bacon and egg roll and small coffee",
@@ -5411,7 +5411,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Banana Bread + Small Coffee",
-"p": "A$10.90",
+"p": "$10.90",
 "c": "Combos",
 "d": "would you like to add butter and toasted?",
 "full": "would you like to add butter and toasted?",
@@ -5456,7 +5456,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Coffee + Brekky Wrap",
-"p": "A$14.50",
+"p": "$14.50",
 "c": "Combos",
 "d": "Small Coffee and half brekky wrap filled with scrambled egg,bacon,avo,cheese,tomatoes",
 "full": "Small Coffee and half brekky wrap filled with scrambled egg,bacon,avo,cheese,tomatoes",
@@ -5598,7 +5598,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Mini Acai Cup & Iced Matcha",
-"p": "A$19.90",
+"p": "$19.90",
 "c": "Combos",
 "d": "Choose your matcha flavour Mango,Strawberry or Ube",
 "full": "Choose your matcha flavour Mango,Strawberry or Ube",
@@ -5643,7 +5643,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Small Coffee + Pastry",
-"p": "A$7.90",
+"p": "$7.90",
 "c": "Combos",
 "d": "Choose any pastries from our display cabinet",
 "full": "Choose any pastries from our display cabinet",
@@ -5656,7 +5656,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Blackboard 1kg",
-"p": "A$68.00",
+"p": "$68.00",
 "c": "Take Home",
 "d": "",
 "full": "",
@@ -5669,7 +5669,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Cold Pressed Juice",
-"p": "A$7.50",
+"p": "$7.50",
 "c": "Take Home",
 "d": "",
 "full": "",
@@ -5682,7 +5682,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Flavoured Sparkling Water",
-"p": "A$5.50",
+"p": "$5.50",
 "c": "Take Home",
 "d": "",
 "full": "",
@@ -5695,7 +5695,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Single Origin Espresso 250g",
-"p": "A$22.00",
+"p": "$22.00",
 "c": "Take Home",
 "d": "",
 "full": "",
@@ -5708,7 +5708,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "UnTinto Estate",
-"p": "A$26.00",
+"p": "$26.00",
 "c": "Take Home",
 "d": "",
 "full": "",
@@ -5721,7 +5721,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "UnTinto Tinto Cream",
-"p": "A$20.00",
+"p": "$20.00",
 "c": "Take Home",
 "d": "",
 "full": "",
@@ -5734,7 +5734,7 @@ window.KOVI_MENU = {
 },
 {
 "n": "Untinto Java",
-"p": "A$30.00",
+"p": "$30.00",
 "c": "Take Home",
 "d": "",
 "full": "",

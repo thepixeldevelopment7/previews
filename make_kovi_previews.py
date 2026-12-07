@@ -141,6 +141,10 @@ def build(l):
     md = dst / "menu-data.js"
     m = md.read_text(encoding="utf-8")
     m += "\nKOVI_HOURS = " + json.dumps(l["hours"] or {}) + ";\nwindow.KOVI_HOURS = KOVI_HOURS;\n"
+    if l["city"].endswith(("Texas","Georgia")):
+        m = m.replace("A$", "$")
+        ip = dst / "index.html"; t = ip.read_text(encoding="utf-8").replace("A$", "$").replace("Prices in AUD", "Prices in USD").replace("(AUD)", "(USD)")
+        ip.write_text(t, encoding="utf-8")
     md.write_text(m, encoding="utf-8")
     print("built", dst)
 

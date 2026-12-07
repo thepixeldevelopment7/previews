@@ -342,7 +342,7 @@ body.lock{overflow:hidden}
       <h1 class="fs-name" id="fsName">Bueno Iced Latte</h1>
       <p class="fs-desc" id="fsDesc">A double shot of espresso over ice, topped with Bueno cold foam.</p>
       <div class="fs-buy">
-        <span class="fs-price" id="fsPrice">A$10.50</span>
+        <span class="fs-price" id="fsPrice">$10.50</span>
         <a class="btn btn-red" id="orderHero" href="#" target="_blank" rel="noopener">Order this
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
@@ -372,7 +372,7 @@ body.lock{overflow:hidden}
     </div>
     <div class="tabs" id="tabs" role="group" aria-label="Menu sections"></div>
     <div class="grid" id="grid"></div>
-    <div class="menu-foot"><span>Menu and prices (AUD) from our online ordering. Items can sell out during the day. Some photos are illustrative.</span><a class="btn btn-red" id="orderMenu" href="#" target="_blank" rel="noopener">Order for pickup</a></div>
+    <div class="menu-foot"><span>Menu and prices (USD) from our online ordering. Items can sell out during the day. Some photos are illustrative.</span><a class="btn btn-red" id="orderMenu" href="#" target="_blank" rel="noopener">Order for pickup</a></div>
   </div>
 </section>
 
@@ -449,7 +449,7 @@ body.lock{overflow:hidden}
     <span>© <span id="yr">2026</span> Un Caffè Coffee Bar · Houston, Texas</span>
     <nav class="legal" aria-label="Legal"><a href="privacy.html">Privacy &amp; Cookies</a><a href="privacy.html#terms">Terms</a><a href="privacy.html#accessibility">Accessibility</a></nav>
   </div>
-  <p class="wrap fine">Prices in AUD as listed on our online ordering and may change. Some menu photos are illustrative and the real item may look a little different. This website uses no cookies and collects no personal information.</p>
+  <p class="wrap fine">Prices in USD as listed on our online ordering and may change. Some menu photos are illustrative and the real item may look a little different. This website uses no cookies and collects no personal information.</p>
 </footer>
 
 <div class="pm" id="pm" hidden role="dialog" aria-modal="true" aria-labelledby="pmName">
@@ -465,7 +465,7 @@ body.lock{overflow:hidden}
       <div id="pmOpts"></div>
       <div class="pm-foot">
         <div class="qty"><button type="button" id="qMinus" aria-label="One less">−</button><span id="qNum">1</span><button type="button" id="qPlus" aria-label="One more">+</button></div>
-        <a class="btn btn-red" id="pmOrder" href="#" target="_blank" rel="noopener">Order · <span id="pmTotal">A$0.00</span></a>
+        <a class="btn btn-red" id="pmOrder" href="#" target="_blank" rel="noopener">Order · <span id="pmTotal">$0.00</span></a>
         <p class="pm-note">Your choices are a guide. You finish and pay on our online ordering page.</p>
       </div>
     </div>
@@ -485,13 +485,13 @@ document.getElementById('yr').textContent=new Date().getFullYear();
 
 /* ---------- FLAVOURS (real KOVI drinks + their studio photos) ---------- */
 const F=[
- {n:'Bueno Iced Latte',      w:'BUENO',  cat:'Cold Foam Series', p:'A$10.50', img:'bueno-iced-latte',        bg:'#F2E3CF', deep:'#5C3418', acc:'#B8702F', sp:['#ffffff','#5C3418','#E7C9A0','#B8702F'], d:'A double shot of espresso over ice with your choice of milk, topped with Bueno cold foam and a hint of white chocolate-hazelnut.'},
- {n:'Cookie Butter Iced Latte',w:'COOKIE',cat:'Cold Foam Series', p:'A$10.50', img:'cookie-butter-iced-latte', bg:'#F7D8B2', deep:'#6E3510', acc:'#D9822B', sp:['#ffffff','#6E3510','#F2B66B','#C8102E'], d:'A double shot of espresso and your choice of milk over ice, topped with creamy cookie butter cold foam.'},
- {n:'Blackberry Cheesecake', w:'BERRY',  cat:'Cold Foam Series', p:'A$12.50', img:'blackberry-cheescake',     bg:'#E7DCF0', deep:'#45184A', acc:'#8E3B91', sp:['#ffffff','#45184A','#8DB86B','#C77DCC'], d:'Ceremonial-grade matcha meets house-made blackberry purée, topped with smooth vanilla cold foam.'},
- {n:'The Salty Nut',         w:'SALTY',  cat:'Cold Foam Series', p:'A$11.50', img:'the-salty-nut',            bg:'#EBDCC9', deep:'#3B2618', acc:'#A05C2B', sp:['#ffffff','#3B2618','#D9A066','#F05A47'], d:'Inspired by a Snickers bar: espresso, house-made Colombian dark chocolate peanut butter and caramel cold foam.'},
- {n:'Mango Mood',            w:'MANGO',  cat:'Smoothies',        p:'A$12.50', img:'mango-mood',               bg:'#FFE5A3', deep:'#6E4300', acc:'#E8920C', sp:['#ffffff','#F5B301','#F05A47','#A9C5A0'], d:'A bright, tropical mango smoothie for an uplifting break. Good sip, good mood.'},
- {n:'Berry Blush',           w:'BLUSH',  cat:'Smoothies',        p:'A$12.50', img:'berry-blush',              bg:'#FBD3DD', deep:'#6E1031', acc:'#D93A72', sp:['#ffffff','#D93A72','#7A3DB8','#F05A47'], d:'Strawberry, raspberry and blueberry blended with banana and coconut milk. Smooth, creamy and fruity.'},
- {n:'Dragon Kiss',           w:'DRAGON', cat:'Smoothies',        p:'A$12.50', img:'dragon-kiss',              bg:'#F7CCE5', deep:'#5E0A3E', acc:'#C2187A', sp:['#ffffff','#C2187A','#F5B301','#A9C5A0'], d:'Mango, dragon fruit and strawberry with coconut water. Tropical and refreshing.'}
+ {n:'Bueno Iced Latte',      w:'BUENO',  cat:'Cold Foam Series', p:'$10.50', img:'bueno-iced-latte',        bg:'#F2E3CF', deep:'#5C3418', acc:'#B8702F', sp:['#ffffff','#5C3418','#E7C9A0','#B8702F'], d:'A double shot of espresso over ice with your choice of milk, topped with Bueno cold foam and a hint of white chocolate-hazelnut.'},
+ {n:'Cookie Butter Iced Latte',w:'COOKIE',cat:'Cold Foam Series', p:'$10.50', img:'cookie-butter-iced-latte', bg:'#F7D8B2', deep:'#6E3510', acc:'#D9822B', sp:['#ffffff','#6E3510','#F2B66B','#C8102E'], d:'A double shot of espresso and your choice of milk over ice, topped with creamy cookie butter cold foam.'},
+ {n:'Blackberry Cheesecake', w:'BERRY',  cat:'Cold Foam Series', p:'$12.50', img:'blackberry-cheescake',     bg:'#E7DCF0', deep:'#45184A', acc:'#8E3B91', sp:['#ffffff','#45184A','#8DB86B','#C77DCC'], d:'Ceremonial-grade matcha meets house-made blackberry purée, topped with smooth vanilla cold foam.'},
+ {n:'The Salty Nut',         w:'SALTY',  cat:'Cold Foam Series', p:'$11.50', img:'the-salty-nut',            bg:'#EBDCC9', deep:'#3B2618', acc:'#A05C2B', sp:['#ffffff','#3B2618','#D9A066','#F05A47'], d:'Inspired by a Snickers bar: espresso, house-made Colombian dark chocolate peanut butter and caramel cold foam.'},
+ {n:'Mango Mood',            w:'MANGO',  cat:'Smoothies',        p:'$12.50', img:'mango-mood',               bg:'#FFE5A3', deep:'#6E4300', acc:'#E8920C', sp:['#ffffff','#F5B301','#F05A47','#A9C5A0'], d:'A bright, tropical mango smoothie for an uplifting break. Good sip, good mood.'},
+ {n:'Berry Blush',           w:'BLUSH',  cat:'Smoothies',        p:'$12.50', img:'berry-blush',              bg:'#FBD3DD', deep:'#6E1031', acc:'#D93A72', sp:['#ffffff','#D93A72','#7A3DB8','#F05A47'], d:'Strawberry, raspberry and blueberry blended with banana and coconut milk. Smooth, creamy and fruity.'},
+ {n:'Dragon Kiss',           w:'DRAGON', cat:'Smoothies',        p:'$12.50', img:'dragon-kiss',              bg:'#F7CCE5', deep:'#5E0A3E', acc:'#C2187A', sp:['#ffffff','#C2187A','#F5B301','#A9C5A0'], d:'Mango, dragon fruit and strawberry with coconut water. Tropical and refreshing.'}
 ];
 const $=id=>document.getElementById(id);
 const fs=document.querySelector('.fs'), stage=$('fsStage'), dots=$('fsDots');
@@ -615,7 +615,7 @@ if(FD.length){fdText(FD[0],0); if(!reduce)fdPlay();}
 const strip=document.createElement('div');   /* the old drag strip was replaced by the switcher */
 
 /* ---------- PRODUCT POP-UP: sizes, add-ons, quantity, live total ---------- */
-const pm=$('pm'), money=v=>'A$'+(Math.round(v*100)/100).toFixed(2);
+const pm=$('pm'), money=v=>'$'+(Math.round(v*100)/100).toFixed(2);
 const single=g=>g.max===1||/milk|hot|warm|temperature|size|cold foam series|flavour|bread|choose/i.test(g.n);
 let pmItem=null, pmSize=null, pmSel={}, pmQty=1, lastFocus=null;
 function pmTotal(){
