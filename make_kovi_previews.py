@@ -68,6 +68,29 @@ LEADS += [
  J("125-street-diner","125 STREET DINER","125","125streetdiner",("#4F1B40","#33102A","#F0DCE9"),"アメリカンダイナー","埼玉・行田","古き良きアメリカンカルチャーを、行田から。"),
 ]
 
+LEADS += [
+ J("amici","BRACERIA e CAFFETTERIA Amici","Amici","amc_kgw",("#6B212F","#45141E","#F2DDE1"),"炭火とエスプレッソのお店","日本","炭火とエスプレッソのイタリアンカフェ。"),
+ J("goat-coffee-stand","goat coffee stand","goat","goat_coffeestand",("#5F7378","#3E4C50","#E2E9EB"),"コーヒースタンド","栃木・宇都宮","宇都宮市清原台の小さなコーヒースタンド。"),
+ J("cafe-moni","cafe moni。","moni","cafemoni_okayama",("#2E837C","#1D5953","#D9EEEC"),"カフェ","岡山","岡山駅東口から徒歩5分のカフェ。"),
+ J("drago-felice","Drago Felice","Drago","drago_felice",("#C5483F","#8C2F28","#F7DEDB"),"コーヒー専門店","滋賀・大津","コーヒー好きが手掛ける、コーヒーだけのお店。"),
+ J("ennt-donuts","ennt","ennt","ennt.donuts",("#C98A4B","#8E5D2C","#F5E8D8"),"ドーナツ","大阪・南堀江","2026年11月29日オープンのドーナツ店。"),
+ J("yadorigi","喫茶 やどり樹","やどり樹","yadorigi_moriya",("#7A4A22","#582E10","#F1E4D6"),"喫茶店","茨城・守谷","クリームソーダとトーストのお店。"),
+ J("mimi-coffee","mimicoffee","mimi","mimi_coffee_3351",("#8A5E4A","#5E3E30","#F2E6DF"),"自家焙煎コーヒースタンド","静岡・御殿場","5年間のキッチンカー営業を経てオープンした自家焙煎コーヒースタンド。"),
+ J("amber-bakery","Amber bakery & coffee roastery","Amber","amber_bakery_coffeeroastery",("#A06C08","#6E4A04","#F6EAD2"),"ベーカリー × ロースタリー","日本","ベーカリー × ロースタリー × カフェ。"),
+ J("cafe-charm","cafe CHARM","CHARM","cafecharm2026",("#B5824E","#7E5732","#F4E9DC"),"カフェ","日本","12月1日フルオープン。テイクアウトもできます。"),
+ J("cook-house","クック・ハウス","クック・ハウス","cook.house_sharecafe",("#1D59EF","#123FAE","#DCE6FD"),"日替わりシェアカフェ","横浜・新杉田","新杉田公園前、青いコンテナハウスの日替わりシェアカフェ。"),
+ J("pantoaau","pantoaau（パントアーウ）","pantoaau","pantoaau079",("#B0703A","#7A4C25","#F4E6D8"),"パン","兵庫・加古川","加古川で生まれ育ったパン屋。"),
+ J("corgi-corgi","ベーカリー コーギーコーギー","コーギーコーギー","bakery_corgicorgi",("#B48666","#7D5A42","#F5EBE3"),"パン屋","愛媛・松山","松山のパン屋。12月9日プレオープン。"),
+ J("hamayoshi","はまよし製菓","はまよし","hamayoshi2139",("#A0784A","#6E5230","#F3EBE0"),"ベーカリー","日本","毎日食べたい、まちのパン屋さん。"),
+ J("plume","Plume（プリュム）","Plume","plume_boulangerie",("#A8925C","#76663E","#F4EFE2"),"ブーランジェリー","福岡・博多","博多クロワッサン発祥のお店。"),
+ J("panya-koruri","パン屋コルリ","コルリ","panya.koruri",("#4F7FA6","#355775","#DFEAF3"),"パン屋","日本","小さなまちのパン屋さん。"),
+ J("bakery-macond","Bakery Macond.","Macond.","bakery.macond",("#1F5A3A","#123A25","#DDEDE3"),"パン屋","奈良・西大寺","夫婦2人でやっている小さなパン屋。2026年12月4日オープン。"),
+ J("cherbourg","CHERBOURG bread","CHERBOURG","cherbourgbread",("#7A5A3C","#4F3A26","#F1E9E0"),"ベーカリー","大分","大分市のパン屋さん。"),
+ J("himawari-pan","ひまわりパン","ひまわり","himawaripan2",("#E0A21B","#A87610","#FBF0D4"),"手作りパンのお店","静岡・浜松","名物は9種のもちもち食パンとピッツァビアンカ。"),
+ J("rokurokudo","六六堂パン制作所","六六堂","rokurokudo_bread_factory",("#6B5A4B","#4B4139","#EFE9E3"),"ハードパン専門店","神奈川・平塚","住宅街の小さなハードパン専門店。"),
+ J("kinomi-bagel","kinomiベーグル","kinomi","kinomi_bagel",("#7A4A34","#43281D","#F2E5DE"),"ベーグル","広島・安佐南区","長期低温発酵のもちもちベーグル。"),
+]
+
 HERO_CSS = """
 /* preview hero */
 .hero0{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--brandc) 35%,transparent),transparent 55%),var(--cream);padding:120px 0 70px;overflow:hidden}
