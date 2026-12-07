@@ -8,21 +8,21 @@ SRC = pathlib.Path(r"C:\Users\Admin\Desktop\Clients\KOVI Cafe\site")
 OUT = pathlib.Path(__file__).parent
 
 LEADS = [
-    dict(slug="messy-moo", name="Messy Moo", short="Messy Moo", ig="messy_moo_", initials="MM", color="#E8743B",
+    dict(slug="messy-moo", name="Messy Moo", short="Messy Moo", ig="messy_moo_", initials="MM", color="#E8743B", logo="logo-messy_moo_.jpg",
          kind="Creative workshops", city="Burleigh, Gold Coast", area="Burleigh Heads QLD",
          tagline="Pottery, paint & sip, resin boards, hat burning and hen's parties at Burleigh.",
          hours=None),
-    dict(slug="swirlme", name="SWIRLME", short="SWIRLME", ig="swirlme__", initials="SW", color="#E94F8A",
+    dict(slug="swirlme", name="SWIRLME", short="SWIRLME", ig="swirlme__", initials="SW", color="#3FB3E6", logo="logo-swirlme__.jpg",
          kind="Smoothie & juice bar", city="West End, Brisbane", area="81 Vulture Street, West End QLD 4101",
          tagline="Fresh smoothies and juices in West End, trading 7 days.",
          hours={d: [{"open": "09:00:00", "close": "15:00:00"}] for d in ["SUN", "MON", "TUE", "WED", "THU", "FRI"]} | {"SAT": [{"open": "09:00:00", "close": "16:00:00"}]}),
-    dict(slug="dabang", name="Dabang Coffee House", short="DABANG", ig="dabangcoffeehouse", initials="DB", color="#8A5A3C",
+    dict(slug="dabang", name="Dabang Coffee House", short="DABANG", ig="dabangcoffeehouse", initials="DB", color="#5A3E2B", logo="logo-dabangcoffeehouse.jpg",
          kind="Coffee house", city="Rochedale, Brisbane", area="Rochedale QLD",
          tagline="Your daily coffee moment in Rochedale, with bingsoo and Korean café treats.",
          hours={d: [{"open": "06:00:00", "close": "14:00:00"}] for d in ["MON", "TUE", "WED"]}
                | {d: [{"open": "06:00:00", "close": "17:00:00"}] for d in ["THU", "FRI"]}
                | {"SUN": [{"open": "07:00:00", "close": "17:00:00"}]}),
-    dict(slug="bels-coffee", name="Bel's Coffee", short="BEL'S", ig="bels_coffee", initials="B", color="#3F7D5C",
+    dict(slug="bels-coffee", name="Bel's Coffee", short="BEL'S", ig="bels_coffee", initials="B", color="#B5171E", logo="logo-bels_coffee.jpg",
          kind="Coffee shop · opening soon", city="Thornlands", area="24 Beveridge Road, Thornlands QLD",
          tagline="A new coffee shop coming soon to Thornlands.",
          hours=None),
@@ -37,8 +37,8 @@ HERO_CSS = """
 .hero0 h1 em{color:var(--brandc);font-style:italic}
 .hero0 p.lead0{font-size:1.15rem;color:var(--muted);max-width:44ch}
 .hero0 .ctas0{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.hero0 .badge0{justify-self:center;width:min(360px,80vw);aspect-ratio:1;border-radius:50%;background:var(--brandc);display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.15)}
-.hero0 .badge0 img{width:78%;height:78%}
+.hero0 .badge0{justify-self:center;width:min(360px,80vw);aspect-ratio:1;border-radius:50%;background:#fff;border:6px solid var(--brandc);overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.15)}
+.hero0 .badge0 img{width:100%;height:100%;object-fit:cover;border-radius:50%}
 .hero0 .meta0{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:.92rem;color:var(--muted)}
 .hero0 .meta0 b{display:block;color:var(--ink);font-family:var(--f-display);font-size:1.2rem}
 .pv-note{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;display:inline-block;padding:6px 12px;border-radius:999px}
@@ -55,7 +55,8 @@ def build(l):
     if dst.exists():
         shutil.rmtree(dst)
     shutil.copytree(SRC, dst, ignore=shutil.ignore_patterns("*.zip", ".git"))
-    (dst / "img" / "logo.svg").write_text(logo_svg(l), encoding="utf-8")
+    LOGO = "img/logo.jpg"
+    shutil.copy(pathlib.Path(r"C:\WolfGame\AI_Models\Squad") / l["logo"], dst / "img" / "logo.jpg")
     (dst / "img" / "kovi-logo.png").unlink(missing_ok=True)
     ig = f"https://www.instagram.com/{l['ig']}/"
 
@@ -63,8 +64,8 @@ def build(l):
         p = dst / page
         s = p.read_text(encoding="utf-8")
         rep = [
-            ("img/kovi-logo.png", "img/logo.svg"),
-            ('type="image/png" href="img/logo.svg"', 'type="image/svg+xml" href="img/logo.svg"'),
+            ("img/kovi-logo.png", "img/logo.jpg"),
+            
             ("<title>KOVI Café · Ormeau</title>", f"<title>{l['name']} · {l['city']} (website preview)</title>"),
             ("KOVI Café, Ormeau: specialty coffee, matcha and signature cold foam. Woman-owned, locally loved, house-made syrups. Order online for pickup.", f"{l['name']}, {l['city']}. {l['tagline']}"),
             ("KOVI Café · Ormeau, Gold Coast", f"{l['name']} · {l['city']}"),
@@ -110,7 +111,7 @@ def build(l):
       <div class="ctas0"><a class="btn btn-red" href="#menu">See the menu</a><a class="btn btn-line" href="#visit">Visit us</a></div>
       <div class="meta0"><div><b>@{l['ig']}</b>on Instagram</div><div><b>{l['city'].split(',')[0]}</b>{l['area'].split(',')[-1].strip() if ',' in l['area'] else 'QLD'}</div></div>
     </div>
-    <div class="badge0"><img src="img/logo.svg" alt="{l['name']} logo"></div>
+    <div class="badge0"><img src="img/logo.jpg" alt="{l['name']} logo"></div>
   </div>
 </section>
 

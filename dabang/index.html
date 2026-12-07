@@ -6,12 +6,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Dabang Coffee House · Rochedale, Brisbane (website preview)</title>
 <meta name="description" content="Dabang Coffee House, Rochedale, Brisbane. Your daily coffee moment in Rochedale, with bingsoo and Korean café treats.">
-<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="icon" type="image/png" href="img/logo.jpg">
 <link rel="stylesheet" href="fonts.css">
 <style>
 /* KOVI brand: coral studio backdrop, sage plates, red cup logo. Hero = flavour switcher; each drink brings its own colour world. */
 :root{
-  --brandc:#8A5A3C;
+  --brandc:#5A3E2B;
   --coral:#F05A47; --coral-d:#D9442F; --sage:#A9C5A0; --sage-d:#5F7F58; --red:#C8102E;
   --cream:#F7F4EE; --ink:#1F1A17; --muted:#6E625A;
   --bg:#F2E3CF; --deep:#6B3E1E; --acc:#C47A3D;          /* changed per flavour */
@@ -292,8 +292,8 @@ body.lock{overflow:hidden}
 .hero0 h1 em{color:var(--brandc);font-style:italic}
 .hero0 p.lead0{font-size:1.15rem;color:var(--muted);max-width:44ch}
 .hero0 .ctas0{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.hero0 .badge0{justify-self:center;width:min(360px,80vw);aspect-ratio:1;border-radius:50%;background:var(--brandc);display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.15)}
-.hero0 .badge0 img{width:78%;height:78%}
+.hero0 .badge0{justify-self:center;width:min(360px,80vw);aspect-ratio:1;border-radius:50%;background:#fff;border:6px solid var(--brandc);overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.15)}
+.hero0 .badge0 img{width:100%;height:100%;object-fit:cover;border-radius:50%}
 .hero0 .meta0{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:.92rem;color:var(--muted)}
 .hero0 .meta0 b{display:block;color:var(--ink);font-family:var(--f-display);font-size:1.2rem}
 .pv-note{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;display:inline-block;padding:6px 12px;border-radius:999px}
@@ -305,7 +305,7 @@ body.lock{overflow:hidden}
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="#home" aria-label="Dabang Coffee House home"><img src="img/logo.svg" alt="Dabang Coffee House logo" width="150" height="150"><b>DABANG</b></a>
+    <a class="brand" href="#home" aria-label="Dabang Coffee House home"><img src="img/logo.jpg" alt="Dabang Coffee House logo" width="150" height="150"><b>DABANG</b></a>
     <nav class="links" aria-label="Main"><a href="#menu">Menu</a><a href="#food">Food</a><a href="#story">Our story</a><a href="#visit">Visit</a></nav>
     <a class="btn btn-red" id="orderTop" href="#" target="_blank" rel="noopener">Order now</a>
   </div>
@@ -325,7 +325,7 @@ body.lock{overflow:hidden}
       <div class="ctas0"><a class="btn btn-red" href="#menu">See the menu</a><a class="btn btn-line" href="#visit">Visit us</a></div>
       <div class="meta0"><div><b>@dabangcoffeehouse</b>on Instagram</div><div><b>Rochedale</b>QLD</div></div>
     </div>
-    <div class="badge0"><img src="img/logo.svg" alt="Dabang Coffee House logo"></div>
+    <div class="badge0"><img src="img/logo.jpg" alt="Dabang Coffee House logo"></div>
   </div>
 </section>
 
@@ -442,7 +442,7 @@ body.lock{overflow:hidden}
 
 <footer>
   <div class="wrap">
-    <span class="brand"><img src="img/logo.svg" alt="" width="36" height="36" style="width:36px;height:36px"><b>DABANG</b></span>
+    <span class="brand"><img src="img/logo.jpg" alt="" width="36" height="36" style="width:36px;height:36px"><b>DABANG</b></span>
     <span>© <span id="yr">2026</span> Dabang Coffee House · Rochedale, Brisbane</span>
     <nav class="legal" aria-label="Legal"><a href="privacy.html">Privacy &amp; Cookies</a><a href="privacy.html#terms">Terms</a><a href="privacy.html#accessibility">Accessibility</a></nav>
   </div>
@@ -550,7 +550,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 tabs.innerHTML=M.cats.filter(c=>M.items.some(it=>it.c===c)).map((c,i)=>`<button class="tab" type="button" aria-pressed="${i?'false':'true'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
 function show(c){
   const list=M.items.filter(it=>it.c===c);
-  grid.innerHTML=list.map(it=>`<article class="item" role="button" tabindex="0" data-n="${esc(it.n)}" aria-label="${esc(it.n)}, ${esc(it.p)}. Open details">${it.img?`<div class="pic"><img src="${it.img}" alt="" loading="lazy"></div>`:`<div class="pic logo"><img src="img/logo.svg" alt="" loading="lazy"></div>`}<div><h3>${esc(it.n)}</h3>${it.d?`<p>${esc(it.d)}</p>`:''}<span class="pr">${esc(it.p)}${(it.sizes&&it.sizes.length)||(it.groups&&it.groups.length)?'<span class="more">+ options</span>':''}</span></div></article>`).join('');
+  grid.innerHTML=list.map(it=>`<article class="item" role="button" tabindex="0" data-n="${esc(it.n)}" aria-label="${esc(it.n)}, ${esc(it.p)}. Open details">${it.img?`<div class="pic"><img src="${it.img}" alt="" loading="lazy"></div>`:`<div class="pic logo"><img src="img/logo.jpg" alt="" loading="lazy"></div>`}<div><h3>${esc(it.n)}</h3>${it.d?`<p>${esc(it.d)}</p>`:''}<span class="pr">${esc(it.p)}${(it.sizes&&it.sizes.length)||(it.groups&&it.groups.length)?'<span class="more">+ options</span>':''}</span></div></article>`).join('');
   if(cardsIn)cardsIn();
   else if(gsapOK&&!reduce&&!document.hidden)gsap.from(grid.children,{y:20,opacity:0,duration:.45,stagger:.03,ease:'power3.out'});
 }
@@ -625,7 +625,7 @@ function openItem(name){
   const it=byName[name]; if(!it)return;
   pmItem=it; pmSize=it.sizes&&it.sizes.length?it.sizes[0]:null; pmSel={}; pmQty=1; lastFocus=document.activeElement;
   $('pmCat').textContent=it.c; $('pmName').textContent=it.n; $('pmPrice').textContent=it.p; $('pmDesc').textContent=it.full||it.d||'';
-  $('pmPic').innerHTML=it.img?`<img src="${it.img.replace('-t.webp','.webp')}" alt="${esc(it.n)}${it.ai?' (illustrative photo)':''}">${it.ai?'<span class="ai-tag">Illustrative photo</span>':''}`:`<div class="ph"><img src="img/logo.svg" alt=""><div><b>${esc(it.n)}</b><br><small>Good sip, good mood.</small></div></div>`;
+  $('pmPic').innerHTML=it.img?`<img src="${it.img.replace('-t.webp','.webp')}" alt="${esc(it.n)}${it.ai?' (illustrative photo)':''}">${it.ai?'<span class="ai-tag">Illustrative photo</span>':''}`:`<div class="ph"><img src="img/logo.jpg" alt=""><div><b>${esc(it.n)}</b><br><small>Good sip, good mood.</small></div></div>`;
   let h='';
   if(it.sizes&&it.sizes.length){
     h+=`<div class="pm-group" data-g="size"><div class="pm-gh"><b>Size</b><span>Choose 1</span></div><div class="chips">`+
