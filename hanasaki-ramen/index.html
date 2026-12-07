@@ -553,7 +553,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 tabs.innerHTML=M.cats.filter(c=>M.items.some(it=>it.c===c)).map((c,i)=>`<button class="tab" type="button" aria-pressed="${i?'false':'true'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
 function show(c){
   const list=M.items.filter(it=>it.c===c);
-  grid.innerHTML=list.map(it=>`<article class="item" role="button" tabindex="0" data-n="${esc(it.n)}" aria-label="${esc(it.n)}, ${esc(it.p)}. Open details">${it.img?`<div class="pic"><img src="${it.img}" alt="" loading="lazy"></div>`:`<div class="pic logo"><img src="img/logo.jpg" alt="" loading="lazy"></div>`}<div><h3>${esc(it.n)}</h3>${it.d?`<p>${esc(it.d)}</p>`:''}<span class="pr">${esc(it.p)}${(it.sizes&&it.sizes.length)||(it.groups&&it.groups.length)?'<span class="more">+ options</span>':''}</span></div></article>`).join('');
+  grid.innerHTML=list.map(it=>`<article class="item" role="button" tabindex="0" data-n="${esc(it.n)}" aria-label="${esc(it.n)}, ${esc(it.p)}. Open details">${it.img?`<div class="pic"><img src="${it.img}" alt="" loading="lazy"></div>`:`<div class="pic logo"><img src="img/logo.jpg" alt="" loading="lazy"></div>`}<div><h3>${esc(it.n)}</h3>${it.d?`<p>${esc(it.d)}</p>`:''}<span class="pr">${esc(it.p)}${(it.sizes&&it.sizes.length)||(it.groups&&it.groups.length)?'<span class="more">+ オプション</span>':''}</span></div></article>`).join('');
   if(cardsIn)cardsIn();
   else if(gsapOK&&!reduce&&!document.hidden)gsap.from(grid.children,{y:20,opacity:0,duration:.45,stagger:.03,ease:'power3.out'});
 }

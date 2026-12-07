@@ -6,7 +6,7 @@ PAGE = [
  ("Fresh food, <em style=\"font-style:italic\">every</em> morning.", "毎朝つくる、 <em style=\"font-style:italic\">できたてフード。</em>"),
  ("<em>locally</em> loved.", "<em>地元で愛されて。</em>"),
  ("Instagram: <a", "Instagram：<a"), ("<br>Email: <a", "<br>お問い合わせ：<a"),
- ("Next drink", "次のドリンク"), (">Cookie Butter<", ">クッキーバター<"), ("nx.n.replace(/ Iced Latte$/,'')", "nx.n.replace(/アイスラテ$/,'')"),
+ ("Next drink", "次のドリンク"), ("+ options</span>", "+ オプション</span>"), (">Cookie Butter<", ">クッキーバター<"), ("nx.n.replace(/ Iced Latte$/,'')", "nx.n.replace(/アイスラテ$/,'')"),
  (">Menu<", ">メニュー<"), (">Food<", ">フード<"), (">Our story<", ">ストーリー<"), (">Visit<", ">アクセス<"),
  ("Order now · pickup", "注文する・店頭受取"), ("Order now", "注文する"),
  ("Cold Foam Series", "コールドフォーム・シリーズ"),
