@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LIBERTY Coffee Wine · 香港・佐敦 （網站預覽）</title>
+<meta name="description" content="LIBERTY Coffee Wine, 香港・佐敦. 白天咖啡，晚上葡萄酒。">
+<link rel="icon" type="image/png" href="img/logo.jpg">
+<link rel="stylesheet" href="fonts.css">
+<style>
+/* KOVI brand: coral studio backdrop, sage plates, red cup logo. Hero = flavour switcher; each drink brings its own colour world. */
+:root{
+  --brandc:#C46A7A;--brandsoft:#F4E5E8;
+  --coral:#F05A47; --coral-d:#D9442F; --sage:#A9C5A0; --sage-d:#5F7F58; --red:#C8102E;
+  --cream:#F7F4EE; --ink:#1F1A17; --muted:#6E625A;
+  --bg:#F2E3CF; --deep:#6B3E1E; --acc:#C47A3D;          /* changed per flavour */
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --f-body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"DM Mono",ui-monospace,Consolas,monospace;
+  --gl:max(18px, env(safe-area-inset-left, 0px)); --gr:max(18px, env(safe-area-inset-right, 0px));
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--f-display);margin:0;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--gl);padding-right:var(--gr)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:800;font-size:.95rem;text-decoration:none;border:2px solid transparent;transition:transform .25s,background .25s,color .25s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#a50d26}
+.btn-line{border-color:currentColor}
+.btn svg{width:18px;height:18px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:8px}
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:50;padding-top:calc(env(safe-area-inset-top,0px) + 14px);padding-bottom:12px;transition:background .4s,box-shadow .4s}
+.nav.solid{background:rgba(247,244,238,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(31,26,23,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:46px;height:46px;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.brand b{font-family:var(--f-display);font-size:1.5rem;font-weight:900;letter-spacing:.02em}
+.brand i{font-family:var(--f-display);font-style:italic;font-size:1rem;color:var(--muted);margin-left:-4px}
+.links{display:flex;gap:26px;font-weight:700;font-size:.92rem}
+.links a{text-decoration:none;opacity:.8}.links a:hover{opacity:1}
+@media (max-width:820px){.links{display:none}.nav .btn{padding:10px 16px;font-size:.85rem}}
+
+/* ---------- HERO: FLAVOUR SWITCHER ---------- */
+.fs{position:relative;min-height:100vh;min-height:100svh;background:var(--bg);overflow:hidden;transition:background-color .9s ease;display:flex;flex-direction:column;padding-top:calc(env(safe-area-inset-top,0px) + 86px)}
+.fs-word{position:absolute;left:0;right:0;top:50%;translate:0 -54%;text-align:center;font-family:var(--f-display);font-weight:900;font-size:clamp(5rem,22vw,22rem);line-height:.8;letter-spacing:-.05em;color:var(--deep);opacity:.1;white-space:nowrap;pointer-events:none;user-select:none}
+.fs-grid{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:4vw}
+.fs-text{max-width:400px;display:flex;flex-direction:column;gap:14px;color:var(--deep);transition:color .9s}
+.fs-text .eyebrow{color:var(--deep);color:color-mix(in srgb,var(--acc) 20%,var(--deep));transition:color .9s}
+.fs-text .tag{font-family:var(--f-display);font-weight:900;font-size:clamp(1.05rem,1.6vw,1.3rem);letter-spacing:-.01em}
+.fs-name{font-family:var(--f-display);font-style:italic;font-weight:700;font-size:clamp(2.6rem,5.4vw,5rem);line-height:.95}
+.fs-desc{color:var(--deep);opacity:.82;font-size:1rem;max-width:36ch}
+.fs-buy{display:flex;align-items:center;gap:18px;margin-top:6px;flex-wrap:wrap}
+.fs-price{font-family:var(--f-display);font-weight:900;font-size:2.4rem;letter-spacing:-.03em}
+.fs-stage{position:relative;width:min(34vw,50vh,520px);aspect-ratio:4/5}
+.arch{position:absolute;inset:0;border-radius:999px 999px 36px 36px;overflow:hidden;background:var(--coral);box-shadow:0 40px 70px -30px rgba(0,0,0,.45),0 0 0 10px rgba(255,255,255,.35)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 56%}
+.fs-side{justify-self:end;display:flex;flex-direction:column;align-items:flex-end;gap:18px;color:var(--deep)}
+.fs-count{font-family:var(--f-mono);font-size:.85rem;letter-spacing:.12em}
+.fs-count b{font-family:var(--f-display);font-size:2.6rem;letter-spacing:-.03em}
+.next{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.55);border-radius:999px;padding:6px 16px 6px 6px;border:0;cursor:pointer;color:var(--deep);font:700 .85rem var(--f-body);transition:transform .25s,background .25s}
+.next:hover{transform:translateX(4px);background:rgba(255,255,255,.8)}
+.next img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.arrows{display:flex;gap:10px}
+.arw{width:52px;height:52px;border-radius:50%;border:2px solid var(--deep);background:transparent;color:var(--deep);display:grid;place-items:center;cursor:pointer;transition:background .25s,color .25s,transform .2s}
+.arw:hover{background:var(--deep);color:var(--bg)}
+.arw:active{transform:scale(.92)}
+.arw svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fs-dots{position:relative;z-index:3;display:flex;justify-content:center;gap:12px;padding:18px var(--gr) calc(env(safe-area-inset-bottom,0px) + 26px) var(--gl);flex-wrap:wrap}
+.dot{width:54px;height:54px;border-radius:50%;padding:0;border:3px solid transparent;background:var(--coral);overflow:hidden;cursor:pointer;opacity:.6;transition:opacity .3s,border-color .3s,transform .3s}
+.dot img{width:100%;height:100%;object-fit:cover}
+.dot:hover{opacity:.9;transform:translateY(-3px)}
+.dot.on{opacity:1;border-color:var(--deep);transform:translateY(-4px)}
+.sprinkle{position:absolute;left:50%;top:50%;width:6px;height:16px;border-radius:4px;pointer-events:none;z-index:4}
+.hint{position:absolute;z-index:3;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 102px);translate:-50% 0;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--deep);opacity:.55;pointer-events:none}
+@media (max-width:860px){
+  .fs{padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+  .fs-grid{grid-template-columns:1fr;justify-items:center;text-align:center;gap:14px;align-content:center}
+  .fs-text{align-items:center;order:2;gap:8px}
+  .fs-stage{order:1;width:min(64vw,40svh)}
+  .fs-side{display:none}
+  .fs-name{font-size:clamp(2.2rem,10vw,3.2rem)}
+  .fs-desc{font-size:.92rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .fs-buy{justify-content:center}
+  .fs-price{font-size:2rem}
+  .fs-dots{gap:8px;flex-wrap:nowrap}
+  .dot{width:38px;height:38px;flex:none}
+  .hint{display:none}
+}
+/* phones: the big name sits in the background, centred behind the photo and wide enough to show on both sides */
+@media (max-width:860px){
+  .fs-stage,.fd-stage{isolation:isolate}
+  .fs-stage .fs-word,.fd-stage .fd-word{top:50%;bottom:auto;left:calc(50% - 50vw);right:calc(50% - 50vw);translate:none;margin-top:-.42em;text-align:center;z-index:-1;opacity:.16;font-size:min(30vw,calc(150vw / var(--len,6)));line-height:.84;letter-spacing:-.05em}
+}
+
+/* ---------- MARQUEE ---------- */
+.marquee{background:var(--coral);color:#fff;overflow:hidden;padding-block:16px;will-change:transform}
+/* nothing that moves may push the page wider than the screen (keeps phones from sliding sideways) */
+main{overflow-x:hidden}
+@supports (overflow:clip){main{overflow-x:clip}}
+.fs-stage,.fd-stage{will-change:transform}
+.mq{display:flex;width:max-content;animation:mq 30s linear infinite}
+.mq span{font-family:var(--f-display);font-weight:900;font-size:clamp(1.3rem,2.6vw,2.2rem);padding-right:36px;display:flex;align-items:center;gap:36px;white-space:nowrap}
+.mq span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--sage)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- MENU ---------- */
+.menu{padding-block:100px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head .eyebrow{color:var(--red)}
+.sec-head h2{font-size:clamp(2.4rem,5vw,4.2rem)}
+.sec-head h2 em{font-style:italic;color:var(--coral)}
+.sec-head p{color:var(--muted);max-width:40ch}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:26px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;padding:10px 18px;border-radius:999px;border:2px solid rgba(31,26,23,.14);background:transparent;font:700 .9rem var(--f-body);color:var(--ink);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.tab:hover{border-color:var(--ink)}
+.tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.item{display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;align-items:center;background:#fff;border-radius:22px;padding:12px 18px 12px 12px;box-shadow:0 1px 0 rgba(31,26,23,.05);transition:translate .3s,box-shadow .3s}
+.item:hover{translate:0 -3px;box-shadow:0 14px 30px -18px rgba(31,26,23,.4)}
+.item .pic{width:86px;height:86px;border-radius:16px;overflow:hidden;background:var(--sage);display:grid;place-items:center}
+.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .pic span{font-family:var(--f-display);font-weight:900;font-size:1.6rem;color:#fff}
+.item .pic.logo{background:var(--sage)}
+.item .pic.logo img{width:62%;height:62%;object-fit:contain;border-radius:50%;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.item h3{font-family:var(--f-body);font-weight:800;font-size:1.02rem;letter-spacing:0;line-height:1.25}
+.item p{font-size:.84rem;color:var(--muted);line-height:1.45;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item .pr{font-family:var(--f-mono);font-size:.86rem;color:var(--red);margin-top:4px;display:block}
+.menu-foot{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.grid{grid-template-columns:1fr}.menu{padding-block:70px}}
+
+/* ---------- FOOD SWITCHER (same idea as the drinks, arch on the left) ---------- */
+.fd{--fbg:#E4EBD5;--fdeep:#2F4A24;--facc:#6F8F4E;background:var(--fbg)!important;transition:background-color .9s ease;position:relative;overflow:hidden;padding-block:90px 20px!important}
+.fd .sec-head .eyebrow,.fd .sec-head h2{color:var(--fdeep)}
+.fd .sec-head p{color:var(--fdeep);opacity:.75}
+.fd .sec-head{position:relative;z-index:2}
+.fd-word{position:absolute;left:0;right:0;top:58%;translate:0 -50%;text-align:center;font-family:var(--f-display);font-weight:900;font-size:clamp(4.5rem,17vw,17rem);line-height:.8;letter-spacing:-.05em;color:var(--fdeep);opacity:.09;white-space:nowrap;pointer-events:none;user-select:none}
+.fd-grid{position:relative;z-index:2;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6vw;padding-block:10px 10px}
+.fd-stage{position:relative;width:min(34vw,52vh,480px);aspect-ratio:4/5}
+.fd-stage .arch{border-radius:36px 36px 999px 999px}
+.fd-text{max-width:460px;display:flex;flex-direction:column;gap:14px;color:var(--fdeep)}
+.fd-text .eyebrow{color:var(--fdeep);color:color-mix(in srgb,var(--facc) 20%,var(--fdeep))}
+.fd .sec-head h2 em{color:var(--fdeep)}
+.fd-name{font-family:var(--f-display);font-style:italic;font-weight:700;font-size:clamp(2.4rem,4.8vw,4.4rem);line-height:.95}
+.fd-desc{opacity:.82;max-width:38ch}
+.fd-nav{display:flex;align-items:center;gap:22px;margin-top:10px}
+.fd .arw{border-color:var(--fdeep);color:var(--fdeep)}
+.fd .arw:hover{background:var(--fdeep);color:var(--fbg)}
+.fd .fs-count{color:var(--fdeep)}
+.fd .dot.on{border-color:var(--fdeep)}
+@media (max-width:860px){
+  .fd{padding-block:70px 10px!important}
+  .fd-grid{grid-template-columns:1fr;justify-items:center;text-align:center;gap:16px}
+  .fd-stage{width:min(66vw,42svh)}
+  .fd-text{align-items:center;gap:8px}
+  .fd-desc{font-size:.92rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .fd-nav{justify-content:center}
+  .fd-word{top:46%}
+}
+
+/* ---------- FOOD STRIP ---------- */
+.food{background:var(--sage);padding-block:90px;overflow:hidden}
+.food .sec-head .eyebrow{color:var(--ink)}
+.food .sec-head p{color:#2e3d2b}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--gr) 20px var(--gl);scrollbar-width:none;cursor:grab}
+.strip::-webkit-scrollbar{display:none}
+.card{flex:none;width:min(280px,72vw);scroll-snap-align:start;background:var(--coral);border-radius:28px;overflow:hidden;position:relative}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.card:hover img{transform:scale(1.06)}
+.card .cap{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.92);border-radius:18px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.card .cap b{font-size:.92rem;line-height:1.2}
+.card .cap span{font-family:var(--f-mono);font-size:.82rem;color:var(--red);white-space:nowrap}
+
+/* ---------- STORY ---------- */
+.story{background:var(--coral);color:#fff;padding-block:110px;position:relative;overflow:hidden}
+.story-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center}
+.story h2{font-size:clamp(2.4rem,5.4vw,4.6rem)}
+.story h2 em{font-style:italic;color:var(--ink)}
+.story .lead{font-size:1.1rem;margin-top:20px;max-width:46ch;color:#2B1712}
+.story .quote,.story .eyebrow{color:var(--ink)!important}
+.quote{margin-top:26px;font-family:var(--f-display);font-style:italic;font-size:1.4rem;border-left:4px solid var(--sage);padding-left:18px}
+.facts{display:grid;gap:14px}
+.fact{background:var(--cream);color:var(--ink);border-radius:24px;padding:22px 24px;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center}
+.fact i{width:52px;height:52px;border-radius:50%;background:var(--sage);display:grid;place-items:center;font-style:normal;font-family:var(--f-display);font-weight:900;font-size:1.3rem}
+.fact h3{font-family:var(--f-body);font-weight:800;font-size:1.05rem;letter-spacing:0}
+.fact p{font-size:.92rem;color:var(--muted)}
+@media (max-width:860px){.story-grid{grid-template-columns:1fr}.story{padding-block:80px}}
+
+/* ---------- VISIT ---------- */
+.visit{padding-block:100px}
+.visit-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:40px}
+.visit h2{font-size:clamp(2.4rem,5vw,4rem)}
+.visit h2 em{font-style:italic;color:var(--coral)}
+.visit .eyebrow{color:var(--red);display:block;margin-bottom:12px}
+.visit address{font-style:normal;font-size:1.05rem;line-height:1.7}
+.hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hours td{padding:7px 0;border-bottom:1px solid rgba(31,26,23,.08)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:800;color:var(--red)}
+.socials{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.socials a{padding:8px 14px;border-radius:999px;border:2px solid rgba(31,26,23,.14);text-decoration:none;font-weight:700;font-size:.85rem}
+.socials a:hover{border-color:var(--ink)}
+.contact-line{margin-top:12px;line-height:1.8}
+@media (max-width:860px){.visit-grid{grid-template-columns:1fr;gap:32px}.visit{padding-block:70px}}
+
+footer{background:var(--ink);color:#d9d2cc;padding-block:40px calc(env(safe-area-inset-bottom,0px) + 40px)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:.86rem}
+footer .brand b{color:#fff}
+footer .legal{display:flex;gap:18px;flex-wrap:wrap}
+footer .legal a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+footer .fine{margin:22px auto 0;font-size:.78rem;color:#bdb4ad;line-height:1.55}
+.skip{position:absolute;left:12px;top:-60px;z-index:300;background:#fff;color:var(--ink);padding:10px 16px;border-radius:12px;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.skip:focus{top:12px}
+.ai-tag{position:absolute;left:14px;bottom:14px;z-index:2;font:500 .68rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(31,26,23,.62);padding:5px 10px;border-radius:999px}
+
+/* ---------- PRODUCT POP-UP ---------- */
+.item{cursor:pointer}
+.item .more{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;color:var(--sage-d);margin-left:8px;text-transform:uppercase}
+.card{cursor:pointer}
+.pm{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px}
+.pm[hidden]{display:none!important}
+.pm-back{position:absolute;inset:0;background:rgba(31,26,23,.55);backdrop-filter:blur(4px)}
+.pm-box{position:relative;width:min(980px,100%);max-height:min(88vh,760px);background:var(--cream);border-radius:32px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+.pm-pic{background:var(--coral);position:relative;min-height:100%}
+.pm-pic img{width:100%;height:100%;object-fit:cover}
+.pm-pic .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;background:linear-gradient(160deg,var(--coral),var(--coral-d))}
+.pm-pic .ph img{width:min(40%,170px);height:auto;border-radius:50%;box-shadow:0 14px 30px rgba(0,0,0,.2)}
+.pm-pic .ph b{font-family:var(--f-display);font-style:italic;font-size:clamp(1.4rem,2.6vw,2rem);color:#fff;line-height:1.1}
+.pm-pic .ph small{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#FFE1D6}
+@media (max-width:760px){.pm-pic .ph{flex-direction:row;gap:14px}.pm-pic .ph img{width:84px}}
+.pm-body{overflow-y:auto;padding:34px 32px 0;display:flex;flex-direction:column}
+.pm-cat{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.pm-name{font-family:var(--f-display);font-style:italic;font-weight:700;font-size:clamp(2rem,3.4vw,2.8rem);margin-top:6px}
+.pm-price{font-family:var(--f-display);font-weight:900;font-size:1.6rem;margin-top:6px}
+.pm-desc{color:var(--muted);margin-top:12px;font-size:.96rem}
+.pm-group{margin-top:22px}
+.pm-gh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
+.pm-gh b{font-weight:800;font-size:1rem}
+.pm-gh span{font-size:.78rem;color:var(--muted)}
+.pm-gh span.req{color:var(--red);font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:14px;border:2px solid rgba(31,26,23,.12);background:#fff;font:700 .88rem var(--f-body);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s,transform .15s}
+.chip:hover{border-color:var(--ink)}
+.chip:active{transform:scale(.96)}
+.chip small{font-weight:600;color:var(--muted)}
+.chip[aria-pressed="true"]{border-color:var(--red);background:#FFF1EE}
+.chip[aria-pressed="true"] small{color:var(--red)}
+.pm-foot{position:sticky;bottom:0;margin:22px -32px 0;padding:16px 32px calc(env(safe-area-inset-bottom,0px) + 18px);background:var(--cream);border-top:1px solid rgba(31,26,23,.08);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.qty{display:flex;align-items:center;gap:12px;font-weight:800}
+.qty button{width:40px;height:40px;border-radius:50%;border:2px solid rgba(31,26,23,.15);background:#fff;font:800 1.2rem var(--f-body);cursor:pointer;color:var(--ink)}
+.qty button:hover{border-color:var(--ink)}
+.pm-foot .btn{flex:1;justify-content:center;min-width:220px}
+.pm-note{width:100%;font-size:.76rem;color:var(--muted);text-align:center}
+.pm-x{position:absolute;top:16px;right:16px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);cursor:pointer;display:grid;place-items:center}
+.pm-x svg{width:18px;height:18px;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round}
+@media (max-width:760px){
+  .pm{padding:0;place-items:end stretch}
+  .pm-box{grid-template-columns:1fr;max-height:92svh;border-radius:28px 28px 0 0;overflow-y:auto}
+  .pm-pic{height:min(100vw,50svh);min-height:0}
+  .pm-pic img{object-fit:contain}
+  .pm-pic:has(.ph){height:min(42vw,220px)}
+  .pm-body{overflow:visible;padding:22px 20px 0}
+  .pm-foot{margin:22px -20px 0;padding:14px 20px calc(env(safe-area-inset-bottom,0px) + 16px)}
+  .pm-foot .btn{min-width:0}
+}
+body.lock{overflow:hidden}
+
+/* sticky order button on phones */
+.sticky{position:fixed;z-index:60;left:var(--gl);right:var(--gr);bottom:calc(env(safe-area-inset-bottom,0px) + 14px);display:none;transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.sticky.show{transform:none}
+.sticky .btn{width:100%;justify-content:center;box-shadow:0 14px 30px -10px rgba(200,16,46,.6)}
+@media (max-width:860px){.sticky{display:block}footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 96px)}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}}
+:root{--coral:#C46A7A;--coral-d:#973B4C;--red:#C46A7A;--sage:#F4E5E8;--sage-d:#973B4C}
+.btn-red{background:#C46A7A!important}.btn-red:hover{background:#973B4C!important}
+#sprog{background:#C46A7A!important}
+
+/* preview hero */
+.hero0{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--brandc) 35%,transparent),transparent 55%),var(--cream);padding:120px 0 70px;overflow:hidden}
+.hero0 .big{position:absolute;right:-2vw;bottom:-4vw;font-family:var(--f-display);font-weight:900;font-size:clamp(6rem,24vw,24rem);line-height:.8;color:var(--brandc);opacity:.08;white-space:nowrap;pointer-events:none}
+.hero0 .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero0 h1{font-size:clamp(2.6rem,7vw,6.4rem);word-break:keep-all;overflow-wrap:anywhere;margin:14px 0 18px}
+.hero0 h1 em{color:var(--brandc);font-style:italic}
+.hero0 p.lead0{font-size:1.15rem;color:var(--muted);max-width:44ch}
+.hero0 .ctas0{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero0 .badge0{justify-self:center;width:min(300px,70vw);aspect-ratio:1;border-radius:50%;background:var(--brandsoft);display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.15)}
+.hero0 .badge0 img{width:170px;height:170px;border-radius:50%;box-shadow:0 0 0 6px #fff,0 0 0 10px var(--brandc)}
+.hero0 .meta0{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:.92rem;color:var(--muted)}
+.hero0 .meta0 b{display:block;color:var(--ink);font-family:var(--f-display);font-size:1.2rem}
+.pvbox{max-width:1100px;margin:0 auto;padding:0 24px;transform:translateY(-34px)}.pvbox div{background:var(--brandsoft);border:2px dashed var(--brandc);border-radius:18px;padding:18px 22px;font-size:1rem;line-height:1.55;color:var(--ink)}.pvbox b{color:var(--brandc)}
+.pv-note{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;display:inline-block;padding:6px 12px;border-radius:999px}
+@media (max-width:860px){.hero0 .wrap{grid-template-columns:1fr}.hero0 .badge0{width:min(240px,60vw);order:-1}}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">跳到菜單</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="LIBERTY Coffee Wine home"><img src="img/logo.jpg" alt="LIBERTY Coffee Wine logo" width="150" height="150"><b>LIBERTY</b></a>
+    <nav class="links" aria-label="Main"><a href="#menu">菜單</a><a href="#food">餐點</a><a href="#story">我們的故事</a><a href="#visit">交通</a></nav>
+    <a class="btn btn-red" id="orderTop" href="#" target="_blank" rel="noopener">立即點餐</a>
+  </div>
+</header>
+
+<div id="sprog" aria-hidden="true" style="position:fixed;top:0;left:0;right:0;height:3px;background:#C8102E;transform-origin:0 50%;transform:scaleX(0);z-index:200;pointer-events:none"></div>
+<main>
+<!-- HERO (preview) -->
+<section class="hero0" id="home" aria-label="LIBERTY Coffee Wine">
+  <div class="big" aria-hidden="true">LIBERTY</div>
+  <div class="wrap">
+    <div>
+      <span class="pv-note">為 @libertycoffeewine 製作的免費網站預覽</span>
+      <span class="eyebrow" style="display:block;margin-top:18px">咖啡・葡萄酒 · 香港・佐敦</span>
+      <h1>LIBERTY <em>Coffee Wine</em></h1>
+      <p class="lead0">白天咖啡，晚上葡萄酒。</p>
+      <div class="ctas0"><a class="btn btn-red" href="#menu">查看菜單</a><a class="btn btn-line" href="#visit">交通資訊</a></div>
+      <div class="meta0"><div><b>@libertycoffeewine</b>Instagram</div><div><b>佐敦</b>香港</div></div>
+    </div>
+    <div class="badge0"><img src="img/logo.jpg" alt="LIBERTY Coffee Wine logo"></div>
+  </div>
+</section>
+<div class="pvbox"><div><b>👋 這是為 @libertycoffeewine 免費製作的網站預覽。</b>下方的飲品、餐點、照片和價格都只是範例。正式網站會使用<b>您自己的飲品、菜單、照片和顏色</b>，完全依照您的喜好。免費，沒有任何義務。</div></div>
+
+<!-- FLAVOUR SWITCHER -->
+<section class="fs" id="top" aria-label="Signature drinks">
+  <div class="fs-word" id="fsWord" aria-hidden="true">BUENO</div>
+  <div class="wrap fs-grid">
+    <div class="fs-text">
+      <span class="eyebrow" id="fsCat">冷奶泡系列</span>
+      <span class="tag">好喝的一杯，好心情的一天。</span>
+      <h1 class="fs-name" id="fsName">榛果巧克力冰拿鐵</h1>
+      <p class="fs-desc" id="fsDesc">雙份濃縮咖啡加冰塊，再鋪上一層綿密的冷奶泡。</p>
+      <div class="fs-buy">
+        <span class="fs-price" id="fsPrice">HK$52</span>
+        <a class="btn btn-red" id="orderHero" href="#" target="_blank" rel="noopener">點這杯
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="fs-stage" id="fsStage"><div class="arch" id="archA"><img id="imgA" alt="Bueno Iced Latte " src="img/bueno-iced-latte.webp"></div></div>
+    <div class="fs-side">
+      <span class="fs-count"><b id="fsNum">01</b> / <span id="fsTotal">07</span></span>
+      <button class="next" id="fsNext" type="button" aria-label="下一杯"><img id="nextImg" alt="" src="img/cookie-butter-iced-latte-t.webp"><span>下一杯： <span id="nextName">焦糖餅乾</span></span></button>
+      <div class="arrows">
+        <button class="arw" id="prevBtn" type="button" aria-label="Previous drink"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="arw" id="nextBtn" type="button" aria-label="下一杯"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <span class="hint">滑動或點選飲品</span>
+  <div class="fs-dots" id="fsDots" role="group" aria-label="Choose a drink"></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq"><span>好喝</span><span>好心情</span><span>招牌冷奶泡</span><span>自製糖漿</span><span>24小時冷萃</span><span>抹茶</span><span>好喝</span><span>好心情</span><span>招牌冷奶泡</span><span>自製糖漿</span><span>24小時冷萃</span><span>抹茶</span></div></div>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">菜單</span><h2>每種心情，<em>都有一杯。</em></h2></div>
+      <p>精品咖啡、抹茶、果昔和現做餐點。線上點餐，到店取餐。</p>
+    </div>
+    <div class="tabs" id="tabs" role="group" aria-label="Menu sections"></div>
+    <div class="grid" id="grid"></div>
+    <div class="menu-foot"><span>菜單與價格僅為範例，可能售完。照片僅供參考。</span><a class="btn btn-red" id="orderMenu" href="#" target="_blank" rel="noopener">點餐到店取</a></div>
+  </div>
+</section>
+
+<!-- FOOD -->
+<section class="food fd" id="food" aria-label="Fresh food">
+  <div class="fd-word" id="fdWord" aria-hidden="true">MORTADELLA</div>
+  <div class="wrap fd-head sec-head">
+    <div><span class="eyebrow">櫃台現做</span><h2>每天早上，<em style="font-style:italic">現做餐點。</em></h2></div>
+    <p>每天早上現做的餐點。滑動或點選看看。</p>
+  </div>
+  <div class="wrap fd-grid">
+    <div class="fd-stage" id="fdStage"><div class="arch"><img id="fdImg" alt="義式肉腸可頌" src="img/mortadella-croissant.webp"></div></div>
+    <div class="fd-text">
+      <span class="eyebrow" id="fdCat">櫃台現做</span>
+      <h3 class="fd-name" id="fdName">義式肉腸可頌</h3>
+      <p class="fd-desc" id="fdDesc"></p>
+      <div class="fs-buy"><span class="fs-price" id="fdPrice"></span><button class="btn btn-red" id="fdOrder" type="button">查看選項</button></div>
+      <div class="fd-nav">
+        <span class="fs-count"><b id="fdNum">01</b> / <span id="fdTotal">09</span></span>
+        <div class="arrows"><button class="arw" id="fdPrev" type="button" aria-label="Previous dish"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arw" id="fdNextBtn" type="button" aria-label="Next dish"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+    </div>
+  </div>
+  <div class="fs-dots" id="fdDots" role="group" aria-label="Choose a dish"></div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div>
+      <span class="eyebrow" style="color:#FFE1D6">我們的故事</span>
+      <h2 style="margin-top:12px">用心製作， <em>在地人的最愛。</em></h2>
+      <p class="lead">精品咖啡、抹茶和招牌冷奶泡，帶著笑容端給你。糖漿在店裡手作，冷萃咖啡慢慢萃取24小時。每一杯都用心。</p>
+      <p class="quote">「對咖啡很認真，對自己很放鬆。」</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><i>01</i><div><h3>自製糖漿</h3><p>糖漿全部在店裡用心手作。</p></div></div>
+      <div class="fact"><i>02</i><div><h3>24小時冷萃</h3><p>每天在店裡新鮮沖煮，加上冷奶泡更好喝。</p></div></div>
+      <div class="fact"><i>03</i><div><h3>招牌冷奶泡</h3><p>從榛果巧克力、焦糖餅乾到黑莓乳酪蛋糕，冷奶泡系列是我們的招牌。</p></div></div>
+      <div class="fact"><i>04</i><div><h3>在地最愛</h3><p>新鮮、在地，為熟客而做。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <span class="eyebrow">來店裡坐坐</span>
+      <h2>期待在這裡見到你 <em>LIBERTY</em></h2>
+      <p style="margin-top:16px;color:var(--muted);max-width:36ch">歡迎隨時來坐坐，線上點餐不用排隊。</p>
+      <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-red" id="orderVisit" href="#" target="_blank" rel="noopener">線上點餐</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=香港・佐敦" target="_blank" rel="noopener">路線</a>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">地址</span>
+      <address>香港・佐敦</address>
+      <p class="contact-line">Instagram：<a href="https://www.instagram.com/libertycoffeewine/">@libertycoffeewine</a><br>聯絡我們：<a href="https://www.instagram.com/libertycoffeewine/">@libertycoffeewine</a></p>
+      <div class="socials"><a href="https://www.instagram.com/libertycoffeewine/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <div>
+      <span class="eyebrow">營業時間</span>
+      <table class="hours" id="hours"></table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand"><img src="img/logo.jpg" alt="" width="36" height="36" style="width:36px;height:36px"><b>LIBERTY</b></span>
+    <span>© <span id="yr">2026</span> LIBERTY Coffee Wine · 香港・佐敦</span>
+    <nav class="legal" aria-label="Legal"><a href="privacy.html">隱私權</a><a href="privacy.html#terms">使用條款</a><a href="privacy.html#accessibility">無障礙</a></nav>
+  </div>
+  <p class="wrap fine">價格僅為範例，可能會變動。照片僅供參考。本網站不使用 Cookie，也不收集個人資料。</p>
+</footer>
+
+<div class="pm" id="pm" hidden role="dialog" aria-modal="true" aria-labelledby="pmName">
+  <div class="pm-back" data-close></div>
+  <div class="pm-box">
+    <button class="pm-x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="pm-pic" id="pmPic"></div>
+    <div class="pm-body">
+      <span class="pm-cat" id="pmCat"></span>
+      <h2 class="pm-name" id="pmName"></h2>
+      <div class="pm-price" id="pmPrice"></div>
+      <p class="pm-desc" id="pmDesc"></p>
+      <div id="pmOpts"></div>
+      <div class="pm-foot">
+        <div class="qty"><button type="button" id="qMinus" aria-label="One less">−</button><span id="qNum">1</span><button type="button" id="qPlus" aria-label="One more">+</button></div>
+        <a class="btn btn-red" id="pmOrder" href="#" target="_blank" rel="noopener">點餐・ <span id="pmTotal">HK$0</span></a>
+        <p class="pm-note">選項僅供參考，請在線上點餐頁完成付款。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sticky"><a class="btn btn-red" id="orderSticky" href="#" target="_blank" rel="noopener">立即點餐・到店取</a></div>
+
+<script src="menu-data.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+const ORDER_URL='#menu';
+document.querySelectorAll('#orderTop,#orderHero,#orderMenu,#orderVisit,#orderSticky').forEach(a=>a.href=ORDER_URL);
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* ---------- FLAVOURS (real KOVI drinks + their studio photos) ---------- */
+const F=[
+ {n:'榛果巧克力冰拿鐵',      w:'BUENO',  cat:'冷奶泡系列', p:'HK$52', img:'bueno-iced-latte',        bg:'#F2E3CF', deep:'#5C3418', acc:'#B8702F', sp:['#ffffff','#5C3418','#E7C9A0','#B8702F'], d:'A double shot of espresso over ice with your choice of milk, topped with Bueno cold foam and a hint of white chocolate-hazelnut.'},
+ {n:'焦糖餅乾冰拿鐵',w:'COOKIE',cat:'冷奶泡系列', p:'HK$52', img:'cookie-butter-iced-latte', bg:'#F7D8B2', deep:'#6E3510', acc:'#D9822B', sp:['#ffffff','#6E3510','#F2B66B','#C8102E'], d:'A double shot of espresso and your choice of milk over ice, topped with creamy cookie butter cold foam.'},
+ {n:'黑莓乳酪蛋糕', w:'BERRY',  cat:'冷奶泡系列', p:'HK$62', img:'blackberry-cheescake',     bg:'#E7DCF0', deep:'#45184A', acc:'#8E3B91', sp:['#ffffff','#45184A','#8DB86B','#C77DCC'], d:'Ceremonial-grade matcha meets house-made blackberry purée, topped with smooth vanilla cold foam.'},
+ {n:'鹹堅果',         w:'SALTY',  cat:'冷奶泡系列', p:'HK$58', img:'the-salty-nut',            bg:'#EBDCC9', deep:'#3B2618', acc:'#A05C2B', sp:['#ffffff','#3B2618','#D9A066','#F05A47'], d:'Inspired by a Snickers bar: espresso, house-made Colombian dark chocolate peanut butter and caramel cold foam.'},
+ {n:'芒果心情',            w:'MANGO',  cat:'果昔',        p:'HK$62', img:'mango-mood',               bg:'#FFE5A3', deep:'#6E4300', acc:'#E8920C', sp:['#ffffff','#F5B301','#F05A47','#A9C5A0'], d:'A bright, tropical mango smoothie for an uplifting break. 好喝的一杯，好心情的一天。'},
+ {n:'莓果紅',           w:'BLUSH',  cat:'果昔',        p:'HK$62', img:'berry-blush',              bg:'#FBD3DD', deep:'#6E1031', acc:'#D93A72', sp:['#ffffff','#D93A72','#7A3DB8','#F05A47'], d:'Strawberry, raspberry and blueberry blended with banana and coconut milk. Smooth, creamy and fruity.'},
+ {n:'火龍果',           w:'DRAGON', cat:'果昔',        p:'HK$62', img:'dragon-kiss',              bg:'#F7CCE5', deep:'#5E0A3E', acc:'#C2187A', sp:['#ffffff','#C2187A','#F5B301','#A9C5A0'], d:'Mango, dragon fruit and strawberry with coconut water. Tropical and refreshing.'}
+];
+const $=id=>document.getElementById(id);
+const fs=document.querySelector('.fs'), stage=$('fsStage'), dots=$('fsDots');
+$('fsTotal').textContent=String(F.length).padStart(2,'0');
+dots.innerHTML=F.map((f,i)=>`<button class="dot${i?'':' on'}" type="button" aria-label="${f.n}" data-i="${i}"><img src="img/${f.img}-t.webp" alt=""></button>`).join('');
+F.forEach(f=>{const im=new Image();im.src='img/'+f.img+'.webp';});   // preload
+let cur=0, busy=false;
+const gsapOK=!!window.gsap, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mobW=matchMedia('(max-width:860px)');   // on phones the big name sits on the photo so it can be read
+
+function setText(f,i){
+  $('fsCat').textContent=f.cat; $('fsName').textContent=f.n; $('fsDesc').textContent=f.d; $('fsPrice').textContent=f.p;
+  const hi=$('imgA'); if(hi)hi.alt=f.n+' ';
+  $('fsWord').textContent=f.w; $('fsWord').style.setProperty('--len',f.w.length); $('fsNum').textContent=String(i+1).padStart(2,'0');
+  const nx=F[(i+1)%F.length]; $('nextImg').src='img/'+nx.img+'-t.webp'; $('nextName').textContent=nx.n.replace(/冰拿鐵$/,'');
+  fs.style.setProperty('--bg',f.bg); fs.style.setProperty('--deep',f.deep); fs.style.setProperty('--acc',f.acc);
+  [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+}
+function go(i,dir){
+  i=(i+F.length)%F.length; if(i===cur||busy)return;
+  const f=F[i]; dir=dir||(i>cur?1:-1);
+  if(!gsapOK||reduce){ $('imgA').src='img/'+f.img+'.webp'; setText(f,i); cur=i; return; }
+  busy=true;
+  const old=$('archA'), nu=old.cloneNode(true); nu.id='archA'; old.id=''; nu.querySelector('img').src='img/'+f.img+'.webp'; nu.querySelector('img').id='imgA'; old.querySelector('img').id='';
+  stage.appendChild(nu);
+  gsap.set(nu,{xPercent:dir*120,rotation:dir*12,scale:.85,opacity:0});
+  const tl=gsap.timeline({onComplete:()=>{old.remove();busy=false;}});
+  tl.to(old,{xPercent:-dir*120,rotation:-dir*12,scale:.85,opacity:0,duration:.8,ease:'power3.inOut'},0)
+    .to(nu,{xPercent:0,rotation:0,scale:1,opacity:1,duration:.9,ease:'back.out(1.3)'},.12)
+    .to(['#fsName','#fsDesc','#fsPrice','#fsCat'],{y:-18,opacity:0,duration:.3,stagger:.04,ease:'power2.in'},0)
+    .add(()=>setText(f,i),.32)
+    .fromTo(['#fsCat','#fsName','#fsDesc','#fsPrice'],{y:22,opacity:0},{y:0,opacity:1,duration:.55,stagger:.06,ease:'power3.out'},.36)
+    .fromTo('#fsWord',{xPercent:dir*12,opacity:0},{xPercent:0,opacity:mobW.matches?.16:.1,duration:.9,ease:'power3.out'},.2);
+  cur=i;
+}
+$('nextBtn').onclick=()=>{go(cur+1,1);pause();}; $('prevBtn').onclick=()=>{go(cur-1,-1);pause();}; $('fsNext').onclick=()=>{go(cur+1,1);pause();};
+dots.addEventListener('click',e=>{const b=e.target.closest('.dot');if(b){go(+b.dataset.i);pause();}});
+document.addEventListener('keydown',e=>{const r=fs.getBoundingClientRect();if(r.bottom<100||r.top>innerHeight-100)return;if(e.key==='ArrowRight'){go(cur+1,1);pause();}if(e.key==='ArrowLeft'){go(cur-1,-1);pause();}});
+let sx=null, sy=null;
+fs.addEventListener('pointerdown',e=>{if(e.target.closest('a,button'))return;sx=e.clientX;sy=e.clientY;});
+fs.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx, dy=e.clientY-sy;sx=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){go(cur+(dx<0?1:-1),dx<0?1:-1);pause();}});
+/* auto-play until the visitor takes over */
+let timer=null, resumeT=null;
+function play(){clearInterval(timer);timer=setInterval(()=>{if(!document.hidden)go(cur+1,1);},5200);}
+function pause(){clearInterval(timer);clearTimeout(resumeT);resumeT=setTimeout(play,14000);}
+if(!reduce)play();
+setText(F[0],0);
+if(gsapOK&&!reduce&&!document.hidden){   /* intro only when the tab is visible, so the page is never left blank */
+  gsap.from('#archA',{yPercent:20,scale:.8,opacity:0,duration:1.1,ease:'back.out(1.4)',delay:.15});
+  gsap.from(['.fs-text','.fs-side'],{y:30,opacity:0,duration:.8,stagger:.12,ease:'power3.out',delay:.3,clearProps:'opacity,transform'});
+  gsap.from('.dot',{y:24,scale:.6,duration:.5,stagger:.05,ease:'back.out(2)',delay:.6,clearProps:'transform'});
+}
+
+/* ---------- MENU ---------- */
+const M=window.KOVI_MENU||{cats:[],items:[]};
+const tabs=$('tabs'), grid=$('grid');
+let cardsIn=null;   // set by the scroll-animation block at the bottom
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+tabs.innerHTML=M.cats.filter(c=>M.items.some(it=>it.c===c)).map((c,i)=>`<button class="tab" type="button" aria-pressed="${i?'false':'true'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+function show(c){
+  const list=M.items.filter(it=>it.c===c);
+  grid.innerHTML=list.map(it=>`<article class="item" role="button" tabindex="0" data-n="${esc(it.n)}" aria-label="${esc(it.n)}, ${esc(it.p)}. Open details">${it.img?`<div class="pic"><img src="${it.img}" alt="" loading="lazy"></div>`:`<div class="pic logo"><img src="img/logo.jpg" alt="" loading="lazy"></div>`}<div><h3>${esc(it.n)}</h3>${it.d?`<p>${esc(it.d)}</p>`:''}<span class="pr">${esc(it.p)}${(it.sizes&&it.sizes.length)||(it.groups&&it.groups.length)?'<span class="more">+ 選項</span>':''}</span></div></article>`).join('');
+  if(cardsIn)cardsIn();
+  else if(gsapOK&&!reduce&&!document.hidden)gsap.from(grid.children,{y:20,opacity:0,duration:.45,stagger:.03,ease:'power3.out'});
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;tabs.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t===b?'true':'false'));show(b.dataset.c);});
+if(M.cats.length)show(tabs.querySelector('.tab').dataset.c);
+
+/* ---------- FOOD SWITCHER (her studio food photos, each with its own colour world) ---------- */
+const byName=Object.fromEntries(M.items.map(it=>[it.n,it]));
+const FD=[
+ ['義式肉腸可頌','MORTADELLA','#E4EBD5','#2F4A24','#6F8F4E',['#fff','#C9A46A','#6F8F4E','#E46B5D']],
+ ['鮭魚貝果','SALMON','#FCDCD2','#6E2A1A','#E0684A',['#fff','#F28C6B','#7A5B9A','#A9C5A0']],
+ ['培根蛋捲','BRUNCH','#F8E3B8','#6A3D0C','#D98B1E',['#fff','#F5B301','#C0392B','#8B5A2B']],
+ ['酪梨菲達吐司','AVO','#DFE9C6','#33461C','#6E9431',['#fff','#8DB86B','#3B2618','#F5E6A8']],
+ ['早餐捲餅（2個）','WRAP','#F3E7CB','#5A4214','#B98A2E',['#fff','#F5B301','#E46B5D','#8DB86B']],
+ ['松露青醬雞肉可頌','TRUFFLE','#E6EBD0','#3A4419','#7A8B2E',['#fff','#8DB86B','#C9A46A','#E46B5D']],
+ ['杏仁可頌','ALMOND','#F4E2C8','#6B4A22','#C08A4B',['#fff','#E7C9A0','#C08A4B','#F7F4EE']],
+ ['巧克力焦糖餅乾可頌','BISCOFF','#EED7C2','#4E2C17','#A2602F',['#fff','#A2602F','#3B2618','#E7C9A0']],
+ ['芒果椰子丹麥','MANGO','#FFE6B3','#6E4600','#EE9D17',['#fff','#F5B301','#F05A47','#F7F4EE']]
+].map(([n,w,bg,deep,acc,sp])=>{const it=byName[n];return it&&it.img?{it,w,bg,deep,acc,sp}:null;}).filter(Boolean);
+const fd=document.getElementById('food'), fdStage=$('fdStage'), fdDots=$('fdDots');
+let fcur=0, fbusy=false;
+$('fdTotal').textContent=String(FD.length).padStart(2,'0');
+fdDots.innerHTML=FD.map((f,i)=>`<button class="dot${i?'':' on'}" type="button" aria-label="${esc(f.it.n)}" data-i="${i}"><img src="${f.it.img}" alt=""></button>`).join('');
+FD.forEach(f=>{const im=new Image();im.src=f.it.img.replace('-t.webp','.webp');});
+const nice=n=>n.replace(' (2 pieces)',' (2)').replace('Danish - ','Danish: ');
+function fdText(f,i){
+  $('fdCat').textContent=f.it.c==='餐點'?'櫃台現做':'新鮮烘焙'; $('fdName').textContent=nice(f.it.n); $('fdDesc').textContent=f.it.d||''; $('fdPrice').textContent=f.it.p;
+  const fi=[...fdStage.querySelectorAll('.arch img')].pop(); if(fi)fi.alt=f.it.n;
+  $('fdWord').textContent=f.w; $('fdWord').style.setProperty('--len',f.w.length); $('fdNum').textContent=String(i+1).padStart(2,'0');
+  fd.style.setProperty('--fbg',f.bg); fd.style.setProperty('--fdeep',f.deep); fd.style.setProperty('--facc',f.acc);
+  [...fdDots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+}
+function fdGo(i,dir){
+  i=(i+FD.length)%FD.length; if(i===fcur||fbusy)return;
+  const f=FD[i]; dir=dir||(i>fcur?1:-1);
+  const old=[...fdStage.querySelectorAll('.arch')].pop();
+  if(!gsapOK||reduce||document.hidden){ old.querySelector('img').src=f.it.img.replace('-t.webp','.webp'); fdText(f,i); fcur=i; return; }
+  fbusy=true;
+  const nu=old.cloneNode(true); nu.querySelector('img').src=f.it.img.replace('-t.webp','.webp'); fdStage.appendChild(nu);
+  gsap.set(nu,{xPercent:dir*110,rotation:dir*10,scale:.85,opacity:0});
+  gsap.timeline({onComplete:()=>{old.remove();fbusy=false;}})
+    .to(old,{xPercent:-dir*110,rotation:-dir*10,scale:.85,opacity:0,duration:.75,ease:'power3.inOut'},0)
+    .to(nu,{xPercent:0,rotation:0,scale:1,opacity:1,duration:.85,ease:'back.out(1.3)'},.1)
+    .to(['#fdName','#fdDesc','#fdPrice','#fdCat'],{y:-16,opacity:0,duration:.28,stagger:.04,ease:'power2.in'},0)
+    .add(()=>fdText(f,i),.3)
+    .fromTo(['#fdCat','#fdName','#fdDesc','#fdPrice'],{y:20,opacity:0},{y:0,opacity:1,duration:.5,stagger:.06,ease:'power3.out'},.34)
+    .fromTo('#fdWord',{xPercent:dir*10,opacity:0},{xPercent:0,opacity:mobW.matches?.16:.09,duration:.9,ease:'power3.out'},.2);
+  fcur=i;
+}
+let ftimer=null, fresume=null;
+const fdPlay=()=>{clearInterval(ftimer);ftimer=setInterval(()=>{const r=fd.getBoundingClientRect();if(!document.hidden&&r.top<innerHeight&&r.bottom>0)fdGo(fcur+1,1);},4800);};
+const fdPause=()=>{clearInterval(ftimer);clearTimeout(fresume);fresume=setTimeout(fdPlay,14000);};
+$('fdNextBtn').onclick=()=>{fdGo(fcur+1,1);fdPause();}; $('fdPrev').onclick=()=>{fdGo(fcur-1,-1);fdPause();};
+fdDots.addEventListener('click',e=>{const b=e.target.closest('.dot');if(b){fdGo(+b.dataset.i);fdPause();}});
+let fsx=null, fsy=null;
+fd.addEventListener('pointerdown',e=>{if(e.target.closest('a,button'))return;fsx=e.clientX;fsy=e.clientY;});
+fd.addEventListener('pointerup',e=>{if(fsx===null)return;const dx=e.clientX-fsx,dy=e.clientY-fsy;fsx=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){fdGo(fcur+(dx<0?1:-1),dx<0?1:-1);fdPause();}});
+if(FD.length){fdText(FD[0],0); if(!reduce)fdPlay();}
+const strip=document.createElement('div');   /* the old drag strip was replaced by the switcher */
+
+/* ---------- PRODUCT POP-UP: sizes, add-ons, quantity, live total ---------- */
+const pm=$('pm'), money=v=>'HK$'+Math.round(v*5);
+const single=g=>g.max===1||/milk|hot|warm|temperature|size|cold foam series|flavour|bread|choose/i.test(g.n);
+let pmItem=null, pmSize=null, pmSel={}, pmQty=1, lastFocus=null;
+function pmTotal(){
+  if(!pmItem)return;
+  let base=pmSize?pmSize.p:(pmItem.base!=null?pmItem.base:parseFloat(String(pmItem.p).replace(/[^0-9.]/g,''))||0);
+  let add=0; Object.values(pmSel).forEach(set=>set.forEach(c=>add+=c.p||0));
+  $('pmTotal').textContent=money((base+add)*pmQty);
+}
+function openItem(name){
+  const it=byName[name]; if(!it)return;
+  pmItem=it; pmSize=it.sizes&&it.sizes.length?it.sizes[0]:null; pmSel={}; pmQty=1; lastFocus=document.activeElement;
+  $('pmCat').textContent=it.c; $('pmName').textContent=it.n; $('pmPrice').textContent=it.p; $('pmDesc').textContent=it.full||it.d||'';
+  $('pmPic').innerHTML=it.img?`<img src="${it.img.replace('-t.webp','.webp')}" alt="${esc(it.n)}${it.ai?' (illustrative photo)':''}">${it.ai?'<span class="ai-tag">Illustrative photo</span>':''}`:`<div class="ph"><img src="img/logo.jpg" alt=""><div><b>${esc(it.n)}</b><br><small>好喝的一杯，好心情的一天。</small></div></div>`;
+  let h='';
+  if(it.sizes&&it.sizes.length){
+    h+=`<div class="pm-group" data-g="size"><div class="pm-gh"><b>Size</b><span>Choose 1</span></div><div class="chips">`+
+       it.sizes.map((s,k)=>`<button class="chip" type="button" data-size="${k}" aria-pressed="${k?'false':'true'}">${esc(s.n)} <small>${money(s.p)}</small></button>`).join('')+`</div></div>`;
+  }
+  (it.groups||[]).forEach((g,gi)=>{
+    const one=single(g), req=g.min>0;
+    const rule=one?'選1項':(g.max>1?`Choose up to ${g.max}`:'可複選');
+    h+=`<div class="pm-group" data-g="${gi}"><div class="pm-gh"><b>${esc(g.n)}</b><span class="${req?'req':''}">${req?'必選・':''}${rule}</span></div><div class="chips">`+
+       g.ch.map((c,ci)=>`<button class="chip" type="button" data-gi="${gi}" data-ci="${ci}" aria-pressed="false">${esc(c.n)}${c.p?` <small>+${money(c.p)}</small>`:''}</button>`).join('')+`</div></div>`;
+  });
+  $('pmOpts').innerHTML=h;
+  $('qNum').textContent='1';
+  $('pmOrder').href=it.link||ORDER_URL;
+  pmTotal();
+  pm.hidden=false; document.body.classList.add('lock');
+  if(gsapOK&&!reduce&&!document.hidden){
+    const mob=matchMedia('(max-width:760px)').matches;
+    gsap.fromTo('.pm-back',{opacity:0},{opacity:1,duration:.3});
+    gsap.fromTo('.pm-box',mob?{yPercent:100}:{y:40,scale:.96,opacity:0},mob?{yPercent:0,duration:.5,ease:'power3.out'}:{y:0,scale:1,opacity:1,duration:.45,ease:'back.out(1.4)'});
+  }
+  pm.querySelector('.pm-x').focus();
+}
+function closeItem(){ if(pm.hidden)return; pm.hidden=true; document.body.classList.remove('lock'); if(lastFocus&&lastFocus.focus)lastFocus.focus(); }
+pm.addEventListener('click',e=>{
+  if(e.target.closest('[data-close]')){closeItem();return;}
+  const ch=e.target.closest('.chip'); if(!ch)return;
+  if(ch.dataset.size!=null){ pmSize=pmItem.sizes[+ch.dataset.size]; ch.parentElement.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b===ch?'true':'false')); pmTotal(); return; }
+  const gi=+ch.dataset.gi, ci=+ch.dataset.ci, g=pmItem.groups[gi], c=g.ch[ci];
+  const set=pmSel[gi]||(pmSel[gi]=[]); const on=ch.getAttribute('aria-pressed')==='true';
+  if(single(g)){ set.length=0; ch.parentElement.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed','false')); if(!on){set.push(c);ch.setAttribute('aria-pressed','true');} }
+  else if(on){ set.splice(set.indexOf(c),1); ch.setAttribute('aria-pressed','false'); }
+  else { if(g.max>1&&set.length>=g.max)return; set.push(c); ch.setAttribute('aria-pressed','true'); }
+  pmTotal();
+});
+$('qMinus').onclick=()=>{pmQty=Math.max(1,pmQty-1);$('qNum').textContent=pmQty;pmTotal();};
+$('qPlus').onclick=()=>{pmQty=Math.min(20,pmQty+1);$('qNum').textContent=pmQty;pmTotal();};
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')closeItem();
+  if(e.key==='Tab'&&!pm.hidden){   /* keep keyboard focus inside the open pop-up */
+    const f=[...pm.querySelectorAll('button,a[href],[tabindex="0"]')].filter(x=>x.offsetParent!==null);
+    if(!f.length)return; const a=f[0], z=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
+    else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}
+  }
+});
+const opener=e=>{const el=e.target.closest('[data-n]');if(!el)return;if(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' ')return;if(e.type==='keydown')e.preventDefault();if(e.type==='click'&&el.closest('.strip')&&strip.dataset.dragged==='1')return;openItem(el.dataset.n);};
+grid.addEventListener('click',opener); grid.addEventListener('keydown',opener);
+$('fdOrder').addEventListener('click',()=>{if(FD[fcur])openItem(FD[fcur].it.n);});
+fdStage.addEventListener('click',()=>{if(FD[fcur])openItem(FD[fcur].it.n);});
+/* hero "點這杯" opens the same pop-up for the drink on screen */
+$('orderHero').addEventListener('click',e=>{const it=byName[F[cur].n]; if(it){e.preventDefault();openItem(it.n);}});
+
+/* ---------- HOURS ---------- */
+const H=window.KOVI_HOURS||{}, days=[['MON','星期一'],['TUE','星期二'],['WED','星期三'],['THU','星期四'],['FRI','星期五'],['SAT','星期六'],['SUN','星期日']];
+const t12=s=>{const h=+s.slice(0,2),m=s.slice(3,5);return `${(h+11)%12+1}${m!=='00'?':'+m:''} ${h<12?'am':'pm'}`;};
+const today=['SUN','MON','TUE','WED','THU','FRI','SAT'][new Date().getDay()];
+$('hours').innerHTML=days.map(([k,name])=>{const r=(H[k]||[])[0];return `<tr class="${k===today?'today':''}"><td>${name}</td><td>${r?t12(r.open)+' – '+t12(r.close):'公休'}</td></tr>`;}).join('');
+
+/* ---------- small scroll effects ---------- */
+const nav=$('nav'), sticky=document.querySelector('.sticky'); const onS=()=>{nav.classList.toggle('solid',scrollY>innerHeight*.6);sticky.classList.toggle('show',scrollY>innerHeight*.75);}; addEventListener('scroll',onS,{passive:true}); onS();
+/* ---------- big names: behind the photo on desktop, on top of the photo on phones ---------- */
+function placeWords(){
+  const w=$('fsWord'), fw=$('fdWord');
+  if(mobW.matches){ if(w.parentNode!==stage)stage.appendChild(w); if(fw.parentNode!==fdStage)fdStage.appendChild(fw); }
+  else { if(w.parentNode!==fs)fs.insertBefore(w,fs.firstChild); if(fw.parentNode!==fd)fd.insertBefore(fw,fd.firstChild); }
+  if(gsapOK)gsap.set([w,fw],{clearProps:'opacity'});
+}
+placeWords(); mobW.addEventListener?mobW.addEventListener('change',placeWords):mobW.addListener(placeWords);
+
+/* ---------- scroll animations: they play as you scroll down and rewind as you scroll back up ---------- */
+const ST=window.ScrollTrigger;
+if(gsapOK&&ST&&!reduce){
+  gsap.registerPlugin(ST);
+  ST.config({ignoreMobileResize:true});   // phone address bar showing/hiding must not make animations jump
+  const sc=(trigger,start,end,s)=>({trigger,start,end,scrub:s||.9});
+  /* page progress bar */
+  gsap.fromTo('#sprog',{scaleX:0},{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+  /* hero: the drink sinks back and the text lifts away as you leave */
+  gsap.timeline({scrollTrigger:{...sc('.fs','top top','bottom top',.6),invalidateOnRefresh:true}})
+    .fromTo('.fs-stage',{yPercent:0,scale:1,rotation:0},{yPercent:22,scale:.78,rotation:-8,ease:'none'},0)
+    .fromTo('.fs-grid',{y:0,opacity:1},{y:-70,opacity:.15,ease:'none'},0)
+    .fromTo('#fsWord',{y:0},{y:()=>mobW.matches?-24:-160,ease:'none'},0)
+    .fromTo('#fsDots',{y:0,opacity:1},{y:40,opacity:0,ease:'none'},0);
+  /* marquee tilts with the scroll */
+  const tilt=mobW.matches?1.5:2.5;
+  gsap.fromTo('.marquee',{rotation:-tilt,scale:1.06},{rotation:tilt,scale:1.06,ease:'none',scrollTrigger:sc('.marquee','top bottom','bottom top',.4)});
+  /* section headings rise in */
+  gsap.utils.toArray('.sec-head').forEach(h=>gsap.fromTo(h.children,{y:70,opacity:0},{y:0,opacity:1,stagger:.2,ease:'power2.out',scrollTrigger:sc(h,'top 92%','top 58%')}));
+  gsap.fromTo('#tabs .tab',{y:30,opacity:0},{y:0,opacity:1,stagger:.08,ease:'power2.out',scrollTrigger:sc('#tabs','top 95%','top 72%')});
+  /* menu cards: each card is tied to the scroll, so going back up rewinds it exactly */
+  let cardTw=[];
+  cardsIn=()=>{
+    cardTw.forEach(t=>{t.scrollTrigger&&t.scrollTrigger.kill();t.kill();});
+    cardTw=[...grid.children].map((c,k)=>gsap.fromTo(c,{y:60,opacity:0,scale:.94},{y:0,opacity:1,scale:1,ease:'power2.out',
+      scrollTrigger:{trigger:c,start:'top 100%',end:'top 78%',scrub:.8}}));
+    ST.refresh();
+  };
+  cardsIn();
+  /* food: the plate floats against the scroll, big word drifts */
+  gsap.fromTo('.fd-stage',{y:90,rotation:7},{y:-70,rotation:-5,ease:'none',scrollTrigger:sc('.fd','top bottom','bottom top')});
+  gsap.fromTo('#fdWord',{y:()=>mobW.matches?20:140},{y:()=>mobW.matches?-20:-140,ease:'none',immediateRender:true,scrollTrigger:{...sc('.fd','top bottom','bottom top'),invalidateOnRefresh:true}});
+  gsap.fromTo('.fd-text',{x:70,opacity:0},{x:0,opacity:1,ease:'power2.out',scrollTrigger:sc('.fd-grid','top 88%','top 45%')});
+  /* story: the coral panel opens up, facts slide in one by one */
+  if(!mobW.matches)gsap.fromTo('.story',{clipPath:'inset(7% 5% round 48px)'},{clipPath:'inset(0% 0% round 0px)',ease:'none',scrollTrigger:sc('.story','top bottom','top 25%')});   // heavy repaint, desktop only
+  gsap.fromTo('.story-grid > div:first-child > *',{y:60,opacity:0},{y:0,opacity:1,stagger:.15,ease:'power2.out',scrollTrigger:sc('.story','top 80%','top 25%')});
+  gsap.fromTo('.fact',{x:90,opacity:0},{x:0,opacity:1,stagger:.25,ease:'power2.out',scrollTrigger:sc('.facts','top 88%','bottom 75%')});
+  /* visit */
+  gsap.fromTo('.visit-grid > div',{y:70,opacity:0},{y:0,opacity:1,stagger:.2,ease:'power2.out',scrollTrigger:sc('.visit-grid','top 92%','top 55%')});
+  addEventListener('load',()=>ST.refresh());
+}
+})();
+</script>
+</body>
+</html>

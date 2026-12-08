@@ -117,6 +117,68 @@ AU2 = [
 ]
 LEADS += AU2
 
+import colorsys as _cs
+def Z(ig,name,short,main,kind,city,tagline,hk=False):
+    r,g,b=[int(main[i:i+2],16)/255 for i in (1,3,5)];h,l,sat=_cs.rgb_to_hls(r,g,b)
+    f=lambda t:'#%02X%02X%02X'%tuple(int(x*255) for x in t)
+    theme=(main,f(_cs.hls_to_rgb(h,max(l*.7,.08),sat)),f(_cs.hls_to_rgb(h,.93,min(sat,.5))))
+    slug=ig.strip('._').replace('_','-').replace('.','-').replace('--','-').replace('--','-')
+    return dict(slug=slug,name=name,short=short,ig=ig,initials="",color=main,logo="logo-%s.jpg"%ig,theme=theme,kind=kind,city=city,area=city,tagline=tagline,hours=None,zh=True,hk=hk)
+B="#3A2A1E"
+ZH = [
+ Z("southcity_coffee","城南咖啡","城南",B,"精品手沖咖啡","台北","台北精品手沖咖啡，用一杯好咖啡陪你過日常。"),
+ Z("common_tearoom","COMMON Tea Room","COMMON","#AA552C","現代台灣茶室","台中","台中的現代台灣茶室。"),
+ Z("senbarmori","森．Bar Mori","森","#263C18","咖啡廳・酒吧","林口","白天咖啡，晚上微醺。寵物友善。"),
+ Z("after_sunset_64","日落之後","日落之後","#D07039","咖啡廳","台灣","日落之後，來一杯溫暖的咖啡。"),
+ Z("middlerestro","禾間糧倉","禾間","#E0603F","早午餐・義大利麵","台中","台中西區的早午餐與義大利麵。"),
+ Z("saludcoffee2025","SALUD COFFEE","SALUD","#01567B","自家烘焙咖啡","台灣","用一杯咖啡，為今天乾杯。"),
+ Z("muisland_cafe","沐嶼咖啡","沐嶼","#062947","咖啡廳","新竹","嚴選小農，在地生產、在地烘焙。"),
+ Z("xiang.dau_cafe","向島咖啡","向島","#E06A8A","自烘咖啡店","鶯歌","一杯咖啡與一段島嶼時光。"),
+ Z("mirror___room","Mirror Room","MIRROR","#1F3A57","咖啡・早午餐","台中","Coffee、Brunch、Boozy，每天都在。"),
+ Z("alldaycoffeehk","ALLDAY coffee","ALLDAY","#222222","冷萃咖啡","香港・黃竹坑","黃竹坑的精製冷萃咖啡。",True),
+ Z("forestcafe2026","Forest Cafe","FOREST","#2F4A2A","咖啡店","香港・荃灣","荃灣沙咀道的森林系咖啡店。",True),
+ Z("libertycoffeewine","LIBERTY Coffee Wine","LIBERTY","#C46A7A","咖啡・葡萄酒","香港・佐敦","白天咖啡，晚上葡萄酒。",True),
+ Z("aprilcoffeelab","APRIL COFFEE LAB","APRIL","#804034","咖啡店","香港","自2021年開始用心沖煮。",True),
+ Z("fonji.bakery","fonji bakery","fonji","#8B8471","生日蛋糕","香港","手工鮮忌廉與牛油忌廉生日蛋糕。",True),
+ Z("fanscafekh","FANs CAFÉ","FANs",B,"咖啡・禮盒","高雄・楠梓","高雄楠梓的咖啡與甜點禮盒。"),
+ Z("94iscafe_","I's cafe","I's","#2E4A7A","童話咖啡廳","台灣","走進童話世界的咖啡廳。"),
+ Z("kigetsu_kohi","曦玥珈琲","曦玥","#2E7FB0","咖啡・銅鑼燒","台灣","咖啡與銅鑼燒專賣。"),
+ Z("gobble_black","GOBBLE BLACK 嘎啵咖啡","GOBBLE","#222222","咖啡・甜點","台灣","嘎啵咖啡，咖啡與甜點。"),
+ Z("sevenone_takao","柒壹喫堂","柒壹","#644A3A","早午餐・咖啡","高雄・鹽埕","白天早午餐，晚上咖啡店。"),
+ Z("baki_dessert","Baki玐崎","Baki",B,"飯後甜點","台灣","人家說的飯後甜點。"),
+ Z("_coffee_up","COFFEE UP 瑞秋咖啡","COFFEE UP",B,"澳式咖啡","台灣","澳式咖啡、甜點與植物奶。"),
+ Z("cafe.lume_hexi","煦咖啡 LUME Café","LUME","#6A665D","早午餐・精品咖啡","台灣","早午餐、精品咖啡與進口家具。"),
+ Z("delightxcoffee","De.Light x Coffee","DE.LIGHT","#555555","咖啡・家居美學","台灣","義式、手沖咖啡與家居好物。"),
+ Z("petrichorcafe.hsinchu","Petrichor 語續咖啡","Petrichor","#2C4B2C","咖啡廳","新竹","新竹的語續咖啡，雨後的溫柔味道。"),
+ Z("cafeleverie","Café Léverie 李想","Léverie",B,"咖啡廳","新竹・湖口","湖口的溫柔咖啡廳。"),
+ Z("23coffeeroastersdongda","23 Coffee Roasters Lab","23","#B5882F","咖啡烘焙","台灣","自家烘焙咖啡與植栽。"),
+ Z("wooli_cafe","WOOLI CAFE","WOOLI","#4C463B","咖啡廳","台灣","WOOLI是韓文「我們」，用一杯咖啡傳遞快樂。"),
+ Z("vibelab_cafe","VIBE LAB","VIBE LAB","#222222","咖啡・DJ","台灣","咖啡、音樂與DJ活動。"),
+ Z("sproutcafedesserts","最初 Sprout","最初",B,"咖啡・甜點","台灣","平日不限時的咖啡甜點店。"),
+ Z("lookcafe98","鹿可咖啡","鹿可",B,"咖啡店","新竹","單品手沖、義式咖啡與自製甜點。"),
+ Z("sheepy_cafe","sheepy cafe 羊毛果実","sheepy","#8A6A55","咖啡・甜點","台灣","軟綿綿的咖啡與甜點。"),
+ Z("cafemoodmood","有沐咖啡","有沐",B,"早午餐・咖啡","台灣","早午餐、義大利麵、咖啡與甜點。"),
+ Z("avogrove_cafe","酪林咖啡","酪林","#E0603F","早午餐・寵物友善","桃園・中壢","咖啡、早午餐、甜點，寵物友善。"),
+ Z("sun.in.autumn_","秋旭","秋旭","#E2874C","咖啡廳","台灣","秋水明落日，旭日又東昇。"),
+ Z("miesbrunch","小咩手作輕食廚房","小咩",B,"手作輕食","台灣","手作輕食與早午餐。"),
+ Z("chen_juo0909","宸酌咖啡","宸酌","#1B2719","咖啡","台灣","用心沖煮的每一杯咖啡。"),
+ Z("cuppacuppa_cafe","CuppaCuppa","CUPPA","#222222","咖啡站","台北","台北的咖啡站。"),
+ Z("sanshistudio_","SANSHI CAFE 參拾咖啡","SANSHI",B,"咖啡・咖椰吐司","台灣","冷奶油咖椰吐司與咖啡。"),
+ Z("imnr.comastand","imnr coffee matcha stand","imnr","#65331A","咖啡・抹茶","台灣","不急，慢慢來。"),
+ Z("pinthesavor.tw","品 PIN THÉ SAVOR","品","#7D8A2A","台灣磨茶","台北・大稻埕","用新的方式認識台灣茶。"),
+ Z("hioh_cafe","歇歇 hioh","hioh","#222222","咖啡・甜點","台灣","咖啡與甜點，歇歇的小場所。"),
+ Z("coffeespace_tw","Coffee Space","Coffee Space",B,"咖啡店","台灣","Coffee Space是根本，Coftail是延伸。"),
+ Z("cafeperse","珀舍 Perse","珀舍","#C8463C","巴斯克蛋糕","桃園・中壢","巴斯克蛋糕專門，全台宅配。"),
+ Z("iamsunisland","光嶼 Sun Island","光嶼",B,"咖啡・甜點","桃園・楊梅","光嶼咖啡，咖啡與甜點。"),
+ Z("hoyucafe","禾與 HOYU CAFÉ","禾與","#6E7D5E","咖啡廳","桃園","禾與，和你共享日常。即將開幕。"),
+ Z("song_song1023","松松咖啡","松松","#6F9A7F","深夜咖啡","桃園","平日不限時，週五六營業到凌晨。"),
+ Z("aug.coffee_","Aug. Coffee 捌月珈琲","AUG","#AF8E5C","咖啡店","桃園","捌月珈琲，用心的每一杯。"),
+ Z("linckgelato","LINCK Gelato","LINCK","#1E1E1E","義式冰淇淋","桃園","天然、綿密的義式冰淇淋。"),
+ Z("tsimtsiok","斟酌咖啡","斟酌","#555555","咖啡店","台南","以用心製作的咖啡，與每一位客人誠心相待。"),
+ Z("77.coffee_","77. Coffee","77","#B9917A","咖啡廳","台南","台南的小咖啡廳。"),
+]
+LEADS += ZH
+
 HERO_CSS = """
 /* preview hero */
 .hero0{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--brandc) 35%,transparent),transparent 55%),var(--cream);padding:120px 0 70px;overflow:hidden}
@@ -196,17 +258,17 @@ def build(l):
   <div class="big" aria-hidden="true">{l['short']}</div>
   <div class="wrap">
     <div>
-      <span class="pv-note">{('@'+l['ig']+'様への無料ウェブサイトプレビュー') if l.get('jp') else ('Free website preview for @'+l['ig'])}</span>
+      <span class="pv-note">{('@'+l['ig']+'様への無料ウェブサイトプレビュー') if l.get('jp') else (('為 @'+l['ig']+' 製作的免費網站預覽') if l.get('zh') else ('Free website preview for @'+l['ig']))}</span>
       <span class="eyebrow" style="display:block;margin-top:18px">{l['kind']} · {l['city']}</span>
       <h1>{l['name'].replace(' ', ' <em>', 1) + '</em>' if ' ' in l['name'] else '<em>' + l['name'] + '</em>'}</h1>
       <p class="lead0">{l['tagline']}</p>
-      <div class="ctas0"><a class="btn btn-red" href="#menu">{'メニューを見る' if l.get('jp') else 'See the menu'}</a><a class="btn btn-line" href="#visit">{'アクセス' if l.get('jp') else 'Visit us'}</a></div>
-      <div class="meta0"><div><b>@{l['ig']}</b>{'Instagram' if l.get('jp') else 'on Instagram'}</div><div><b>{l['city'].split(',')[0]}</b>{'日本' if l.get('jp') else (l['area'].split(',')[-1].strip() if ',' in l['area'] else l['area'].split()[-1])}</div></div>
+      <div class="ctas0"><a class="btn btn-red" href="#menu">{'メニューを見る' if l.get('jp') else ('查看菜單' if l.get('zh') else 'See the menu')}</a><a class="btn btn-line" href="#visit">{'アクセス' if l.get('jp') else ('交通資訊' if l.get('zh') else 'Visit us')}</a></div>
+      <div class="meta0"><div><b>@{l['ig']}</b>{'Instagram' if (l.get('jp') or l.get('zh')) else 'on Instagram'}</div><div><b>{l['city'].split(',')[0].split('・')[-1]}</b>{'日本' if l.get('jp') else ('香港' if l.get('hk') else '台灣') if l.get('zh') else (l['area'].split(',')[-1].strip() if ',' in l['area'] else l['area'].split()[-1])}</div></div>
     </div>
     <div class="badge0"><img src="img/logo.jpg" alt="{l['name']} logo"></div>
   </div>
 </section>
-{('<div class="pvbox"><div><b>👋 This is a free preview made for @'+l['ig']+'.</b> The drinks, food, photos and prices below are only examples. Your real website will show <b>your own drinks, menu, photos and colours</b> — exactly as you choose. No cost, no obligation.</div></div>') if l.get('au2') else ''}
+{('<div class="pvbox"><div><b>👋 This is a free preview made for @'+l['ig']+'.</b> The drinks, food, photos and prices below are only examples. Your real website will show <b>your own drinks, menu, photos and colours</b> — exactly as you choose. No cost, no obligation.</div></div>') if l.get('au2') else ('<div class="pvbox"><div><b>👋 這是為 @'+l['ig']+' 免費製作的網站預覽。</b>下方的飲品、餐點、照片和價格都只是範例。正式網站會使用<b>您自己的飲品、菜單、照片和顏色</b>，完全依照您的喜好。免費，沒有任何義務。</div></div>' if l.get('zh') else '')}
 
 """
             s = s.replace("<!-- FLAVOUR SWITCHER -->", hero + "<!-- FLAVOUR SWITCHER -->", 1)
@@ -221,14 +283,21 @@ def build(l):
         m = m.replace("A$", "$")
         ip = dst / "index.html"; t = ip.read_text(encoding="utf-8").replace("A$", "$").replace("Prices in AUD", "Prices in USD").replace("(AUD)", "(USD)")
         ip.write_text(t, encoding="utf-8")
-    if l.get("jp"):
+    if l.get("jp") or l.get("zh"):
         import re
-        yen=lambda mo: "¥{:,}".format(int(round(float(mo.group(1))*100,-1)))
+        if l.get("zh"):
+            import zh_text as ja_text
+            sym,cur,fac,lang = ("HK$","HKD",5,"zh-HK") if l.get("hk") else ("NT$","TWD",20,"zh-TW")
+            yen=lambda mo: sym+str(int(round(float(mo.group(1))*fac)))
+        else:
+            import ja_text
+            sym,cur,lang=None,"JPY","ja"
+            yen=lambda mo: "¥{:,}".format(int(round(float(mo.group(1))*100,-1)))
         m = re.sub(r"A\$(\d+(?:\.\d+)?)", yen, m)
         ip = dst / "index.html"; t = ip.read_text(encoding="utf-8")
-        t = t.replace("money=v=>'A$'+(Math.round(v*100)/100).toFixed(2)", "money=v=>'¥'+(Math.round(v*10)*10).toLocaleString()")
-        t = re.sub(r"A\$(\d+(?:\.\d+)?)", yen, t).replace("(AUD)", "(JPY, sample)").replace("Prices in AUD", "Prices in JPY (sample)").replace('<html lang="en">','<html lang="ja">')
-        import ja_text
+        if sym: t = t.replace("money=v=>'A$'+(Math.round(v*100)/100).toFixed(2)", "money=v=>'%s'+Math.round(v*%d)" % (sym, fac))
+        else: t = t.replace("money=v=>'A$'+(Math.round(v*100)/100).toFixed(2)", "money=v=>'¥'+(Math.round(v*10)*10).toLocaleString()")
+        t = re.sub(r"A\$(\d+(?:\.\d+)?)", yen, t).replace("(AUD)", "(%s, sample)" % cur).replace("Prices in AUD", "Prices in %s (sample)" % cur).replace('<html lang="en">','<html lang="%s">' % lang)
         t = re.sub(r"Specialty coffee, matcha and our signature cold foam, served with a smile in [^<]*", ja_text.DESC_STORY, t)
         for a, b in ja_text.PAGE:
             t = t.replace(a, b)
@@ -245,4 +314,5 @@ def build(l):
 import os
 for lead in LEADS:
     if os.environ.get('ONLY')=='au2' and not lead.get('au2'): continue
+    if os.environ.get('ONLY')=='zh' and not lead.get('zh'): continue
     build(lead)
