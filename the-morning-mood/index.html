@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Morning Mood · Coffee in Granada Hills, CA</title>
+<meta name="description" content="The Morning Mood – your new favorite coffee spot in Granada Hills. Choose your mood: lattes, matcha, refreshers, pastries and mousse. 17808 Chatsworth St. Open 7AM–4PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--brown:#4a2c1d;--deep:#2e1a10;--cream:#efd6b8;--sand:#f7e9d7;--milk:#fffaf3;--matcha:#8aa05a;--berry:#c9566b;--sun:#e9a23b;--ink:#3a2418}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,.serif{font-family:"Abril Fatface",Georgia,serif;font-weight:400;letter-spacing:.3px}
+
+/* preview ribbon */
+.pv{background:var(--deep);color:var(--cream);font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.3px}
+.pv b{color:#fff}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(247,233,215,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(74,44,29,.12)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nlogo{display:flex;align-items:center;gap:10px}
+.nlogo svg{width:46px;height:46px}
+.nlogo span{font-weight:800;font-size:15px;line-height:1.05;color:var(--brown)}
+.nlogo span b{display:block;font-size:20px;font-weight:900;letter-spacing:.5px}
+.links{display:flex;gap:28px;font-weight:600;font-size:14px}
+.links a{position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--brown);transition:width .25s}
+.links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--brown);color:var(--milk);font-weight:700;font-size:14px;padding:13px 24px;border-radius:999px;transition:transform .2s,background .2s;border:2px solid var(--brown)}
+.btn:hover{transform:translateY(-2px);background:var(--deep)}
+.btn.ghost{background:transparent;color:var(--brown)}
+.btn.ghost:hover{background:var(--brown);color:var(--milk)}
+@media(max-width:820px){.links{display:none}}
+
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--brown);background:var(--cream);padding:8px 16px;border-radius:999px}
+.hero h1{font-size:clamp(46px,6.4vw,84px);line-height:1.02;color:var(--deep);margin:22px 0 18px}
+.hero h1 em{font-style:normal;color:var(--sun);position:relative}
+.hero p.lead{font-size:18px;max-width:500px;color:#5d4030}
+.hero .cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.facts{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.facts div{font-size:13px;color:#6d5040}
+.facts b{display:block;font-size:17px;color:var(--deep)}
+.stage{position:relative;height:520px}
+.sunburst{position:absolute;inset:40px 30px auto auto;width:430px;height:430px;border-radius:50%;background:radial-gradient(circle,#f3c88a 0,#efd6b8 60%,transparent 61%)}
+.rays{position:absolute;top:0;right:150px;width:120px}
+.cup{position:absolute;filter:drop-shadow(0 26px 30px rgba(46,26,16,.28));transition:transform .4s}
+.cup:hover{transform:translateY(-10px) rotate(-2deg)}
+.c1{width:210px;right:210px;top:120px;animation:float 6s ease-in-out infinite}
+.c2{width:190px;right:40px;top:160px;animation:float 6s ease-in-out -2s infinite}
+.c3{width:150px;right:330px;top:300px;animation:float 6s ease-in-out -4s infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.stage{height:420px;max-width:520px;margin:0 auto;width:100%}.sunburst{width:340px;height:340px;right:40px}.c1{right:180px;width:180px}.c2{right:20px;width:160px}.c3{right:300px;width:120px;top:260px}}
+@media(max-width:520px){.stage{height:340px}.c1{right:120px;width:140px;top:80px}.c2{right:0;width:130px;top:110px}.c3{right:220px;width:100px;top:200px}.sunburst{width:260px;height:260px;right:10px}.rays{right:90px}}
+
+/* marquee */
+.marq{background:var(--brown);color:var(--cream);overflow:hidden;white-space:nowrap;padding:16px 0;font-family:"Abril Fatface",serif;font-size:26px}
+.marq div{display:inline-block;animation:mq 30s linear infinite}
+.marq span{margin:0 26px}
+.marq i{font-style:normal;color:var(--sun)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* mood picker */
+section{padding:96px 0}
+.sh{text-align:center;max-width:640px;margin:0 auto 46px}
+.sh .kicker{margin-bottom:16px}
+.sh h2{font-size:clamp(36px,4.6vw,56px);color:var(--deep);line-height:1.08}
+.sh p{margin-top:12px;color:#6d5040}
+.moods{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+.moods button{font:600 14px Montserrat;border:2px solid var(--brown);background:transparent;color:var(--brown);padding:10px 18px;border-radius:999px;cursor:pointer;transition:.2s}
+.moods button.on,.moods button:hover{background:var(--brown);color:var(--milk)}
+.pick{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center;background:var(--milk);border-radius:32px;padding:40px;max-width:860px;margin:0 auto;box-shadow:0 20px 50px rgba(74,44,29,.10)}
+.pick svg{width:100%;max-width:220px;margin:0 auto;display:block}
+.pick .tag{font-weight:800;letter-spacing:2px;font-size:13px;color:var(--sun);text-transform:uppercase}
+.pick h3{font-family:"Abril Fatface",serif;font-weight:400;font-size:42px;color:var(--deep);line-height:1.1;margin:6px 0}
+.pick .feel{font-style:italic;font-weight:500;color:#7a5b47}
+.pick .ing{margin:16px 0;color:#5d4030;font-size:15px}
+.pick .pr{font-family:"Abril Fatface",serif;font-size:34px;color:var(--brown)}
+@media(max-width:700px){.pick{grid-template-columns:1fr;text-align:center;padding:30px 22px}}
+
+/* menu */
+#menu{background:var(--cream);position:relative}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:38px}
+.tabs button{font:700 14px Montserrat;border:0;background:rgba(255,250,243,.6);color:var(--brown);padding:12px 22px;border-radius:999px;cursor:pointer}
+.tabs button.on{background:var(--brown);color:var(--milk)}
+.board{background:var(--milk);border-radius:28px;padding:44px clamp(22px,4vw,56px);max-width:960px;margin:0 auto;box-shadow:0 20px 50px rgba(74,44,29,.12);position:relative}
+.board h3{font-family:"Abril Fatface",serif;font-weight:400;font-size:38px;color:var(--deep);margin-bottom:18px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:6px 44px}
+.it{padding:16px 0;border-bottom:1px dashed rgba(74,44,29,.25)}
+.it .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.it .nm{font-weight:800;font-size:15px;color:var(--deep)}
+.it .nm small{font-weight:500;font-size:14px;color:#5d4030}
+.it .p{font-family:"Abril Fatface",serif;font-size:20px;color:var(--brown);white-space:nowrap}
+.it .f{font-style:italic;font-size:13px;color:#8a6a55;margin-top:2px}
+.it .d{font-size:12.5px;color:#7a5b47;margin-top:3px}
+.milk{margin-top:28px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-weight:700;color:var(--brown)}
+.milk span{background:var(--cream);padding:7px 14px;border-radius:999px;font-weight:600;font-size:13px}
+@media(max-width:720px){.items{grid-template-columns:1fr}}
+.pane{display:none}.pane.on{display:block;animation:fade .4s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+
+/* cups showcase */
+.cups{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.cc{background:var(--milk);border-radius:26px;padding:28px 18px 24px;text-align:center;transition:transform .3s,box-shadow .3s}
+.cc:hover{transform:translateY(-8px);box-shadow:0 24px 40px rgba(74,44,29,.14)}
+.cc svg{height:200px;width:auto}
+.cc h4{font-family:"Abril Fatface",serif;font-weight:400;font-size:24px;color:var(--deep);margin-top:12px}
+.cc p{font-size:13px;color:#7a5b47}
+@media(max-width:900px){.cups{grid-template-columns:repeat(2,1fr)}}
+
+/* sweets */
+.sweets{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.sw-art{background:var(--brown);border-radius:32px;padding:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sw-art div{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:12px;color:#fff;text-align:center;box-shadow:inset 0 -10px 0 rgba(0,0,0,.12)}
+.sw-list h3{font-family:"Abril Fatface",serif;font-weight:400;font-size:26px;margin:18px 0 6px;color:var(--deep)}
+.sw-list ul{list-style:none}
+.sw-list li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed rgba(74,44,29,.2);font-size:15px}
+.sw-list li b{font-family:"Abril Fatface",serif;font-weight:400;color:var(--brown)}
+@media(max-width:820px){.sweets{grid-template-columns:1fr}}
+
+/* visit */
+#visit{background:var(--deep);color:var(--cream)}
+#visit .sh h2{color:var(--milk)}
+#visit .sh p{color:var(--cream)}
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:30px}
+.vcard{background:rgba(239,214,184,.08);border:1px solid rgba(239,214,184,.18);border-radius:26px;padding:34px}
+.vcard div{margin-bottom:22px}
+.vcard small{display:block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--sun);font-weight:700}
+.vcard b{font-size:19px;color:var(--milk);font-weight:700}
+.vcard .btn{background:var(--cream);color:var(--deep);border-color:var(--cream)}
+.map{border-radius:26px;overflow:hidden;min-height:340px;border:1px solid rgba(239,214,184,.18)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;filter:sepia(.35) saturate(.9)}
+@media(max-width:820px){.visit{grid-template-columns:1fr}}
+
+footer{background:var(--deep);color:#b99a82;border-top:1px solid rgba(239,214,184,.12);padding:34px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--cream);font-weight:600}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="pv">✨ Website concept made for <b>The Morning Mood</b> · preview only</div>
+
+<!-- reusable SVG pieces -->
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <symbol id="logo" viewBox="0 0 200 200">
+   <circle cx="100" cy="100" r="98" fill="#4a2c1d"/>
+   <g stroke="#fffaf3" stroke-width="4" stroke-linecap="round">
+    <line x1="100" y1="44" x2="100" y2="56"/><line x1="86" y1="47" x2="90" y2="58"/><line x1="114" y1="47" x2="110" y2="58"/><line x1="74" y1="54" x2="81" y2="63"/><line x1="126" y1="54" x2="119" y2="63"/>
+   </g>
+   <text x="100" y="92" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="25" fill="#fffaf3">The morning</text>
+   <text x="100" y="132" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="44" fill="#fffaf3" letter-spacing="1">M<tspan fill="none">OO</tspan>D</text>
+   <g transform="translate(83 117)"><ellipse rx="13" ry="16" fill="#fffaf3"/><path d="M-3-14Q6 0-3 14" stroke="#4a2c1d" stroke-width="3" fill="none"/></g>
+   <g transform="translate(112 117)"><circle r="14.5" fill="none" stroke="#fffaf3" stroke-width="7"/></g>
+  </symbol>
+ </defs>
+</svg>
+
+<nav>
+ <div class="wrap">
+  <a href="#top" class="nlogo"><svg><use href="#logo"/></svg><span>The morning<b>MOOD</b></span></a>
+  <div class="links"><a href="#moods">Choose your mood</a><a href="#menu">Menu</a><a href="#cups">Signatures</a><a href="#sweets">Pastries</a><a href="#visit">Visit</a></div>
+  <a href="tel:+17472391198" class="btn">☎ Call to order</a>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="wrap">
+  <div class="reveal">
+   <span class="kicker">☕ Granada Hills, CA</span>
+   <h1>Choose your <em>mood.</em><br>We'll make the cup.</h1>
+   <p class="lead">Your new favorite coffee spot is here. Every drink on our menu is named for a feeling – feeling <b>Comforted</b>, <b>Focused</b> or <b>Locked In</b>? There's a cup for that.</p>
+   <div class="cta"><a href="#menu" class="btn">See the menu →</a><a href="#visit" class="btn ghost">📍 Find us</a></div>
+   <div class="facts">
+    <div><b>7AM – 4PM</b>Open daily</div>
+    <div><b>17808 Chatsworth St</b>Granada Hills, CA</div>
+    <div><b>Ceremonial</b>grade matcha</div>
+   </div>
+  </div>
+  <div class="stage">
+   <div class="sunburst"></div>
+   <svg class="rays" viewBox="0 0 120 50"><g stroke="#4a2c1d" stroke-width="5" stroke-linecap="round"><line x1="60" y1="6" x2="60" y2="26"/><line x1="36" y1="12" x2="44" y2="30"/><line x1="84" y1="12" x2="76" y2="30"/><line x1="14" y1="26" x2="28" y2="38"/><line x1="106" y1="26" x2="92" y2="38"/></g></svg>
+   <!-- iced latte cup -->
+   <svg class="cup c1" viewBox="0 0 200 320"><use href="#icedcup" /></svg>
+   <svg class="cup c2" viewBox="0 0 200 320"><g data-cup="matcha"></g></svg>
+   <svg class="cup c3" viewBox="0 0 200 260"><g data-cup="hot"></g></svg>
+  </div>
+ </div>
+</header>
+
+<div class="marq"><div>
+ <span>Comforted</span><i>✦</i><span>Grounded</span><i>✦</i><span>Satisfied</span><i>✦</i><span>Locked In</span><i>✦</i><span>Calm</span><i>✦</i><span>Energized</span><i>✦</i><span>Focused</span><i>✦</i><span>Playful</span><i>✦</i><span>Cheerful</span><i>✦</i><span>Dreamy</span><i>✦</i>
+ <span>Comforted</span><i>✦</i><span>Grounded</span><i>✦</i><span>Satisfied</span><i>✦</i><span>Locked In</span><i>✦</i><span>Calm</span><i>✦</i><span>Energized</span><i>✦</i><span>Focused</span><i>✦</i><span>Playful</span><i>✦</i><span>Cheerful</span><i>✦</i><span>Dreamy</span><i>✦</i>
+</div></div>
+
+<section id="moods">
+ <div class="wrap">
+  <div class="sh reveal"><span class="kicker">How are you feeling?</span><h2>Tap a mood,<br>meet your drink.</h2></div>
+  <div class="moods" id="moodBtns"></div>
+  <div class="pick reveal" id="pick"></div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="wrap">
+  <div class="sh reveal"><span class="kicker">The full menu</span><h2>Coffee · Matcha · Refreshers</h2><p>Double-shot espresso, house-made purees and syrups, cold foam on top.</p></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="board reveal" id="board"></div>
+ </div>
+</section>
+
+<section id="cups">
+ <div class="wrap">
+  <div class="sh reveal"><span class="kicker">Signature cups</span><h2>Fan favorites</h2></div>
+  <div class="cups" id="cupGrid"></div>
+ </div>
+</section>
+
+<section id="sweets" style="background:var(--milk)">
+ <div class="wrap sweets">
+  <div class="sw-art reveal">
+   <div style="background:#e7c74f">Lemon</div><div style="background:#5a3322">Cacao</div><div style="background:#ee8a3c">Tangerine</div>
+   <div style="background:#f2b13a">Mango</div><div style="background:#7b4a2e">Coffee bean</div><div style="background:#e0738a">Strawberry</div>
+   <div style="background:#f3ead8;color:#4a2c1d">Coconut</div><div style="background:#c08a52">Peanut</div><div style="background:#b5487a">Fruit</div>
+  </div>
+  <div class="sw-list reveal">
+   <span class="kicker">Something sweet</span>
+   <h2 class="serif" style="font-size:clamp(34px,4vw,50px);color:var(--deep);margin-top:14px;line-height:1.1">Pastries &amp; mousse</h2>
+   <h3>Croissants &amp; pastries</h3>
+   <ul><li>Plain croissant<b>6.50</b></li><li>Almond croissant<b>7.00</b></li><li>Pain au chocolat<b>7.00</b></li><li>Blueberry muffin<b>4.00</b></li></ul>
+   <h3>Tarts</h3>
+   <ul><li>Lemon tart<b>6.00</b></li><li>Biscoff tart<b>6.00</b></li></ul>
+   <h3>Mousse</h3>
+   <ul><li>Lemon · Cacao · Tangerine · Mango · Coffee bean · Strawberry · Coconut · Peanut<b>9.50</b></li><li>Fruit mousse<b>9.75</b></li></ul>
+  </div>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap">
+  <div class="sh reveal"><span class="kicker" style="background:rgba(239,214,184,.12);color:var(--cream)">Come say hi</span><h2>Visit The Morning Mood</h2><p>Stop by and sip on some of the tastiest drinks in Granada Hills.</p></div>
+  <div class="visit">
+   <div class="vcard reveal">
+    <div><small>Address</small><b>17808 Chatsworth St<br>Granada Hills, CA 91344</b></div>
+    <div><small>Hours</small><b>Every day · 7:00 AM – 4:00 PM</b></div>
+    <div><small>Phone</small><b><a href="tel:+17472391198">(747) 239-1198</a></b></div>
+    <div><small>Follow</small><b><a href="https://www.instagram.com/themorningmoodcafe/" target="_blank">@themorningmoodcafe</a> · <a href="https://www.tiktok.com/@the_morning_mood" target="_blank">TikTok</a></b></div>
+    <a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=17808+Chatsworth+St+Granada+Hills+CA+91344">Get directions →</a>
+   </div>
+   <div class="map reveal"><iframe loading="lazy" src="https://maps.google.com/maps?q=17808%20Chatsworth%20St%2C%20Granada%20Hills%2C%20CA%2091344&z=15&output=embed" title="Map"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 The Morning Mood · Granada Hills, CA</span><span>Concept site · design by <a href="https://www.instagram.com/developer_dhyan/" target="_blank">Shailesh</a></span></div></footer>
+
+<script>
+const C={coffee:"#6b3f24",latte:"#c89a6e",caramel:"#b8763a",matcha:"#8aa05a",berry:"#d4677c",blue:"#6f73c9",mint:"#5b3a62",passion:"#e9b13b",lav:"#b9a2d6",cinnamon:"#9a5a2e",vanilla:"#e6cfa3",nutella:"#5a3322",citrus:"#4a2c1d"};
+// iced clear cup with branded logo sleeve
+function iced(name,top,bot,foam="#fffaf3"){return `
+ <defs><clipPath id="cl${name}"><path d="M38 70 L162 70 L148 300 Q100 310 52 300 Z"/></clipPath>
+ <linearGradient id="g${name}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bot}"/></linearGradient></defs>
+ <path d="M70 70 Q100 20 130 70" fill="#fffaf3" opacity=".9"/>
+ <rect x="112" y="0" width="9" height="90" rx="4" fill="#4a2c1d" transform="rotate(12 116 45)"/>
+ <ellipse cx="100" cy="70" rx="68" ry="12" fill="#e9dccb"/>
+ <g clip-path="url(#cl${name})">
+  <rect x="30" y="70" width="140" height="240" fill="url(#g${name})"/>
+  <rect x="30" y="70" width="140" height="34" fill="${foam}" opacity=".95"/>
+  <rect x="58" y="120" width="26" height="24" rx="5" fill="#fff" opacity=".35" transform="rotate(14 70 132)"/>
+  <rect x="112" y="210" width="24" height="22" rx="5" fill="#fff" opacity=".3" transform="rotate(-10 124 220)"/>
+  <rect x="40" y="70" width="12" height="240" fill="#fff" opacity=".18"/>
+ </g>
+ <path d="M38 70 L162 70 L148 300 Q100 310 52 300 Z" fill="none" stroke="rgba(74,44,29,.25)" stroke-width="2"/>
+ <ellipse cx="100" cy="68" rx="68" ry="11" fill="none" stroke="#4a2c1d" stroke-width="5"/>
+ <circle cx="100" cy="190" r="34" fill="#4a2c1d"/>
+ <text x="100" y="186" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="10" fill="#fffaf3">The morning</text>
+ <text x="100" y="204" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="17" fill="#fffaf3">MOOD</text>`}
+function hot(){return `
+ <path d="M30 60 L170 60 L152 250 Q100 258 48 250 Z" fill="#4a2c1d"/>
+ <path d="M44 120 L156 120 L150 190 L50 190 Z" fill="#efd6b8"/>
+ <rect x="22" y="38" width="156" height="26" rx="10" fill="#2e1a10"/>
+ <rect x="60" y="28" width="80" height="14" rx="6" fill="#2e1a10"/>
+ <text x="100" y="150" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="13" fill="#4a2c1d">The morning</text>
+ <text x="100" y="176" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="26" fill="#4a2c1d">MOOD</text>
+ <g stroke="#4a2c1d" stroke-width="3" stroke-linecap="round"><line x1="100" y1="124" x2="100" y2="132"/><line x1="88" y1="127" x2="91" y2="134"/><line x1="112" y1="127" x2="109" y2="134"/></g>
+ <path d="M80 18 q8-10 0-20 M100 20 q8-10 0-20 M120 18 q8-10 0-20" stroke="#c9a888" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>`}
+document.querySelector('.c1').innerHTML=iced('h1',"#d9b48a","#8a5634");
+document.querySelector('.c2').innerHTML=iced('h2',"#b9cc8a","#7c9448");
+document.querySelector('.c3').innerHTML=hot();
+
+const MENU={
+ "Coffee":[
+  ["COMFORTED","cookie butter latte","7.50","sweet, nostalgic, and cozy","double shot espresso · biscoff cookie butter · cold foam · biscoff cookie crumbles · choice of milk",["#e2c29a","#9a6a40"]],
+  ["GROUNDED","caramel date latte","7.50","rich, sweetened, centered","double shot espresso · house date puree · caramel sauce · black salt · cold foam · choice of milk",["#d6ad7c","#8a5226"]],
+  ["SATISFIED","ferrero rocher latte","7.50","sweet, indulgent, satisfying","double shot espresso · hazelnut spread · hazelnut syrup · cold foam · choice of milk",["#a8764c","#4a2a18"]],
+  ["LOCKED IN","americano with cold foam & citrus zest","6.50","focused, sharp, ready","double shot espresso · water · citrus zest · cold foam",["#6b3f24","#2e1a10"]],
+  ["CALM","honey lavender latte","6.50","soft, relaxing, peaceful","double shot espresso · house honey · lavender syrup · choice of milk",["#d9c6e3","#a07fb8"]],
+  ["ENERGIZED","brown sugar cinnamon shaken espresso","7.00","awake, lively, uplifted","double shot espresso · house brown sugar syrup · cinnamon · choice of milk",["#c99566","#7a4422"]],
+  ["CONTENT","vanilla latte","6.50","soft, sweet, balanced","double shot espresso · vanilla syrup · choice of milk",["#ecd8b4","#b88a5a"]]
+ ],
+ "Matcha":[
+  ["FOCUSED","matcha latte","7.00","calm, energetic, clarity","ceremonial grade matcha · agave · choice of milk",["#c2d39a","#7c9448"]],
+  ["PLAYFUL","banana matcha latte","7.50","fun, creamy, uplifting","ceremonial grade matcha · house banana puree · agave · banana cold foam · banana powder · choice of milk",["#f1dc8a","#7c9448"]],
+  ["CHEERFUL","strawberry matcha latte","7.50","bright, sweet, happy","ceremonial grade matcha · house strawberry puree · agave · strawberry cold foam · choice of milk",["#f0a8b4","#7c9448"]],
+  ["CAREFREE","coconut matcha","7.50","light, relaxed, tropical","ceremonial grade matcha · coconut water · matcha cold foam",["#e8f0d4","#9bb563"]],
+  ["DEMURE","matcha einspänner","7.50","simple, leveled, tasty","ceremonial grade matcha · agave · cold foam · choice of milk",["#b7cb83","#6f8a3c"]],
+  ["ELEVATED","double matcha latte","8.00","earthy, bold, refined","ceremonial grade matcha · agave · matcha cold foam · choice of milk",["#9fb86a","#536d2a"]]
+ ],
+ "Refreshers":[
+  ["DREAMY","butterfly strawberry refresher","6.50","","house strawberry puree · agave · butterfly pea flower · sparkling water · lemon slice",["#8d8fdc","#d4677c"]],
+  ["REFRESHED","blackberry mint refresher","6.50","","blackberry · mint · agave · lemonade · sparkling water",["#b07aa8","#5b2f5c"]],
+  ["BRIGHT","passionfruit green tea","6.50","","passionfruit concentrate · green tea · agave · lemon slice",["#f6d277","#e39b2c"]]
+ ],
+ "Hot Coffee":[
+  ["SETTLED","latte","6.00","","double shot espresso · choice of steamed milk"],
+  ["SEGURA","spanish latte","6.50","","double shot espresso · condensed milk · choice of steamed milk"],
+  ["TOASTY","hazelnut latte","6.50","","double shot espresso · hazelnut syrup · choice of steamed milk"],
+  ["BALANCE","cappuccino","5.00","","double shot espresso · choice of steamed milk"],
+  ["SMOOTH","cortado","4.50","","double shot espresso · choice of steamed milk"],
+  ["CONTENT","vanilla latte","6.50","soft, sweet, balanced","double shot espresso · vanilla syrup · choice of steamed milk"]
+ ]
+};
+// tabs + board
+const tabs=document.getElementById('tabs'),board=document.getElementById('board');
+Object.keys(MENU).forEach((k,i)=>{
+ const b=document.createElement('button');b.textContent=k;if(!i)b.className='on';
+ b.onclick=()=>{tabs.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');board.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.dataset.k===k))};
+ tabs.appendChild(b);
+ board.insertAdjacentHTML('beforeend',`<div class="pane ${i?'':'on'}" data-k="${k}"><h3>${k}</h3><div class="items">${MENU[k].map(m=>`<div class="it"><div class="row"><span class="nm">${m[0]} <small>– ${m[1]}</small></span><span class="p">${m[2]}</span></div>${m[3]?`<div class="f">${m[3]}</div>`:''}<div class="d">${m[4]}</div></div>`).join('')}</div><div class="milk">Mood Milk ♥ <span>Whole</span><span>Oat</span><span>Almond</span></div></div>`);
+});
+// mood picker (iced drinks)
+const all=[...MENU.Coffee,...MENU.Matcha,...MENU.Refreshers];
+const mb=document.getElementById('moodBtns'),pick=document.getElementById('pick');
+function show(m,i){pick.innerHTML=`<svg viewBox="0 0 200 320">${iced('p'+i,m[5][0],m[5][1])}</svg><div><div class="tag">Feeling ${m[0].toLowerCase()}?</div><h3>${m[1].replace(/^./,c=>c.toUpperCase())}</h3>${m[3]?`<div class="feel">${m[3]}</div>`:''}<div class="ing">${m[4]}</div><div class="pr">$${m[2]}</div></div>`}
+all.forEach((m,i)=>{const b=document.createElement('button');b.textContent=m[0][0]+m[0].slice(1).toLowerCase();if(!i)b.className='on';b.onclick=()=>{mb.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');show(m,i)};mb.appendChild(b)});
+show(all[0],0);
+// signature cups
+const sig=[MENU.Coffee[0],MENU.Matcha[2],MENU.Refreshers[0],MENU.Coffee[2]];
+document.getElementById('cupGrid').innerHTML=sig.map((m,i)=>`<div class="cc reveal"><svg viewBox="0 0 200 320">${iced('s'+i,m[5][0],m[5][1])}</svg><h4>${m[0][0]+m[0].slice(1).toLowerCase()}</h4><p>${m[1]} · $${m[2]}</p></div>`).join('');
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
