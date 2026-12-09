@@ -17,7 +17,7 @@
  --r-lg:32px;--r-md:20px;--ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:hidden}
 body{font-family:Karla,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--sand);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
@@ -66,7 +66,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 .navlinks a{padding:10px 14px;border-radius:999px;font-weight:700;font-size:15px;transition:background .2s}
 .navlinks a:hover{background:rgba(74,44,29,.08)}
 .burger{display:none;width:48px;height:48px;border-radius:50%;background:var(--brown);color:var(--card);place-items:center}
-@media(max-width:900px){.navlinks{position:fixed;inset:118px 16px auto;flex-direction:column;background:var(--card);padding:14px;border-radius:var(--r-md);box-shadow:0 30px 60px -20px rgba(43,24,14,.4);transform:translateY(-12px);opacity:0;pointer-events:none;transition:.3s var(--ease)}.navlinks.open{transform:none;opacity:1;pointer-events:auto}.navlinks a{padding:14px 16px;font-size:17px}.burger{display:grid}.nav-cta{display:none}}
+@media(max-width:900px){.navlinks{position:fixed;inset:86px 16px auto;flex-direction:column;background:var(--card);padding:14px;border-radius:var(--r-md);box-shadow:0 30px 60px -20px rgba(43,24,14,.4);transform:translateY(-12px);opacity:0;pointer-events:none;transition:.3s var(--ease)}.navlinks.open{transform:none;opacity:1;pointer-events:auto}.navlinks a{padding:14px 16px;font-size:17px}.burger{display:grid}.nav-cta{display:none}}
 
 /* HERO */
 .hero{position:relative;padding:40px 0 70px;background:var(--mood);transition:background .9s var(--ease);overflow:hidden}
@@ -101,7 +101,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 .progress i{flex:1;height:3px;border-radius:3px;background:rgba(74,44,29,.15);overflow:hidden}
 .progress i b{display:block;height:100%;width:0;background:var(--deep)}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:20px}.stage{height:500px;order:-1}.tag{right:4%}.badge{width:92px;height:92px}}
-@media(max-width:520px){.stage{height:430px}.tag{min-width:0;padding:12px 16px}.tag b{font-size:16px}}
+@media(max-width:520px){.hero{padding:14px 0 70px}.stage{height:370px}.arch{width:min(250px,66%)}.raysbig{width:100px;top:0}.badge{width:78px;height:78px;left:0;top:12%}.badge em{font-size:20px}.badge text{font-size:13px}.tag{min-width:0;max-width:62%;padding:10px 14px;right:0;bottom:2%}.tag b{font-size:15px}.tag span{font-size:19px}.hero .eyebrow{font-size:11.5px;letter-spacing:.14em}.hero h1{font-size:46px}.hero .lead{font-size:17px;margin:16px 0 22px}.hero .ctas .btn{flex:1}.chips{gap:6px;margin-top:24px}.chip{font-size:14px;padding:0 14px}}
 
 /* marquee */
 .marq{background:var(--deep);color:var(--cream);overflow:hidden;padding:20px 0;transform:rotate(-1.5deg);margin:-10px -20px 0;position:relative;z-index:3}
@@ -220,6 +220,32 @@ footer .so a:hover{background:var(--cream);color:var(--deep)}
 .fab{position:fixed;right:18px;bottom:18px;z-index:70;transform:translateY(120px);transition:transform .4s var(--ease)}
 .fab.show{transform:none}
 
+@media(max-width:600px){
+ section{padding:76px 0}.head{margin-bottom:30px}
+ .btn{white-space:nowrap;padding:0 20px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;top:78px;margin:0 -24px 22px;padding:10px 24px}
+ .tabs::-webkit-scrollbar{display:none}.tab{flex:none}
+ .grid{grid-template-columns:1fr;gap:12px}
+ .item{flex-direction:row;border-radius:20px}
+ .item .ph{width:118px;flex:none;aspect-ratio:auto;min-height:150px}
+ .item .ph.none b{font-size:17px;padding:10px}
+ .mood-pill{left:8px;top:8px;font-size:10px;padding:5px 8px}
+ .item .body{padding:14px 14px 14px 16px}
+ .item .row{flex-direction:column;gap:2px}
+ .item h3{font-size:17px}.item .price{font-size:19px}
+ .item .feel{font-size:14px}.item .ing{font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .step{padding:26px}.step i{font-size:54px}
+ .marq span{font-size:24px}
+ .vcard{padding:24px}.vrow b{font-size:18px}
+ .mousse-list{margin-top:30px}.mousse-list span{padding:8px 14px;font-size:15px}
+ .nums{margin-top:40px}
+ footer .wrap{flex-direction:column;align-items:flex-start}
+ .fab{left:16px;right:16px;bottom:14px}
+ .hours{font-size:14.5px}.hours td{white-space:nowrap}
+ .hscroll{scrollbar-width:none}.hscroll::-webkit-scrollbar{display:none}
+ .mosaic img{height:100%;transform:none!important}
+}
+
 .rv{opacity:0;transform:translateY(30px)}
 .no-js .rv,.reduce .rv{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
@@ -247,10 +273,6 @@ footer .so a:hover{background:var(--cream);color:var(--deep)}
  <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M16 3c.4 2.6 2 4.3 5 4.5v3.3c-1.9 0-3.6-.6-5-1.6V15a6 6 0 1 1-6-6v3.4a2.6 2.6 0 1 0 2.6 2.6V3z"/></symbol>
 </svg>
 
-<div class="topbar"><div class="wrap">
- <span><i class="dot" id="openDot"></i><b id="openTxt">Open today 7AM–4PM</b></span>
- <span><svg class="ico"><use href="#i-pin"/></svg>17808 Chatsworth St, Granada Hills</span>
-</div></div>
 
 <nav class="main" id="nav" aria-label="Main">
  <div class="wrap">
@@ -460,10 +482,8 @@ $('#mousse').innerHTML='<span style="box-shadow:none;padding-left:0">Mousse flav
 /* hours + open now (LA time) */
 const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const la=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
-$('#hours').innerHTML=days.map((d,i)=>`<tr class="${i===la.getDay()?'today':''}"><td>${d}${i===la.getDay()?' (today)':''}</td><td>7:00 AM – 4:00 PM</td></tr>`).join('');
+$('#hours').innerHTML=days.map((d,i)=>`<tr class="${i===la.getDay()?'today':''}"><td>${d}${i===la.getDay()?' · today':''}</td><td>7AM – 4PM</td></tr>`).join('');
 const h=la.getHours()+la.getMinutes()/60,open=h>=7&&h<16;
-$('#openDot').classList.toggle('closed',!open);
-$('#openTxt').textContent=open?'Open now · until 4PM':(h<7?'Opens today at 7AM':'Closed now · opens 7AM tomorrow');
 
 /* nav */
 const nav=$('#nav'),fab=$('#fab');
