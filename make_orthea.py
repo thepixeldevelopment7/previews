@@ -86,13 +86,19 @@ HERO0 = """<!-- HERO (preview) -->
   <div class="wrap">
     <div>
       <span class="pv-note">Aperçu gratuit pour @orthea.paris</span>
-      <span class="eyebrow" style="display:block;margin-top:18px">Café-librairie · Paris 11e</span>
-      <h1>Elle, les livres.<br>Moi, le café.<br>Nous, <em>Orthéa.</em></h1>
+      <span class="eyebrow" style="display:block;margin-top:18px">Café-librairie romance &amp; fantasy · Paris 11e</span>
+      <h1><span class="ln">Elle, les livres.</span><span class="ln">Moi, le café.</span><span class="ln">Nous, <em>Orthéa.</em></span></h1>
       <p class="lead0">Le café-librairie romance, fantasy et romantasy de deux sœurs. Café de spécialité, pâtisseries maison et des livres du sol au plafond. Ouverture début 2027.</p>
       <div class="ctas0"><a class="btn btn-red" href="#menu">Voir la carte</a><a class="btn btn-line" href="#visit">Être prévenue de l'ouverture</a></div>
       <div class="meta0"><div><b>@orthea.paris</b>sur Instagram</div><div><b>Paris 11e</b>Début 2027</div></div>
     </div>
-    <div class="badge0"><img src="img/logo.jpg" alt="Logo Orthéa"></div>
+    <div class="hstack" aria-hidden="true">
+      <div class="h-arch"><img src="img/latte-lavande-miel.webp" alt=""></div>
+      <div class="h-round h-r1"><img src="img/matcha-latte-glace-t.webp" alt=""></div>
+      <div class="h-round h-r2"><img src="img/cookie-maison-t.webp" alt=""></div>
+      <div class="h-seal"><svg viewBox="0 0 200 200"><defs><path id="sealPath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#sealPath">café · librairie · Paris 11e · début 2027 · </textPath></text></svg><img src="img/logo.jpg" alt=""></div>
+      <span class="h-note">Ta nouvelle<br>safe place ♡</span>
+    </div>
   </div>
 </section>
 <div class="pvbox"><div><b>👋 Aperçu gratuit réalisé pour @orthea.paris.</b> Les boissons, pâtisseries, photos et prix ci-dessous sont des exemples. Votre vrai site affichera <b>votre carte, vos photos et vos couleurs</b>, exactement comme vous le souhaitez. Sans frais, sans engagement.</div></div>
@@ -207,7 +213,47 @@ h1,h2,h3{letter-spacing:-.01em;font-weight:600}
 .story h2 em{color:#E7DCE5}.story .lead{color:rgba(243,241,236,.88)}.story .quote,.story .eyebrow{color:#E7DCE5!important}
 .marquee{background:#493348!important}
 .brand img{border-radius:50%}
+
+/* hero v2 */
+.hero0{min-height:min(100svh,860px);background:radial-gradient(60% 70% at 88% 30%,#E3DCE2 0,transparent 60%),radial-gradient(40% 50% at 70% 95%,#DCDCCD 0,transparent 70%),#F3F1EC!important;padding:130px 0 90px}
+.hero0 .big{color:#62624A;opacity:.07}
+.hero0 .wrap{grid-template-columns:1.05fr .95fr;gap:56px}
+.hero0 h1{font-size:clamp(2.8rem,6.2vw,6rem);line-height:.98;margin:16px 0 22px;color:#2B2230}
+.hero0 h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero0 h1 em{color:#493348}
+.hero0 .eyebrow{color:#62624A}
+.hero0 .pv-note{background:#62624A}
+.hstack{position:relative;width:min(520px,100%);aspect-ratio:1/1.05;justify-self:center}
+.h-arch{position:absolute;left:14%;top:2%;width:60%;height:88%;border-radius:999px 999px 28px 28px;overflow:hidden;background:#62624A;box-shadow:0 50px 80px -40px rgba(43,34,48,.55);outline:1px solid rgba(98,98,74,.35);outline-offset:10px}
+.h-arch img{width:100%;height:100%;object-fit:cover}
+.h-round{position:absolute;border-radius:50%;overflow:hidden;border:6px solid #F3F1EC;box-shadow:0 24px 40px -20px rgba(43,34,48,.5)}
+.h-round img{width:100%;height:100%;object-fit:cover}
+.h-r1{right:0;top:44%;width:34%;aspect-ratio:1}
+.h-r2{left:0;bottom:2%;width:28%;aspect-ratio:1}
+.h-seal{position:absolute;right:4%;top:4%;width:30%;aspect-ratio:1;display:grid;place-items:center}
+.h-seal svg{position:absolute;inset:0;width:100%;height:100%;animation:sealspin 22s linear infinite}
+.h-seal text{font-family:"Cormorant Garamond",serif;font-size:19px;letter-spacing:.14em;fill:#493348;font-weight:600}
+.h-seal img{width:52%;height:52%;border-radius:50%;box-shadow:0 0 0 4px #F3F1EC,0 10px 24px -10px rgba(0,0,0,.4)}
+@keyframes sealspin{to{transform:rotate(360deg)}}
+.h-note{position:absolute;left:62%;bottom:-2%;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(1.2rem,2vw,1.6rem);line-height:1.1;color:#493348;transform:rotate(-6deg)}
+.hero0 .meta0{border-top:1px solid rgba(43,34,48,.14);padding-top:18px;max-width:440px}
+@media (max-width:860px){.hero0{padding:104px 0 70px}.hero0 .wrap{grid-template-columns:1fr;gap:34px}.hstack{order:-1;width:min(360px,92%)}.hero0 h1{font-size:clamp(2.6rem,12vw,3.6rem)}.h-note{display:none}}
+@media (prefers-reduced-motion:reduce){.h-seal svg{animation:none}}
 </style>""", 1)
+s = s.replace('</body>', '''<script>
+(function(){if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var t=gsap.timeline({defaults:{ease:'power3.out'}});
+t.from('.hero0 h1 .ln',{yPercent:105,duration:1,stagger:.12})
+ .from('.hero0 .pv-note,.hero0 .eyebrow,.hero0 .lead0,.hero0 .ctas0,.hero0 .meta0',{y:18,opacity:0,duration:.7,stagger:.07},'-=.6')
+ .from('.h-arch',{y:60,opacity:0,scale:.94,duration:1.1},0.1)
+ .from('.h-r1',{x:40,opacity:0,scale:.8,duration:.9},0.5)
+ .from('.h-r2',{x:-40,opacity:0,scale:.8,duration:.9},0.6)
+ .from('.h-seal,.h-note',{opacity:0,scale:.7,duration:.8,stagger:.1},0.75);
+gsap.to('.h-r1',{y:-14,duration:3.2,yoyo:true,repeat:-1,ease:'sine.inOut',delay:1.6});
+gsap.to('.h-r2',{y:12,duration:3.8,yoyo:true,repeat:-1,ease:'sine.inOut',delay:1.6});
+})();
+</script>
+</body>''', 1)
 ip.write_text(s, encoding="utf-8")
 p2 = dst / "privacy.html"; p2.write_text(p2.read_text(encoding="utf-8").replace("A$", "").replace('lang="en"', 'lang="fr"'), encoding="utf-8")
 print("left words:", [w for w in ["KOVI", "Ormeau", "Bueno", "kovicafe", "Fuel Bakehouse", "AUD", "Order"] if w in s])
